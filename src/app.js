@@ -121,7 +121,7 @@ function counterCard(group, title) {
 }
 
 // Ключ на текст според курса: основен за финландския, с наставка за другите (qHowSayEn, qHowSayBg)
-function courseKey(base) { const c = E.getCourse(); return c === 'en' ? base + 'En' : c === 'bg' ? base + 'Bg' : base; }
+function courseKey(base) { const c = E.getCourse(); return c === 'en' ? base + 'En' : c === 'bg' ? base + 'Bg' : c === 'ja' ? base + 'Ja' : base; }
 
 /* ---------- анимиран начален екран (показва се при всяко отваряне, може да се пропусне) ---------- */
 function intro(after) {
@@ -129,7 +129,7 @@ function intro(after) {
   let i = 0;
   const done = () => { introSeen = true; after(); };
   const art = [
-    () => el('div', { class: 'intro-art' }, ...[['Suomi', 'fi'], ['English', 'en'], ['Български', 'bg']].filter(([, l]) => l !== I.getLang()).map(([w, l], k) => el('button', { class: 'intro-chip' + (E.getCourse() === l ? ' primary' : ''), 'data-intro-course': l, lang: l, style: 'animation-delay:' + k * 0.35 + 's', onclick: () => { E.setCourse(l); i += 1; draw(); } }, w))),
+    () => el('div', { class: 'intro-art' }, ...[['Suomi', 'fi'], ['English', 'en'], ['Български', 'bg'], ['日本語', 'ja']].filter(([, l]) => l !== I.getLang()).map(([w, l], k) => el('button', { class: 'intro-chip' + (E.getCourse() === l ? ' primary' : ''), 'data-intro-course': l, lang: l, style: 'animation-delay:' + k * 0.35 + 's', onclick: () => { E.setCourse(l); i += 1; draw(); } }, w))),
     () => el('div', { class: 'intro-art intro-levels' }, ...['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].map((l, k) => el('span', { class: 'intro-step', style: 'animation-delay:' + k * 0.25 + 's; height:' + (28 + k * 14) + 'px' }, l))),
     () => el('div', { class: 'intro-art' }, el('div', { class: 'intro-card' }, '✓'), el('div', { class: 'intro-card c2' }, '↻')),
   ];
@@ -211,7 +211,7 @@ function home() {
   applyScale();
   E.ensureTrial();
   // курсът на езика на интерфейса се скрива (английски интерфейс – без английски курс и т.н.)
-  if (E.getCourse() === I.getLang()) E.setCourse(['fi', 'en', 'bg'].find((c) => c !== I.getLang()));
+  if (E.getCourse() === I.getLang()) E.setCourse(['fi', 'en', 'bg', 'ja'].find((c) => c !== I.getLang()));
   const course = E.getCourse();
   const LV = COURSES[course].levels;
   const lg = (id) => levelGroups(id, course);
@@ -560,7 +560,7 @@ function micButton(w, fb, onOk, isLocked) {
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
   if (!SR) return el('span');
   const norm = (x) => String(x).toLowerCase().replace(/[^\p{L}\p{N} ]/gu, '').replace(/\s+/g, ' ').trim();
-  const target = norm(w.fi);
+  const targets = (w.alt || [w.fi]).map(norm);
   const btn = el('button', { class: 'primary', style: 'margin-bottom:8px', onclick: () => {
     if (isLocked()) return;
     let rec;
@@ -574,7 +574,7 @@ function micButton(w, fb, onOk, isLocked) {
       done = true;
       const alts = [];
       for (const r of ev.results) for (let i = 0; i < r.length; i++) alts.push(norm(r[i].transcript));
-      const ok = alts.some((a) => a === target || a.split(' ').includes(target));
+      const ok = alts.some((a) => targets.some((tg) => a === tg || a.split(' ').includes(tg)));
       if (ok) { fb.replaceChildren(); onOk(); }
       else fb.replaceChildren(el('p', { class: 'muted', style: 'text-align:center', text: '🎤 ' + (alts[0] || '') + ' — ' + t('again') + '?' }));
     };
@@ -616,7 +616,7 @@ function sessionRun(group, back, surprise, kind, lvGroups) {
     show(
       backBar(t('newWordN', { i: li + 1, n: sess.fresh.length }), back),
       el('div', { class: 'bigword' }, el('b', { fi: true, text: w.fi }), el('span', { text: w.tr })),
-      el('button', { style: 'margin-bottom:8px', onclick: () => speak(w.fi, sn) }, icon('volume'), ' ' + t('listenWord')),
+      el('button', { style: 'margin-bottom:8px', onclick: () => speak(w.say || w.fi, sn) }, icon('volume'), ' ' + t('listenWord')),
       sn,
       el('button', { class: 'primary', onclick: () => { li++; li < sess.fresh.length ? learnCard() : task(); } },
         li < sess.fresh.length - 1 ? t('rememberedNext') : t('rememberedGo')),
@@ -659,8 +659,8 @@ function sessionRun(group, back, surprise, kind, lvGroups) {
           el('div', { class: 'bigword', style: 'font-size:72px; padding:20px' }, EMOJI[w.fi]));
       } else {
         body.append(el('p', { class: 'prompt', text: t('listenWord') }),
-          el('button', { class: 'primary', style: 'margin-bottom:8px', onclick: () => speak(w.fi, sn) }, icon('volume'), ' ' + t('listen')), sn);
-        setTimeout(() => speak(w.fi, sn), 250);
+          el('button', { class: 'primary', style: 'margin-bottom:8px', onclick: () => speak(w.say || w.fi, sn) }, icon('volume'), ' ' + t('listen')), sn);
+        setTimeout(() => speak(w.say || w.fi, sn), 250);
       }
       shuffle([{ t: ans, ok: true }, ...distract(w, key, 2).map((x) => ({ t: x, ok: false }))]).forEach((o) => {
         body.append(el('button', { class: 'opt', onclick: () => { if (locked) return; locked = true; finishTask(fb, o.ok, ans, nextBtn); } }, o.t));
@@ -723,7 +723,7 @@ function sessionRun(group, back, surprise, kind, lvGroups) {
       body.append(
         el('p', { class: 'prompt', text: t('qSayAloud') }),
         el('div', { class: 'bigword' }, el('b', { fi: true, text: w.fi }), el('span', { text: w.tr })),
-        el('button', { style: 'margin-bottom:8px', onclick: () => speak(w.fi, sn) }, icon('volume'), ' ' + t('listen')),
+        el('button', { style: 'margin-bottom:8px', onclick: () => speak(w.say || w.fi, sn) }, icon('volume'), ' ' + t('listen')),
         sn,
         micButton(w, fb, () => { if (locked) return; locked = true; finishTask(fb, true, w.fi, nextBtn); }, () => locked),
         el('button', { onclick: () => { if (locked) return; locked = true; finishTask(fb, true, w.fi, nextBtn); } }, icon('mic'), ' ' + t('saidAloud')),

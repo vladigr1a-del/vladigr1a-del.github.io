@@ -13,6 +13,7 @@ import { WORD_GROUPS_A2C, PATH_A2C } from './level-a2c.js';
 import { WORD_GROUPS_EXT, PATH_EXT } from './level-ext.js';
 import { WORD_GROUPS_EN, PATH_EN } from './level-en.js';
 import { WORD_GROUPS_BG, PATH_BG } from './level-bgc.js';
+import { WORD_GROUPS_JA, PATH_JA } from './level-jac.js';
 import { M3_SUBS, MISSIONS_M3 } from './level-m3.js';
 import { WORD_GROUPS_A1X, PATH_A1X, MISSIONS_A1X, A1_ORDER, A1_MOVED_FROM_A2 } from './level-a1x.js';
 
@@ -122,7 +123,7 @@ const MISSIONS_A1 = {
 };
 
 // Всички нива заедно. PATH остава пътят на A1; LEVELS описва всяко ниво поотделно.
-export const WORD_GROUPS = { ...WORD_GROUPS_A1, ...WORD_GROUPS_A2, ...WORD_GROUPS_A2B, ...WORD_GROUPS_B, ...WORD_GROUPS_A1X, ...WORD_GROUPS_A2C, ...WORD_GROUPS_B1C, ...WORD_GROUPS_B2C, ...WORD_GROUPS_EXT, ...WORD_GROUPS_EN, ...WORD_GROUPS_BG };
+export const WORD_GROUPS = { ...WORD_GROUPS_A1, ...WORD_GROUPS_A2, ...WORD_GROUPS_A2B, ...WORD_GROUPS_B, ...WORD_GROUPS_A1X, ...WORD_GROUPS_A2C, ...WORD_GROUPS_B1C, ...WORD_GROUPS_B2C, ...WORD_GROUPS_EXT, ...WORD_GROUPS_EN, ...WORD_GROUPS_BG, ...WORD_GROUPS_JA };
 export const MISSIONS = { ...MISSIONS_A1, ...MISSIONS_A2, ...MISSIONS_A2B, ...MISSIONS_B, ...MISSIONS_A1X, ...MISSIONS_M3 };
 export const LEVELS = [
   { id: 'A1', path: [...PATH, ...PATH_A1_EXTRA, ...PATH_EXT.A1] },
@@ -135,16 +136,18 @@ export const LEVELS = [
 // Втори курс: английски (за хора, които говорят друг език). Нивата идват поетапно.
 export const LEVELS_EN = Object.entries(PATH_EN).map(([id, path]) => ({ id, path }));
 export const LEVELS_BG = Object.entries(PATH_BG).map(([id, path]) => ({ id, path }));
+export const LEVELS_JA = Object.entries(PATH_JA).map(([id, path]) => ({ id, path }));
 export const COURSES = {
   fi: { id: 'fi', levels: LEVELS, speech: 'fi-FI', html: 'fi' },
   en: { id: 'en', levels: LEVELS_EN, speech: 'en-US', html: 'en' },
   bg: { id: 'bg', levels: LEVELS_BG, speech: 'bg-BG', html: 'bg' },
+  ja: { id: 'ja', levels: LEVELS_JA, speech: 'ja-JP', html: 'ja' },
 };
 export const ALL_PATH = LEVELS.flatMap((l) => l.path);
-export function courseOfGroup(group) { return WORD_GROUPS_EN[group] ? 'en' : WORD_GROUPS_BG[group] ? 'bg' : 'fi'; }
+export function courseOfGroup(group) { return WORD_GROUPS_EN[group] ? 'en' : WORD_GROUPS_BG[group] ? 'bg' : WORD_GROUPS_JA[group] ? 'ja' : 'fi'; }
 export function levelGroups(id, course = 'fi') { return COURSES[course].levels.find((l) => l.id === id).path.map((p) => p.group); }
 export function levelOfGroup(group) {
-  const l = [...LEVELS, ...LEVELS_EN, ...LEVELS_BG].find((lv) => lv.path.some((p) => p.group === group));
+  const l = [...LEVELS, ...LEVELS_EN, ...LEVELS_BG, ...LEVELS_JA].find((lv) => lv.path.some((p) => p.group === group));
   return l ? l.id : null;
 }
 

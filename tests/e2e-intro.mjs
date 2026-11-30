@@ -16,7 +16,7 @@ for (const locale of ['bg-BG', 'en-US', 'ar-SA', 'zh-CN', 'ja-JP', 'bn-BD']) {
   await page.reload();
   ok(`${locale}: началният екран се показва`, (await page.locator('.intro').count()) === 1);
   ok(`${locale}: има бутон за пропускане`, (await page.locator('[data-intro-skip]').count()) === 1);
-  ok(`${locale}: първият екран има бутони за избор на език за учене`, [2, 3].includes(await page.locator('[data-intro-course]').count()));
+  ok(`${locale}: първият екран има бутони за избор на език за учене`, [3, 4].includes(await page.locator('[data-intro-course]').count()));
   await page.locator('[data-intro-course]').last().click();
   ok(`${locale}: изборът на език отвежда към втория екран`, (await page.locator('.intro-levels').count()) === 1);
   await page.locator('[data-intro-next]').click();

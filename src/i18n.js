@@ -237,6 +237,28 @@ import { bgc as bgc_uk } from './i18n/bgc/uk.js';
 import { bgc as bgc_fr } from './i18n/bgc/fr.js';
 import { bgc as bgc_bn } from './i18n/bgc/bn.js';
 import { bgc as bgc_en } from './i18n/bgc/en.js';
+import { jac as jac_ja } from './i18n/jac/ja.js';
+import { jac as jac_en } from './i18n/jac/en.js';
+import { jac as jac_bg } from './i18n/jac/bg.js';
+import { jac as jac_ru } from './i18n/jac/ru.js';
+import { jac as jac_ur } from './i18n/jac/ur.js';
+import { jac as jac_ps } from './i18n/jac/ps.js';
+import { jac as jac_prs } from './i18n/jac/prs.js';
+import { jac as jac_hi } from './i18n/jac/hi.js';
+import { jac as jac_vi } from './i18n/jac/vi.js';
+import { jac as jac_lv } from './i18n/jac/lv.js';
+import { jac as jac_lt } from './i18n/jac/lt.js';
+import { jac as jac_pl } from './i18n/jac/pl.js';
+import { jac as jac_es } from './i18n/jac/es.js';
+import { jac as jac_pt } from './i18n/jac/pt.js';
+import { jac as jac_ro } from './i18n/jac/ro.js';
+import { jac as jac_tr } from './i18n/jac/tr.js';
+import { jac as jac_ar } from './i18n/jac/ar.js';
+import { jac as jac_zh } from './i18n/jac/zh.js';
+import { jac as jac_fi } from './i18n/jac/fi.js';
+import { jac as jac_uk } from './i18n/jac/uk.js';
+import { jac as jac_fr } from './i18n/jac/fr.js';
+import { jac as jac_bn } from './i18n/jac/bn.js';
 
 function withExtras(pack, extras) {
   const out = { ...pack, ui: { ...pack.ui }, tests: { ...(pack.tests || {}) }, path: { ...pack.path }, words: { ...pack.words }, missions: { ...pack.missions } };
@@ -290,37 +312,43 @@ for (const [l, e] of Object.entries(BGC)) {
   Object.assign(PACKS[l].words, e.words);
 }
 for (const [l, u] of Object.entries(BGUI)) Object.assign(PACKS[l].ui, { qHowSayBg: u.q, whoLearnsBg: u.who, trialNoteBg: u.note });
-// Екран за избор на език за учене при първо стартиране (заглавие, бележка).
-const PICK = {
-  bg: ['Кой език искаш да учиш?', 'Можеш да го смениш по-късно на началния екран.'],
-  en: ['Which language do you want to learn?', 'You can change it later on the home screen.'],
-  ru: ['Какой язык вы хотите учить?', 'Позже его можно сменить на главном экране.'],
-  uk: ['Яку мову ви хочете вивчати?', 'Згодом її можна змінити на головному екрані.'],
-  fi: ['Mitä kieltä haluat oppia?', 'Voit vaihtaa sen myöhemmin etusivulla.'],
-  ur: ['آپ کون سی زبان سیکھنا چاہتے ہیں؟', 'آپ اسے بعد میں مرکزی اسکرین پر بدل سکتے ہیں۔'],
-  ps: ['تاسو غواړئ کومه ژبه زده کړئ؟', 'تاسو کولی شئ وروسته یې په اصلي پاڼه کې بدل کړئ.'],
-  prs: ['می‌خواهید کدام زبان را یاد بگیرید؟', 'بعداً می‌توانید آن را در صفحهٔ اصلی تغییر دهید.'],
-  hi: ['आप कौन सी भाषा सीखना चाहते हैं?', 'आप इसे बाद में होम स्क्रीन पर बदल सकते हैं।'],
-  vi: ['Bạn muốn học ngôn ngữ nào?', 'Bạn có thể đổi lại sau ở màn hình chính.'],
-  lv: ['Kuru valodu vēlaties mācīties?', 'Vēlāk to varēsiet nomainīt sākuma ekrānā.'],
-  lt: ['Kokios kalbos norite mokytis?', 'Vėliau galėsite ją pakeisti pagrindiniame ekrane.'],
-  pl: ['Jakiego języka chcesz się uczyć?', 'Możesz to zmienić później na ekranie głównym.'],
-  es: ['¿Qué idioma quieres aprender?', 'Puedes cambiarlo más tarde en la pantalla principal.'],
-  pt: ['Que idioma você quer aprender?', 'Você pode mudar depois na tela inicial.'],
-  ro: ['Ce limbă vrei să înveți?', 'O poți schimba mai târziu pe ecranul principal.'],
-  tr: ['Hangi dili öğrenmek istiyorsunuz?', 'Daha sonra ana ekrandan değiştirebilirsiniz.'],
-  ar: ['أي لغة تريد أن تتعلم؟', 'يمكنك تغييرها لاحقًا من الشاشة الرئيسية.'],
-  zh: ['你想学习哪种语言？', '之后可以在主屏幕上更改。'],
-  ja: ['どの言語を学びたいですか？', 'あとでホーム画面で変更できます。'],
-  fr: ['Quelle langue voulez-vous apprendre ?', 'Vous pourrez la changer plus tard sur l’écran d’accueil.'],
-  bn: ['আপনি কোন ভাষা শিখতে চান?', 'পরে হোম স্ক্রিনে এটি বদলাতে পারবেন।'],
-};
-for (const [l, [h, n]] of Object.entries(PICK)) if (PACKS[l]) Object.assign(PACKS[l].ui, { pickCourseH: h, pickCourseNote: n });
+const JAC = { ja: jac_ja, en: jac_en, bg: jac_bg, ru: jac_ru, ur: jac_ur, ps: jac_ps, prs: jac_prs, hi: jac_hi, vi: jac_vi, lv: jac_lv, lt: jac_lt, pl: jac_pl, es: jac_es, pt: jac_pt, ro: jac_ro, tr: jac_tr, ar: jac_ar, zh: jac_zh, fi: jac_fi, uk: jac_uk, fr: jac_fr, bn: jac_bn };
+for (const [l, e] of Object.entries(JAC)) {
+  Object.assign(PACKS[l].path, e.path);
+  Object.assign(PACKS[l].words, e.words);
+}
 export const SUPPORTED = Object.keys(PACKS);
+// Тексти за курса по японски във всички езици на интерфейса.
+const JAUI = {
+  ja: {"name": "日本語", "q": "「{tr}」は日本語で何と言いますか？", "who": "誰が日本語を学びますか？あとで変更できます。", "note": "これは試用版です。日本語の文章はまだ先生に確認されていません。進み具合はこの端末にのみ保存されます。"},
+  bg: {"name": "Японски", "q": "Как се казва „{tr}“ на японски?", "who": "Кой ще учи японски? Можеш да го смениш по-късно.", "note": "Това е пробна версия. Японските текстове още не са проверени от учител. Напредъкът се пази само на това устройство."},
+  en: {"name": "Japanese", "q": "How do you say “{tr}” in Japanese?", "who": "Who will be learning Japanese? You can change this later.", "note": "This is a trial version. The Japanese texts have not been checked by a teacher yet. Progress is kept only on this device."},
+  ru: {"name": "Японский", "q": "Как будет «{tr}» по-японски?", "who": "Кто будет учить японский? Это можно изменить позже.", "note": "Это пробная версия. Японские тексты ещё не проверены учителем. Прогресс хранится только на этом устройстве."},
+  uk: {"name": "Японська", "q": "Як буде «{tr}» японською?", "who": "Хто вивчатиме японську? Це можна змінити пізніше.", "note": "Це пробна версія. Японські тексти ще не перевірені вчителем. Прогрес зберігається лише на цьому пристрої."},
+  fi: {"name": "Japani", "q": "Miten sanotaan ”{tr}” japaniksi?", "who": "Kuka opiskelee japania? Voit vaihtaa tämän myöhemmin.", "note": "Tämä on kokeiluversio. Opettaja ei ole vielä tarkistanut japaninkielisiä tekstejä. Edistyminen tallentuu vain tälle laitteelle."},
+  ur: {"name": "جاپانی", "q": "«{tr}» کو جاپانی میں کیسے کہتے ہیں؟", "who": "جاپانی کون سیکھے گا؟ آپ اسے بعد میں بدل سکتے ہیں۔", "note": "یہ آزمائشی ورژن ہے۔ جاپانی متن کو ابھی کسی استاد نے نہیں جانچا۔ پیش رفت صرف اسی آلے پر محفوظ رہتی ہے۔"},
+  ps: {"name": "جاپاني", "q": "«{tr}» په جاپاني کې څنګه وايي؟", "who": "جاپاني څوک زده کوي؟ تاسو کولی شئ وروسته یې بدل کړئ.", "note": "دا آزموینه نسخه ده. جاپاني متنونه تر اوسه د ښوونکي له خوا نه دي کتل شوي. پرمختګ یوازې پر همدې وسیله ساتل کیږي."},
+  prs: {"name": "جاپانی", "q": "«{tr}» به جاپانی چه می‌شود؟", "who": "چه کسی جاپانی یاد می‌گیرد؟ بعداً می‌توانید آن را تغییر دهید.", "note": "این نسخهٔ آزمایشی است. متن‌های جاپانی هنوز توسط معلم بررسی نشده‌اند. پیشرفت فقط روی همین دستگاه ذخیره می‌شود."},
+  hi: {"name": "जापानी", "q": "«{tr}» को जापानी में कैसे कहते हैं?", "who": "जापानी कौन सीखेगा? आप इसे बाद में बदल सकते हैं।", "note": "यह परीक्षण संस्करण है। जापानी पाठ अभी किसी शिक्षक ने जाँचे नहीं हैं। प्रगति केवल इसी डिवाइस पर रहती है।"},
+  vi: {"name": "Tiếng Nhật", "q": "“{tr}” nói thế nào bằng tiếng Nhật?", "who": "Ai sẽ học tiếng Nhật? Bạn có thể đổi lại sau.", "note": "Đây là bản dùng thử. Các văn bản tiếng Nhật chưa được giáo viên kiểm tra. Tiến độ chỉ được lưu trên thiết bị này."},
+  lv: {"name": "Japāņu valoda", "q": "Kā japāņu valodā sakāms “{tr}”?", "who": "Kas mācīsies japāņu valodu? To var mainīt vēlāk.", "note": "Šī ir izmēģinājuma versija. Japāņu tekstus skolotājs vēl nav pārbaudījis. Progress tiek saglabāts tikai šajā ierīcē."},
+  lt: {"name": "Japonų kalba", "q": "Kaip japoniškai pasakyti „{tr}“?", "who": "Kas mokysis japonų kalbos? Tai galima pakeisti vėliau.", "note": "Tai bandomoji versija. Japoniškų tekstų mokytojas dar nepatikrino. Pažanga saugoma tik šiame įrenginyje."},
+  pl: {"name": "Japoński", "q": "Jak powiedzieć „{tr}” po japońsku?", "who": "Kto będzie się uczyć japońskiego? Możesz to zmienić później.", "note": "To wersja próbna. Teksty japońskie nie zostały jeszcze sprawdzone przez nauczyciela. Postępy są zapisywane tylko na tym urządzeniu."},
+  es: {"name": "Japonés", "q": "¿Cómo se dice «{tr}» en japonés?", "who": "¿Quién va a aprender japonés? Puedes cambiarlo más tarde.", "note": "Esta es una versión de prueba. Los textos en japonés aún no los ha revisado un profesor. El progreso se guarda solo en este dispositivo."},
+  pt: {"name": "Japonês", "q": "Como se diz «{tr}» em japonês?", "who": "Quem vai aprender japonês? Você pode mudar isso depois.", "note": "Esta é uma versão de teste. Os textos em japonês ainda não foram revisados por um professor. O progresso é guardado apenas neste dispositivo."},
+  ro: {"name": "Japoneză", "q": "Cum se spune „{tr}” în japoneză?", "who": "Cine va învăța japoneza? Poți schimba mai târziu.", "note": "Aceasta este o versiune de probă. Textele în japoneză nu au fost încă verificate de un profesor. Progresul este păstrat doar pe acest dispozitiv."},
+  tr: {"name": "Japonca", "q": "“{tr}” Japoncada nasıl denir?", "who": "Japonca’yı kim öğrenecek? Bunu sonra değiştirebilirsiniz.", "note": "Bu bir deneme sürümüdür. Japonca metinler henüz bir öğretmen tarafından kontrol edilmedi. İlerleme yalnızca bu cihazda saklanır."},
+  ar: {"name": "اليابانية", "q": "كيف تقول «{tr}» بالياباني؟", "who": "من سيتعلم اليابانية؟ يمكنك تغيير ذلك لاحقًا.", "note": "هذه نسخة تجريبية. لم يراجع معلم النصوص اليابانية بعد. يُحفظ التقدّم على هذا الجهاز فقط."},
+  zh: {"name": "日语", "q": "“{tr}”用日语怎么说？", "who": "谁来学日语？以后可以更改。", "note": "这是试用版。日语文本尚未经过老师检查。学习进度仅保存在此设备上。"},
+  fr: {"name": "Japonais", "q": "Comment dit-on « {tr} » en japonais ?", "who": "Qui va apprendre le japonais ? Vous pourrez le changer plus tard.", "note": "Ceci est une version d’essai. Les textes japonais n’ont pas encore été vérifiés par un enseignant. La progression est enregistrée uniquement sur cet appareil."},
+  bn: {"name": "জাপানি", "q": "“{tr}” জাপানি ভাষায় কীভাবে বলে?", "who": "কে জাপানি শিখবে? আপনি পরে এটি বদলাতে পারবেন।", "note": "এটি পরীক্ষামূলক সংস্করণ। জাপানি লেখাগুলো এখনও কোনো শিক্ষক যাচাই করেননি। অগ্রগতি শুধু এই ডিভাইসে সংরক্ষিত থাকে।"},
+};
+for (const [l, u] of Object.entries(JAUI)) Object.assign(PACKS[l].ui, { qHowSayJa: u.q, whoLearnsJa: u.who, trialNoteJa: u.note });
+
 
 // Как се казва „английски“ на всеки език (за заглавието на курса).
 const EN_NAME = { bg: 'Английски', ru: 'Английский', ur: 'انگریزی', ps: 'انګلیسي', prs: 'انگلیسی', hi: 'अंग्रेज़ी', vi: 'Tiếng Anh', lv: 'Angļu valoda', lt: 'Anglų kalba', pl: 'Angielski', es: 'Inglés', pt: 'Inglês', ro: 'Engleză', tr: 'İngilizce', ar: 'الإنجليزية', zh: '英语', ja: '英語', en: 'English', uk: 'Англійська', fi: 'Englanti', fr: 'Anglais', bn: 'ইংরেজি' };
-export function courseTitle(course, level) { return (course === 'en' ? EN_NAME[current] || EN_NAME.en : course === 'bg' ? (BGUI[current] || BGUI.en).name : '') + ', ' + level; }
+export function courseTitle(course, level) { return (course === 'en' ? EN_NAME[current] || EN_NAME.en : course === 'bg' ? (BGUI[current] || BGUI.en).name : course === 'ja' ? (JAUI[current] || JAUI.en).name : '') + ', ' + level; }
 
 // Име на езика на самия език; посока на писане; код за html lang.
 // Латинско (английско) име – показва се до името на езика само за езиците, които не се пишат с латиница.
