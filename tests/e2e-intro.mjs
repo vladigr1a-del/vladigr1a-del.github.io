@@ -16,20 +16,19 @@ for (const locale of ['bg-BG', 'en-US', 'ar-SA', 'zh-CN', 'ja-JP', 'bn-BD']) {
   await page.reload();
   ok(`${locale}: началният екран се показва`, (await page.locator('.intro').count()) === 1);
   ok(`${locale}: има бутон за пропускане`, (await page.locator('[data-intro-skip]').count()) === 1);
-  await page.locator('[data-intro-next]').click(); await page.locator('[data-intro-next]').click();
+  ok(`${locale}: първият екран има бутони за избор на език за учене`, [2, 3].includes(await page.locator('[data-intro-course]').count()));
+  await page.locator('[data-intro-course]').last().click();
+  ok(`${locale}: изборът на език отвежда към втория екран`, (await page.locator('.intro-levels').count()) === 1);
+  await page.locator('[data-intro-next]').click();
   ok(`${locale}: на третия екран няма „пропусни“`, (await page.locator('[data-intro-skip]').count()) === 0);
   ok(`${locale}: без хоризонтално превъртане`, !(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1)));
   await page.locator('[data-intro-next]').click();
-  ok(`${locale}: след края идва изборът на език за учене`, (await page.locator('.intro').count()) === 0 && [2, 3].includes(await page.locator('#app button').count()));
-  await page.locator('#app button').first().click();
   ok(`${locale}: след края идва изборът на възраст`, (await page.locator('.intro').count()) === 0 && (await page.locator('#app button').count()) >= 3);
   await page.locator('#app button').nth(1).click();
   // втори път: пак се показва, пропуска се направо към началния екран
   await page.reload();
   ok(`${locale}: показва се и при следващо отваряне`, (await page.locator('.intro').count()) === 1);
   await page.locator('[data-intro-skip]').click();
-  ok(`${locale}: при следващо отваряне пак се пита за език`, [2, 3].includes(await page.locator('#app button').count()));
-  await page.locator('#app button').first().click();
   ok(`${locale}: пропускането води към началния екран`, (await page.locator('.intro').count()) === 0 && (await page.locator('[data-course-switch]').count()) === 1);
   ok(`${locale}: няма грешки`, errors.length === 0, errors.join(' | '));
   await ctx.close();

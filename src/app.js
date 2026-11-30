@@ -129,7 +129,7 @@ function intro(after) {
   let i = 0;
   const done = () => { introSeen = true; after(); };
   const art = [
-    () => el('div', { class: 'intro-art' }, ...[['Hei', 'fi'], ['Hello', 'en'], ['Здравей', 'bg']].map(([w, l], k) => el('span', { class: 'intro-chip', lang: l, style: 'animation-delay:' + k * 0.35 + 's' }, w))),
+    () => el('div', { class: 'intro-art' }, ...[['Suomi', 'fi'], ['English', 'en'], ['Български', 'bg']].filter(([, l]) => l !== I.getLang()).map(([w, l], k) => el('button', { class: 'intro-chip' + (E.getCourse() === l ? ' primary' : ''), 'data-intro-course': l, lang: l, style: 'animation-delay:' + k * 0.35 + 's', onclick: () => { E.setCourse(l); i += 1; draw(); } }, w))),
     () => el('div', { class: 'intro-art intro-levels' }, ...['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].map((l, k) => el('span', { class: 'intro-step', style: 'animation-delay:' + k * 0.25 + 's; height:' + (28 + k * 14) + 'px' }, l))),
     () => el('div', { class: 'intro-art' }, el('div', { class: 'intro-card' }, '✓'), el('div', { class: 'intro-card c2' }, '↻')),
   ];
@@ -866,19 +866,7 @@ function settings() {
 /* ---------- старт ---------- */
 E.requestPersist();
 applyLang();
-// Екран за избор на език за учене – показва се при всяко отваряне, след началните екрани
-function coursePicker(after) {
-  const names = [['fi', 'Suomi', 'Finnish'], ['en', 'English', 'English'], ['bg', 'Български', 'Bulgarian']].filter(([c]) => c !== I.getLang());
-  show(
-    el('h1', { text: t('pickCourseH') }),
-    el('p', { class: 'muted', style: 'margin:6px 0 16px', text: t('pickCourseNote') }),
-    ...names.map(([c, name, latin]) => el('button', {
-      lang: c, class: c === E.getCourse() ? 'primary' : '',
-      style: 'margin-bottom:10px; text-align:start; width:100%',
-      onclick: () => { E.setCourse(c); after(); },
-    }, el('b', { text: name }), el('div', { class: 'muted small', text: latin }))));
-}
-const afterIntro = () => { const go = () => { if (E.getState().age) { applyScale(); home(); } else onboarding(); }; if (/[?&]nointro/.test(location.search)) go(); else coursePicker(go); };
+const afterIntro = () => { if (E.getState().age) { applyScale(); home(); } else onboarding(); };
 if (/[?&]nointro/.test(location.search)) afterIntro(); else intro(afterIntro); // ?nointro – само за автоматичните проверки
 
 if ('serviceWorker' in navigator) {

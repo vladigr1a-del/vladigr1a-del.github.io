@@ -155,3 +155,5 @@ h3 { font-size: calc(1.05rem * var(--s)); font-weight: 600; }
 @keyframes intro-grow { to { transform:scaleY(1); } }
 @keyframes intro-float { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-10px); } }
 @media (prefers-reduced-motion: reduce) { .intro-chip,.intro-step,.intro-card { animation:none; opacity:1; transform:none; } }
+button.intro-chip { width:auto; min-height:0; margin:0; }
+.intro-art { flex-wrap:wrap; }
