@@ -266,8 +266,6 @@ function home() {
       el('h1', { text: course !== 'fi' ? I.courseTitle(course, curLevel) : t('appTitle').replace(/A1$/, curLevel) }),
       el('button', { class: 'icon ghost', 'aria-label': t('settingsAria'), onclick: settings }, icon('gear'))),
     trialBanner(),
-    el('div', { class: 'spread', style: 'gap:8px; margin-bottom:12px', 'data-course-switch': '1' },
-      ...[['fi', 'Suomi'], ['en', 'English'], ['bg', 'Български']].filter(([c]) => c !== I.getLang()).map(([c, name]) => el('button', { class: c === course ? 'primary' : '', style: 'flex:1', 'aria-pressed': String(c === course), lang: c, onclick: () => { if (c !== course) { E.setCourse(c); curLevel = null; home(); } } }, name))),
     tabs,
     counterCard(lg(curLevel)),
     surpriseCard,

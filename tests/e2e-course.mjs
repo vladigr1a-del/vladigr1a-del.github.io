@@ -13,13 +13,13 @@ for (const locale of ['bg-BG', 'ru-RU', 'ar-SA', 'zh-CN', 'ps-AF', 'uk-UA', 'fr-
   const errors = [];
   page.on('pageerror', (e) => errors.push(String(e)));
   page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
-  await page.goto(URL);
+  await page.goto(URL + (URL.includes('?') ? '&' : '?') + 'nointro=1');
   await page.evaluate(() => localStorage.clear());
   await page.reload();
   await page.evaluate(() => { window.__app.home(); });
   const sw = await page.locator('[data-course-switch]').count();
   if (locale === 'en-US' || locale === 'fi-FI') {
-    ok(`${locale}: превключвателят е скрит`, sw === 0);
+    ok(`${locale}: превключвателят няма бутон за курса на езика на интерфейса`, sw === 0 && (await page.locator(`[data-course-switch] button[lang="${locale === 'en-US' ? 'en' : 'fi'}"]`).count()) === 0);
     if (locale === 'fi-FI') {
       const f = await page.evaluate(() => ({ course: window.__app.E.getCourse(), n: window.__app.E.allWords().length, items: document.querySelectorAll('#app .item').length, first: document.querySelector('#app .item')?.innerText || '' }));
       ok(`${locale}: курсът е само английски`, f.course === 'en');
@@ -28,8 +28,8 @@ for (const locale of ['bg-BG', 'ru-RU', 'ar-SA', 'zh-CN', 'ps-AF', 'uk-UA', 'fr-
       ok(`${locale}: заглавието е на финландски`, /Tervehdykset|Tervehdys/i.test(f.first), f.first.replace(/\n/g, ' | '));
     }
   } else {
-    ok(`${locale}: има превключвател на курс`, sw === 1);
-    await page.locator('[data-course-switch] button[lang="en"]').click();
+    ok(`${locale}: началният екран няма бутони за смяна на курс`, sw === 0);
+    await page.evaluate(() => { window.__app.E.setCourse('en'); window.__app.home(); });
     const info = await page.evaluate(() => {
       const items = [...document.querySelectorAll('#app .item')];
       return { n: items.length, first: items[0]?.innerText || '', course: window.__app.E.getCourse(), lang: document.querySelector('#app [lang="en"]') ? 1 : 0 };
