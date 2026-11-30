@@ -28,6 +28,8 @@ for (const locale of ['bg-BG', 'en-US', 'ar-SA', 'zh-CN', 'ja-JP', 'bn-BD']) {
   await page.reload();
   ok(`${locale}: показва се и при следващо отваряне`, (await page.locator('.intro').count()) === 1);
   await page.locator('[data-intro-skip]').click();
+  ok(`${locale}: при следващо отваряне пак се пита за език`, [2, 3].includes(await page.locator('#app button').count()));
+  await page.locator('#app button').first().click();
   ok(`${locale}: пропускането води към началния екран`, (await page.locator('.intro').count()) === 0 && (await page.locator('[data-course-switch]').count()) === 1);
   ok(`${locale}: няма грешки`, errors.length === 0, errors.join(' | '));
   await ctx.close();
