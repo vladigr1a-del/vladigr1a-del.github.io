@@ -57,8 +57,8 @@ export function resetAll() {
 
 export function setAge(age) { state.age = age; save(); }
 export function setLangPref(lang) { state.lang = lang; save(); }
-export function getCourse() { return state.course === 'en' ? 'en' : 'fi'; }
-export function setCourse(c) { state.course = c === 'en' ? 'en' : 'fi'; save(); }
+export function getCourse() { return state.course === 'en' || state.course === 'bg' ? state.course : 'fi'; }
+export function setCourse(c) { state.course = c === 'en' || c === 'bg' ? c : 'fi'; save(); }
 
 export function today() {
   const d = new Date();
@@ -109,7 +109,7 @@ export function allWords() {
     if (courseOfGroup(gid) !== course) continue;
     WORD_GROUPS[gid].words.forEach((raw, idx) => {
       // Думите в курса по английски могат да имат пояснение в скоби; то не се показва и не се изговаря.
-      const fi = course === 'en' ? raw.replace(/\s*\([^)]*\)\s*$/, '') : raw;
+      const fi = course !== 'fi' ? raw.replace(/\s*\([^)]*\)\s*$/, '') : raw;
       // tr е значението на езика на приложението
       out.push({ id: gid + ':' + raw, group: gid, fi, tr: wordMeaning(gid, idx) });
     });

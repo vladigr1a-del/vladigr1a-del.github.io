@@ -119,11 +119,14 @@ function counterCard(group, title) {
       el('div', { class: 'stat' }, el('b', { text: String(c.fresh) }), el('span', { text: t('fresh') }))));
 }
 
+// Ключ на текст според курса: основен за финландския, с наставка за другите (qHowSayEn, qHowSayBg)
+function courseKey(base) { const c = E.getCourse(); return c === 'en' ? base + 'En' : c === 'bg' ? base + 'Bg' : base; }
+
 /* ---------- начало ---------- */
 function onboarding() {
   show(
     el('h1', { text: t('welcome') }),
-    el('p', { class: 'muted', style: 'margin:6px 0 16px', text: t(E.getCourse() === 'en' ? 'whoLearnsEn' : 'whoLearns') }),
+    el('p', { class: 'muted', style: 'margin:6px 0 16px', text: t(courseKey('whoLearns')) }),
     ...['kid', 'adult', 'senior'].map((k) =>
       el('button', {
         style: 'margin-bottom:10px; text-align:start',
@@ -181,8 +184,8 @@ function progLine(p, st) {
 function home() {
   applyScale();
   E.ensureTrial();
-  if (E.getCourse() === 'en' && I.getLang() === 'en') E.setCourse('fi');
-  if (E.getCourse() === 'fi' && I.getLang() === 'fi') E.setCourse('en'); // финландски интерфейс: финландският курс се скрива
+  // курсът на езика на интерфейса се скрива (английски интерфейс – без английски курс и т.н.)
+  if (E.getCourse() === I.getLang()) E.setCourse(['fi', 'en', 'bg'].find((c) => c !== I.getLang()));
   const course = E.getCourse();
   const LV = COURSES[course].levels;
   const lg = (id) => levelGroups(id, course);
@@ -234,11 +237,11 @@ function home() {
 
   show(
     el('div', { class: 'spread', style: 'margin-bottom:12px' },
-      el('h1', { text: course === 'en' ? I.courseTitle('en', curLevel) : t('appTitle').replace(/A1$/, curLevel) }),
+      el('h1', { text: course !== 'fi' ? I.courseTitle(course, curLevel) : t('appTitle').replace(/A1$/, curLevel) }),
       el('button', { class: 'icon ghost', 'aria-label': t('settingsAria'), onclick: settings }, icon('gear'))),
     trialBanner(),
-    I.getLang() !== 'en' && I.getLang() !== 'fi' ? el('div', { class: 'spread', style: 'gap:8px; margin-bottom:12px', 'data-course-switch': '1' },
-      ...[['fi', 'Suomi'], ['en', 'English']].map(([c, name]) => el('button', { class: c === course ? 'primary' : '', style: 'flex:1', 'aria-pressed': String(c === course), lang: c, onclick: () => { if (c !== course) { E.setCourse(c); curLevel = null; home(); } } }, name))) : null,
+    el('div', { class: 'spread', style: 'gap:8px; margin-bottom:12px', 'data-course-switch': '1' },
+      ...[['fi', 'Suomi'], ['en', 'English'], ['bg', 'Български']].filter(([c]) => c !== I.getLang()).map(([c, name]) => el('button', { class: c === course ? 'primary' : '', style: 'flex:1', 'aria-pressed': String(c === course), lang: c, onclick: () => { if (c !== course) { E.setCourse(c); curLevel = null; home(); } } }, name))),
     tabs,
     counterCard(lg(curLevel)),
     surpriseCard,
@@ -628,7 +631,7 @@ function sessionRun(group, back, surprise, kind, lvGroups) {
       const key = isPic ? 'fi' : 'tr';
       const ans = w[key];
       if (isPic) {
-        body.append(el('p', { class: 'prompt', text: t(E.getCourse() === 'en' ? 'qHowSayEn' : 'qHowSay', { tr: w.tr }) }),
+        body.append(el('p', { class: 'prompt', text: t(courseKey('qHowSay'), { tr: w.tr }) }),
           el('div', { class: 'bigword', style: 'font-size:72px; padding:20px' }, EMOJI[w.fi]));
       } else {
         body.append(el('p', { class: 'prompt', text: t('listenWord') }),
@@ -661,7 +664,7 @@ function sessionRun(group, back, surprise, kind, lvGroups) {
       shuffle(ws).forEach((x) => colB.append(mk(x, 'tr')));
       body.append(el('div', { style: 'display:grid; grid-template-columns:1fr 1fr; gap:8px' }, colA, colB));
     } else if (tk.type === 'tr' || tk.type === 'fi') {
-      const q = tk.type === 'tr' ? t('qMeaning', { fi: I.iso(w.fi) }) : t(E.getCourse() === 'en' ? 'qHowSayEn' : 'qHowSay', { tr: w.tr });
+      const q = tk.type === 'tr' ? t('qMeaning', { fi: I.iso(w.fi) }) : t(courseKey('qHowSay'), { tr: w.tr });
       const key = tk.type === 'tr' ? 'tr' : 'fi';
       const ans = w[key];
       body.append(el('p', { class: 'prompt', text: q }));
@@ -830,7 +833,7 @@ function settings() {
     backupBlock(),
     restoreBlock(),
     resetBtn,
-    el('p', { class: 'muted small', style: 'margin-top:18px', text: t(E.getCourse() === 'en' ? 'trialNoteEn' : 'trialNote') }),
+    el('p', { class: 'muted small', style: 'margin-top:18px', text: t(courseKey('trialNote')) }),
     el('p', { class: 'muted small', style: 'margin-top:14px', text: '© 2026 Vladimir Georgiev. All rights reserved.' }));
 }
 

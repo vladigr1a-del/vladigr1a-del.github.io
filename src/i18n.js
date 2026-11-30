@@ -215,6 +215,29 @@ import { enc as enc_zh } from './i18n/enc/zh.js';
 import { enc as enc_ja } from './i18n/enc/ja.js';
 import { enc as enc_fi } from './i18n/enc/fi.js';
 
+import { BGUI } from './i18n/bgui.js';
+import { bgc as bgc_ru } from './i18n/bgc/ru.js';
+import { bgc as bgc_ur } from './i18n/bgc/ur.js';
+import { bgc as bgc_ps } from './i18n/bgc/ps.js';
+import { bgc as bgc_prs } from './i18n/bgc/prs.js';
+import { bgc as bgc_hi } from './i18n/bgc/hi.js';
+import { bgc as bgc_vi } from './i18n/bgc/vi.js';
+import { bgc as bgc_lv } from './i18n/bgc/lv.js';
+import { bgc as bgc_lt } from './i18n/bgc/lt.js';
+import { bgc as bgc_pl } from './i18n/bgc/pl.js';
+import { bgc as bgc_es } from './i18n/bgc/es.js';
+import { bgc as bgc_pt } from './i18n/bgc/pt.js';
+import { bgc as bgc_ro } from './i18n/bgc/ro.js';
+import { bgc as bgc_tr } from './i18n/bgc/tr.js';
+import { bgc as bgc_ar } from './i18n/bgc/ar.js';
+import { bgc as bgc_zh } from './i18n/bgc/zh.js';
+import { bgc as bgc_ja } from './i18n/bgc/ja.js';
+import { bgc as bgc_fi } from './i18n/bgc/fi.js';
+import { bgc as bgc_uk } from './i18n/bgc/uk.js';
+import { bgc as bgc_fr } from './i18n/bgc/fr.js';
+import { bgc as bgc_bn } from './i18n/bgc/bn.js';
+import { bgc as bgc_en } from './i18n/bgc/en.js';
+
 function withExtras(pack, extras) {
   const out = { ...pack, ui: { ...pack.ui }, tests: { ...(pack.tests || {}) }, path: { ...pack.path }, words: { ...pack.words }, missions: { ...pack.missions } };
   for (const x of extras) {
@@ -261,11 +284,17 @@ for (const [l, e] of Object.entries(ENC)) {
   Object.assign(PACKS[l].path, e.path);
   Object.assign(PACKS[l].words, e.words);
 }
+const BGC = { ru: bgc_ru, ur: bgc_ur, ps: bgc_ps, prs: bgc_prs, hi: bgc_hi, vi: bgc_vi, lv: bgc_lv, lt: bgc_lt, pl: bgc_pl, es: bgc_es, pt: bgc_pt, ro: bgc_ro, tr: bgc_tr, ar: bgc_ar, zh: bgc_zh, ja: bgc_ja, fi: bgc_fi, uk: bgc_uk, fr: bgc_fr, bn: bgc_bn, en: bgc_en };
+for (const [l, e] of Object.entries(BGC)) {
+  Object.assign(PACKS[l].path, e.path);
+  Object.assign(PACKS[l].words, e.words);
+}
+for (const [l, u] of Object.entries(BGUI)) Object.assign(PACKS[l].ui, { qHowSayBg: u.q, whoLearnsBg: u.who, trialNoteBg: u.note });
 export const SUPPORTED = Object.keys(PACKS);
 
 // Как се казва „английски“ на всеки език (за заглавието на курса).
 const EN_NAME = { bg: 'Английски', ru: 'Английский', ur: 'انگریزی', ps: 'انګلیسي', prs: 'انگلیسی', hi: 'अंग्रेज़ी', vi: 'Tiếng Anh', lv: 'Angļu valoda', lt: 'Anglų kalba', pl: 'Angielski', es: 'Inglés', pt: 'Inglês', ro: 'Engleză', tr: 'İngilizce', ar: 'الإنجليزية', zh: '英语', ja: '英語', en: 'English', uk: 'Англійська', fi: 'Englanti', fr: 'Anglais', bn: 'ইংরেজি' };
-export function courseTitle(course, level) { return (course === 'en' ? EN_NAME[current] || EN_NAME.en : '') + ', ' + level; }
+export function courseTitle(course, level) { return (course === 'en' ? EN_NAME[current] || EN_NAME.en : course === 'bg' ? (BGUI[current] || BGUI.en).name : '') + ', ' + level; }
 
 // Име на езика на самия език; посока на писане; код за html lang.
 // Латинско (английско) име – показва се до името на езика само за езиците, които не се пишат с латиница.
