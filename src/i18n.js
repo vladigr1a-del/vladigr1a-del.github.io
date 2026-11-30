@@ -290,6 +290,32 @@ for (const [l, e] of Object.entries(BGC)) {
   Object.assign(PACKS[l].words, e.words);
 }
 for (const [l, u] of Object.entries(BGUI)) Object.assign(PACKS[l].ui, { qHowSayBg: u.q, whoLearnsBg: u.who, trialNoteBg: u.note });
+// Екран за избор на език за учене при първо стартиране (заглавие, бележка).
+const PICK = {
+  bg: ['Кой език искаш да учиш?', 'Можеш да го смениш по-късно на началния екран.'],
+  en: ['Which language do you want to learn?', 'You can change it later on the home screen.'],
+  ru: ['Какой язык вы хотите учить?', 'Позже его можно сменить на главном экране.'],
+  uk: ['Яку мову ви хочете вивчати?', 'Згодом її можна змінити на головному екрані.'],
+  fi: ['Mitä kieltä haluat oppia?', 'Voit vaihtaa sen myöhemmin etusivulla.'],
+  ur: ['آپ کون سی زبان سیکھنا چاہتے ہیں؟', 'آپ اسے بعد میں مرکزی اسکرین پر بدل سکتے ہیں۔'],
+  ps: ['تاسو غواړئ کومه ژبه زده کړئ؟', 'تاسو کولی شئ وروسته یې په اصلي پاڼه کې بدل کړئ.'],
+  prs: ['می‌خواهید کدام زبان را یاد بگیرید؟', 'بعداً می‌توانید آن را در صفحهٔ اصلی تغییر دهید.'],
+  hi: ['आप कौन सी भाषा सीखना चाहते हैं?', 'आप इसे बाद में होम स्क्रीन पर बदल सकते हैं।'],
+  vi: ['Bạn muốn học ngôn ngữ nào?', 'Bạn có thể đổi lại sau ở màn hình chính.'],
+  lv: ['Kuru valodu vēlaties mācīties?', 'Vēlāk to varēsiet nomainīt sākuma ekrānā.'],
+  lt: ['Kokios kalbos norite mokytis?', 'Vėliau galėsite ją pakeisti pagrindiniame ekrane.'],
+  pl: ['Jakiego języka chcesz się uczyć?', 'Możesz to zmienić później na ekranie głównym.'],
+  es: ['¿Qué idioma quieres aprender?', 'Puedes cambiarlo más tarde en la pantalla principal.'],
+  pt: ['Que idioma você quer aprender?', 'Você pode mudar depois na tela inicial.'],
+  ro: ['Ce limbă vrei să înveți?', 'O poți schimba mai târziu pe ecranul principal.'],
+  tr: ['Hangi dili öğrenmek istiyorsunuz?', 'Daha sonra ana ekrandan değiştirebilirsiniz.'],
+  ar: ['أي لغة تريد أن تتعلم؟', 'يمكنك تغييرها لاحقًا من الشاشة الرئيسية.'],
+  zh: ['你想学习哪种语言？', '之后可以在主屏幕上更改。'],
+  ja: ['どの言語を学びたいですか？', 'あとでホーム画面で変更できます。'],
+  fr: ['Quelle langue voulez-vous apprendre ?', 'Vous pourrez la changer plus tard sur l’écran d’accueil.'],
+  bn: ['আপনি কোন ভাষা শিখতে চান?', 'পরে হোম স্ক্রিনে এটি বদলাতে পারবেন।'],
+};
+for (const [l, [h, n]] of Object.entries(PICK)) if (PACKS[l]) Object.assign(PACKS[l].ui, { pickCourseH: h, pickCourseNote: n });
 export const SUPPORTED = Object.keys(PACKS);
 
 // Как се казва „английски“ на всеки език (за заглавието на курса).

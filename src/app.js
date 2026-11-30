@@ -866,7 +866,19 @@ function settings() {
 /* ---------- старт ---------- */
 E.requestPersist();
 applyLang();
-const afterIntro = () => { if (E.getState().age) { applyScale(); home(); } else onboarding(); };
+// Екран за избор на език за учене – при първо отваряне (още няма избрана възраст)
+function coursePicker(after) {
+  const names = [['fi', 'Suomi', 'Finnish'], ['en', 'English', 'English'], ['bg', 'Български', 'Bulgarian']].filter(([c]) => c !== I.getLang());
+  show(
+    el('h1', { text: t('pickCourseH') }),
+    el('p', { class: 'muted', style: 'margin:6px 0 16px', text: t('pickCourseNote') }),
+    ...names.map(([c, name, latin]) => el('button', {
+      lang: c,
+      style: 'margin-bottom:10px; text-align:start; width:100%',
+      onclick: () => { E.setCourse(c); after(); },
+    }, el('b', { text: name }), el('div', { class: 'muted small', text: latin }))));
+}
+const afterIntro = () => { if (E.getState().age) { applyScale(); home(); } else if (/[?&]nointro/.test(location.search)) onboarding(); else coursePicker(onboarding); };
 if (/[?&]nointro/.test(location.search)) afterIntro(); else intro(afterIntro); // ?nointro – само за автоматичните проверки
 
 if ('serviceWorker' in navigator) {
