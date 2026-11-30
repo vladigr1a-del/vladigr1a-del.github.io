@@ -1,3 +1,4 @@
+import { INTRO } from './i18n/intro.js';
 import { PATH, MISSIONS, WORD_GROUPS, LEVELS, COURSES, levelGroups, levelOfGroup, testsOf } from './content.js';
 import { CONFIG, paywallOn, setTestPaywall } from './config.js';
 
@@ -121,6 +122,31 @@ function counterCard(group, title) {
 
 // Ключ на текст според курса: основен за финландския, с наставка за другите (qHowSayEn, qHowSayBg)
 function courseKey(base) { const c = E.getCourse(); return c === 'en' ? base + 'En' : c === 'bg' ? base + 'Bg' : base; }
+
+/* ---------- анимиран начален екран (показва се при всяко отваряне, може да се пропусне) ---------- */
+function intro(after) {
+  const T = INTRO[I.getLang()] || INTRO.en;
+  let i = 0;
+  const done = () => { introSeen = true; after(); };
+  const art = [
+    () => el('div', { class: 'intro-art' }, ...[['Hei', 'fi'], ['Hello', 'en'], ['Здравей', 'bg']].map(([w, l], k) => el('span', { class: 'intro-chip', lang: l, style: 'animation-delay:' + k * 0.35 + 's' }, w))),
+    () => el('div', { class: 'intro-art intro-levels' }, ...['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].map((l, k) => el('span', { class: 'intro-step', style: 'animation-delay:' + k * 0.25 + 's; height:' + (28 + k * 14) + 'px' }, l))),
+    () => el('div', { class: 'intro-art' }, el('div', { class: 'intro-card' }, '✓'), el('div', { class: 'intro-card c2' }, '↻')),
+  ];
+  const draw = () => {
+    const last = i === 2;
+    show(
+      el('div', { class: 'intro' },
+        art[i](),
+        el('h1', { text: T[i * 2] }),
+        el('p', { class: 'muted', text: T[i * 2 + 1] }),
+        el('div', { class: 'intro-dots', 'aria-hidden': 'true' }, ...[0, 1, 2].map((k) => el('i', { class: k === i ? 'on' : '' }))),
+        el('button', { class: 'primary', 'data-intro-next': '1', style: 'width:100%', onclick: () => { if (last) done(); else { i += 1; draw(); } } }, last ? T[8] : T[6]),
+        last ? null : el('button', { class: 'ghost', 'data-intro-skip': '1', style: 'width:100%; margin-top:8px', onclick: done }, T[7])));
+  };
+  draw();
+}
+let introSeen = false;
 
 /* ---------- начало ---------- */
 function onboarding() {
@@ -840,11 +866,12 @@ function settings() {
 /* ---------- старт ---------- */
 E.requestPersist();
 applyLang();
-if (E.getState().age) { applyScale(); home(); } else { onboarding(); }
+const afterIntro = () => { if (E.getState().age) { applyScale(); home(); } else onboarding(); };
+if (/[?&]nointro/.test(location.search)) afterIntro(); else intro(afterIntro); // ?nointro – само за автоматичните проверки
 
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('sw.js').catch(() => { /* офлайн режимът не е наличен */ });
 }
 
 // за тестване
-window.__app = { home, onboarding, E, I, MISSIONS, PATH, CONFIG, paywall, sessionRun };
+window.__app = { intro, home, onboarding, E, I, MISSIONS, PATH, CONFIG, paywall, sessionRun };
