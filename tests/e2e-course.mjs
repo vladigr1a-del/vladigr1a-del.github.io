@@ -21,11 +21,8 @@ for (const locale of ['bg-BG', 'ru-RU', 'ar-SA', 'zh-CN', 'ps-AF', 'uk-UA', 'fr-
   if (locale === 'en-US' || locale === 'fi-FI') {
     ok(`${locale}: превключвателят няма бутон за курса на езика на интерфейса`, sw === 0 && (await page.locator(`[data-course-switch] button[lang="${locale === 'en-US' ? 'en' : 'fi'}"]`).count()) === 0);
     if (locale === 'fi-FI') {
-      const f = await page.evaluate(() => ({ course: window.__app.E.getCourse(), n: window.__app.E.allWords().length, items: document.querySelectorAll('#app .item').length, first: document.querySelector('#app .item')?.innerText || '' }));
-      ok(`${locale}: курсът е само английски`, f.course === 'en');
-      ok(`${locale}: 1498 или повече думи`, f.n >= 1498, String(f.n));
-      ok(`${locale}: 107 групи`, f.items === 107, String(f.items));
-      ok(`${locale}: заглавието е на финландски`, /Tervehdykset|Tervehdys/i.test(f.first), f.first.replace(/\n/g, ' | '));
+      const f = await page.evaluate(() => ({ course: window.__app.E.getCourse() }));
+      ok(`${locale}: курсът на езика на интерфейса вече не се скрива`, f.course === 'fi');
     }
   } else {
     ok(`${locale}: началният екран няма бутони за смяна на курс`, sw === 0);

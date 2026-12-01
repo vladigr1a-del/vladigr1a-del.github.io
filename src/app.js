@@ -129,7 +129,7 @@ function intro(after) {
   let i = 0;
   const done = () => { introSeen = true; after(); };
   const art = [
-    () => el('div', { class: 'intro-art' }, ...[['Suomi', 'fi'], ['English', 'en'], ['Български', 'bg'], ['日本語', 'ja']].filter(([, l]) => l !== I.getLang()).map(([w, l], k) => el('button', { class: 'intro-chip' + (E.getCourse() === l ? ' primary' : ''), 'data-intro-course': l, lang: l, style: 'animation-delay:' + k * 0.35 + 's', onclick: () => { E.setCourse(l); i += 1; draw(); } }, w))),
+    () => el('div', { class: 'intro-art' }, ...[['Suomi', 'fi'], ['English', 'en'], ['Български', 'bg'], ['日本語', 'ja']].map(([w, l], k) => el('button', { class: 'intro-chip' + (E.getCourse() === l ? ' primary' : ''), 'data-intro-course': l, lang: l, style: 'animation-delay:' + k * 0.35 + 's', onclick: () => { E.setCourse(l); i += 1; draw(); } }, w))),
     () => el('div', { class: 'intro-art intro-levels' }, ...['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].map((l, k) => el('span', { class: 'intro-step', style: 'animation-delay:' + k * 0.25 + 's; height:' + (28 + k * 14) + 'px' }, l))),
     () => el('div', { class: 'intro-art' }, el('div', { class: 'intro-card' }, '✓'), el('div', { class: 'intro-card c2' }, '↻')),
   ];
@@ -211,7 +211,6 @@ function home() {
   applyScale();
   E.ensureTrial();
   // курсът на езика на интерфейса се скрива (английски интерфейс – без английски курс и т.н.)
-  if (E.getCourse() === I.getLang()) E.setCourse(['fi', 'en', 'bg', 'ja'].find((c) => c !== I.getLang()));
   const course = E.getCourse();
   const LV = COURSES[course].levels;
   const lg = (id) => levelGroups(id, course);
