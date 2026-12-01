@@ -112,7 +112,7 @@ export function allWords() {
       // Думите в курса по английски могат да имат пояснение в скоби; то не се показва и не се изговаря.
       if (course === 'ja') {
         // японска дума: "писмо|четене" -> показва се писмо（четене）, говори се четенето, микрофонът приема и двете
-        const [kj, kn] = raw.split('|');
+        const [kj, kn0] = raw.split('|'); const kn = kn0 && kn0 !== kj ? kn0 : undefined;
         const rom = /^ja[12]_/.test(gid) ? ' · ' + toRomaji(kn || kj) : '';
         out.push({ id: gid + ':' + raw, group: gid, fi: (kn ? kj + '（' + kn + '）' : kj) + rom, say: kn || kj, alt: kn ? [kj, kn] : [kj], tr: wordMeaning(gid, idx) });
         return;
