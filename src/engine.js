@@ -4,6 +4,7 @@ import { wordMeaning } from './i18n.js';
 import { CONFIG, paywallOn } from './config.js';
 import { levelOfGroup } from './content.js';
 import { EMOJI } from './emoji.js';
+import { toRomaji } from './romaji.js';
 
 const KEY = 'finapp.v1';
 // След успешно повторение думата се връща след 1, 3, 7, 14, 30 дни.
@@ -112,7 +113,8 @@ export function allWords() {
       if (course === 'ja') {
         // японска дума: "писмо|четене" -> показва се писмо（четене）, говори се четенето, микрофонът приема и двете
         const [kj, kn] = raw.split('|');
-        out.push({ id: gid + ':' + raw, group: gid, fi: kn ? kj + '（' + kn + '）' : kj, say: kn || kj, alt: kn ? [kj, kn] : [kj], tr: wordMeaning(gid, idx) });
+        const rom = /^ja[12]_/.test(gid) ? ' · ' + toRomaji(kn || kj) : '';
+        out.push({ id: gid + ':' + raw, group: gid, fi: (kn ? kj + '（' + kn + '）' : kj) + rom, say: kn || kj, alt: kn ? [kj, kn] : [kj], tr: wordMeaning(gid, idx) });
         return;
       }
       const fi = course !== 'fi' ? raw.replace(/\s*\([^)]*\)\s*$/, '') : raw;
