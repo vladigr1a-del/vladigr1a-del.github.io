@@ -25,7 +25,7 @@ for (const locale of LOCALES) {
   });
   if (locale === 'ja-JP') continue;
   ok(`${locale}: курсът е японски`, info.course === 'ja');
-  ok(`${locale}: 7649 думи`, info.n === 7649, String(info.n));
+  ok(`${locale}: 9045 думи`, info.n === 9045, String(info.n));
   ok(`${locale}: без повтарящи се думи`, info.dup === 0, String(info.dup));
   ok(`${locale}: всяка дума има превод`, info.noTr === 0, String(info.noTr));
   ok(`${locale}: всяка дума има четене`, info.noSay === 0);
