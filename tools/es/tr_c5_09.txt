@@ -1,0 +1,24 @@
+contest (competition)||Конкурс|Конкурс|مقابلہ|سیالي|مسابقه|प्रतियोगिता|Cuộc thi|Konkurss|Konkursas|Konkurs||Certame|Concurs|Yarışma|مسابقة|比赛|Kilpailu|Конкурс|Concours|প্রতিযোগিতা|コンクール
+terrace (stand)||Трибуна|Трибуна стадиона|سٹیڈیم کی نشستیں|د لوبغالي ناستې|جایگاه ورزشگاه|स्टेडियम की सीढ़ियाँ|Khán đài sân vận động|Stadiona tribīne|Stadiono tribūna|Trybuna stadionu||Bancada|Gradene|Tribün|مدرجات|看台|Katsomo|Трибуна стадіону|Gradins|স্টেডিয়ামের গ্যালারি|スタンド
+defeat (beat)||Побеждавам|Побеждать|ہرانا|ماتې ورکول|شکست دادن|हराना|Đánh bại|Uzvarēt|Nugalėti|Pokonać||Derrotar|A învinge|Yenmek|يهزم|击败|Voittaa|Перемагати|Vaincre|পরাজিত করা|打ち負かす
+settlement (village)||Селище|Поселение|بستی|کلی|آبادی|बस्ती|Khu định cư|Apdzīvota vieta|Gyvenvietė|Osada||Povoado|Așezare|Yerleşim|مستوطنة|聚居地|Asutus|Поселення|Hameau|জনপদ|集落
+trade (do business)||Търгувам|Торговать|تجارت کرنا|سوداګري کول|تجارت کردن|व्यापार करना|Buôn bán|Tirgoties|Prekiauti|Handlować||Comerciar|A face comerț|Ticaret yapmak|يتاجر|做生意|Käydä kauppaa|Торгувати|Faire du commerce|ব্যবসা করা|取引する
+manufacture (production)||Производство|Изготовление|تیاری|جوړونه|ساخت|निर्माण|Sự chế tạo|Izgatavošana|Gamyba|Wytwarzanie||Manufatura|Fabricație|İmalat|تصنيع|制造|Valmistus|Виготовлення|Fabrication|উৎপাদন|製造
+lot (batch)||Партида|Партия|کھیپ|بسته|محموله|खेप|Lô hàng|Partija|Partija|Partia||Lote|Lot|Parti|دفعة|批次|Erä|Партія|Lot|চালান|ロット
+reward (pay)||Възнаграждавам|Вознаграждать|معاوضہ دینا|بدله ورکول|پاداش دادن|पारिश्रमिक देना|Trả công|Atalgot|Atlyginti|Wynagradzać||Retribuir|A retribui|Karşılığını ödemek|يكافئ|酬谢|Palkita|Винагороджувати|Rétribuer|পারিশ্রমিক দেওয়া|報酬を払う
+supply (provide)||Снабдявам|Снабжать|فراہم کرنا|برابرول|تأمین کردن|आपूर्ति करना|Cung cấp|Apgādāt|Aprūpinti|Zaopatrywać||Fornecer|A aproviziona|Sağlamak|يزوّد|供应|Toimittaa|Постачати|Fournir|সরবরাহ করা|供給する
+cure (healing)||Лечение|Излечение|علاج|درملنه|درمان|इलाज|Sự chữa lành|Ārstēšana|Pagydymas|Wyleczenie||Cura|Vindecare|Tedavi|شفاء|治愈|Paraneminen|Одужання|Guérison|নিরাময়|治癒
+sting (smart)||Смъди|Щипать|جلنا|سوځېدل|سوختن|चुभना|Xót|Dzelt|Peršėti|Piec||Arder|A ustura|Yanmak|يلسع|刺痛|Kirvellä|Щипати|Piquer|জ্বলা|しみる
+skid (slide)||Поднасям|Заносить|پھسلنا|سټېدل|سر خوردن|फिसलना|Trượt bánh|Slīdēt|Slysti|Wpaść w poślizg||Derrapar|A derapa|Kaymak|ينزلق|打滑|Liukua|Заносити|Déraper|পিছলে যাওয়া|横滑りする
+crew (man a ship)||Екипирам|Укомплектовывать экипажем|عملہ مہیا کرنا|عمله ورکول|خدمه تأمین کردن|चालक दल लगाना|Bố trí thủy thủ|Komplektēt apkalpi|Sukomplektuoti įgulą|Obsadzić załogą||Tripular|A echipa|Mürettebat sağlamak|يزوّد بطاقم|配备船员|Miehittää|Комплектувати екіпаж|Armer|নাবিক নিয়োগ করা|乗組員を配置する
+penalty (punishment)||Наказание|Взыскание|سزا|جزا|مجازات|दंड|Hình phạt|Sods|Nuobauda|Kara||Sanção|Sancțiune|Yaptırım|عقوبة|处罚|Rangaistus|Стягнення|Sanction|শাস্তি|制裁
+bomb (shell)||Бомбардирам|Бомбить|بمباری کرنا|بمباري کول|بمباران کردن|बमबारी करना|Ném bom|Bombardēt|Bombarduoti|Bombardować||Bombardear|A bombarda|Bombalamak|يقصف|轰炸|Pommittaa|Бомбардувати|Bombarder|বোমা বর্ষণ করা|爆撃する
+desert (abandon)||Дезертирам|Дезертировать|فرار ہونا|تښتېدل|فرار کردن|भाग जाना|Đào ngũ|Dezertēt|Dezertyruoti|Dezerterować||Desertar|A dezerta|Firar etmek|يفرّ من الخدمة|开小差|Loikata|Дезертирувати|Déserter|পালিয়ে যাওয়া|脱走する
+assault (attack)||Нападам|Нападать|حملہ کرنا|برید کول|حمله کردن|हमला करना|Tấn công|Uzbrukt|Pulti|Napadać||Assaltar|A ataca|Saldırmak|يهاجم|袭击|Hyökätä|Нападати|Attaquer|আক্রমণ করা|襲う
+turkey (bird)||Пуяк|Индюк|ٹرکی|ټرکي مرغه|بوقلمون|टर्की|Gà tây|Tītars|Kalakutas|Indyk||Peru|Curcan|Hindi|ديك رومي|火鸡|Kalkkuna|Індик|Dindon|টার্কি পাখি|七面鳥
+litter (brood)||Котило|Помёт|ایک ساتھ پیدا ہونے والے بچے|یو ځل زېږېدلي کوچنیان|زاد|एक साथ जन्मे बच्चे|Lứa con|Metiens|Vada|Miot||Ninhada|Pui de aceeași fătare|Doğum|بطن|一窝|Pentue|Приплід|Portée|এক গর্ভের শাবক|一腹の子
+bark (dog)||Лая|Лаять|بھونکنا|غوب کول|پارس کردن|भौंकना|Sủa|Riet|Loti|Szczekać||Ladrar|A lătra|Havlamak|ينبح|吠叫|Haukkua|Гавкати|Aboyer|ঘেউ ঘেউ করা|吠える
+spring (water)||Извор|Источник|چشمہ|چینه|چشمه|झरना|Suối nguồn|Avots|Šaltinis|Źródło||Nascente|Izvor|Pınar|ينبوع|泉水|Lähde|Джерело|Source|ঝরনা|泉
+emerald (gem)||Изумруд|Изумруд|زمرد|زمرد|زمرد|पन्ना|Ngọc lục bảo|Smaragds|Smaragdas|Szmaragd||Esmeralda|Smarald|Zümrüt|زمرد|祖母绿|Smaragdi|Смарагд|Émeraude|পান্না|エメラルド
+drizzle (rain lightly)||Ръмя|Моросить|ہلکی بارش ہونا|باریک باران وریدل|نم‌نم باریدن|बूंदाबांदी होना|Mưa phùn|Smidzināt|Dulkti|Mżyć||Chuviscar|A burniţa|Çiselemek|يرذّ|下毛毛雨|Tihuuttaa|Мрячити|Bruiner|গুঁড়িগুঁড়ি বৃষ্টি হওয়া|霧雨が降る
+thunder (rumble)||Гърми|Греметь|گرجنا|ګرجېدل|رعد زدن|गरजना|Sấm rền|Dārdēt|Griaudėti|Grzmieć||Trovejar|A tuna|Gürlemek|يرعد|打雷|Jyristä|Гриміти|Tonner|বজ্রপাত হওয়া|雷が鳴る
