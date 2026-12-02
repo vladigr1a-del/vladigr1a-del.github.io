@@ -1,0 +1,6 @@
+Future tense||hablaré=I will speak; comeré=I will eat; viviré=I will live; tendré=I will have; haré=I will do; diré=I will say; podré=I will be able; sabré=I will know; saldré=I will leave; vendré=I will come; pondré=I will put; querré=I will want
+Conditional||hablaría=I would speak; comería=I would eat; viviría=I would live; tendría=I would have; haría=I would do; diría=I would say; podría=I could; sabría=I would know; deberías=you should
+Ser and estar||es de Madrid=he is from Madrid; es médico=he is a doctor; está cansado=he is tired; es aburrido=he is boring; está aburrido=he is bored; es listo=he is clever; está listo=he is ready; la fiesta es en mi casa=the party is at my house; está bien=it is fine
+Por and para||por la calle=along the street; pagar por=pay for; para mañana=for tomorrow; trabajar para=work for; salir para=leave for; por culpa de=because of
+Formal letters||quedo a su disposición=I remain at your disposal; a la espera de su respuesta=awaiting your reply; en relación con=regarding; solicitar=request formally; lamentablemente=unfortunately
+Probability and wishes||a lo mejor=maybe; supongo que=I suppose; debe de ser=it must be; si tuviera tiempo=if I had time; ojalá=I hope; es probable que=it is likely that; puede que=it may be that; tal vez=possibly
