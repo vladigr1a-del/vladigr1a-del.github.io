@@ -13,7 +13,7 @@ for (const locale of ['bg-BG', 'ru-RU', 'ar-SA', 'zh-CN', 'ps-AF', 'uk-UA', 'fr-
   const errors = [];
   page.on('pageerror', (e) => errors.push(String(e)));
   page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
-  await page.goto(URL + (URL.includes('?') ? '&' : '?') + 'nointro=1');
+  await page.goto(URL + (URL.includes('?') ? '&' : '?') + 'nointro=1'); await page.evaluate(() => window.__app && window.__app.ready);
   await page.evaluate(() => localStorage.clear());
   await page.reload();
   await page.evaluate(() => { window.__app.home(); });

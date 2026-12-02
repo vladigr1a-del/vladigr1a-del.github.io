@@ -1,0 +1,14 @@
+import { ar } from '../ar.js';
+import { ext as ext_ar } from '../ext/ar.js';
+import { enc as enc_ar } from '../enc/ar.js';
+import { bgc as bgc_ar } from '../bgc/ar.js';
+import { esc as esc_ar } from '../esc/ar.js';
+import { jac as jac_ar } from '../jac/ar.js';
+import { withExtras } from './util.js';
+const P = ar;
+Object.assign(P.path, ext_ar.path); Object.assign(P.words, ext_ar.words);
+Object.assign(P.path, enc_ar.path); Object.assign(P.words, enc_ar.words);
+Object.assign(P.path, bgc_ar.path); Object.assign(P.words, bgc_ar.words);
+Object.assign(P.path, jac_ar.path); Object.assign(P.words, jac_ar.words);
+Object.assign(P.path, esc_ar.path); Object.assign(P.words, esc_ar.words);
+export default P;

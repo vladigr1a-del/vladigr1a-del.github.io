@@ -60,7 +60,7 @@ function applyScale() {
 
 function applyLang() {
   const pref = E.getState().lang;
-  I.setLang(pref && I.SUPPORTED.includes(pref) ? pref : I.detect());
+  return I.useLang(pref && I.SUPPORTED.includes(pref) ? pref : I.detect());
 }
 
 function ageLabel(k) { return t({ kid: 'ageKid', adult: 'ageAdult', senior: 'ageSenior' }[k]); }
@@ -813,7 +813,7 @@ function restoreBlock() {
     box,
     el('button', { style: 'margin-top:8px', onclick: async () => {
       const ok = await E.importCode(box.value);
-      if (ok) { applyLang(); applyScale(); note.replaceChildren(msg('ok', t('restoreOk'))); box.value = ''; }
+      if (ok) { await applyLang(); applyScale(); note.replaceChildren(msg('ok', t('restoreOk'))); box.value = ''; }
       else note.replaceChildren(msg('no', t('restoreBad')));
     } }, t('restoreBtn')),
     note);
@@ -823,7 +823,7 @@ function settings() {
   let armed = false;
   const resetBtn = el('button', { onclick: () => {
     if (!armed) { armed = true; resetBtn.textContent = t('resetConfirm'); return; }
-    E.resetAll(); applyLang(); applyScale(); onboarding();
+    E.resetAll(); applyLang().then(() => { applyScale(); onboarding(); });
   } }, t('resetBtn'));
   const st = E.getState();
   const dayInfo = el('p', { class: 'muted small', style: 'margin-top:6px', text: st.dayOffset ? t('dayTrial', { n: st.dayOffset }) : '' });
@@ -831,7 +831,7 @@ function settings() {
   const langBtn = (code, label) => el('button', {
     class: (pref || null) === code ? 'selected' : '',
     style: 'margin-bottom:8px; text-align:start',
-    onclick: () => { E.setLangPref(code); applyLang(); settings(); },
+    onclick: () => { E.setLangPref(code); applyLang().then(settings); },
   }, label);
   show(
     backBar(t('settingsTitle'), home),
@@ -862,13 +862,15 @@ function settings() {
 
 /* ---------- старт ---------- */
 E.requestPersist();
-applyLang();
 const afterIntro = () => { if (E.getState().age) { applyScale(); home(); } else onboarding(); };
+// за тестване (ready – когато езикът е зареден)
+const ready = applyLang();
+window.__app = { intro, home, onboarding, E, I, MISSIONS, PATH, CONFIG, paywall, sessionRun, ready };
+await ready;
 if (/[?&]nointro/.test(location.search)) afterIntro(); else intro(afterIntro); // ?nointro – само за автоматичните проверки
 
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('sw.js').catch(() => { /* офлайн режимът не е наличен */ });
 }
 
-// за тестване
-window.__app = { intro, home, onboarding, E, I, MISSIONS, PATH, CONFIG, paywall, sessionRun };
+

@@ -1,0 +1,14 @@
+import { ja } from '../ja.js';
+import { ext as ext_ja } from '../ext/ja.js';
+import { enc as enc_ja } from '../enc/ja.js';
+import { bgc as bgc_ja } from '../bgc/ja.js';
+import { esc as esc_ja } from '../esc/ja.js';
+import { jac as jac_ja } from '../jac/ja.js';
+import { withExtras } from './util.js';
+const P = ja;
+Object.assign(P.path, ext_ja.path); Object.assign(P.words, ext_ja.words);
+Object.assign(P.path, enc_ja.path); Object.assign(P.words, enc_ja.words);
+Object.assign(P.path, bgc_ja.path); Object.assign(P.words, bgc_ja.words);
+Object.assign(P.path, jac_ja.path); Object.assign(P.words, jac_ja.words);
+Object.assign(P.path, esc_ja.path); Object.assign(P.words, esc_ja.words);
+export default P;

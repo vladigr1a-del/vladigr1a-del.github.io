@@ -1,0 +1,14 @@
+import { zh } from '../zh.js';
+import { ext as ext_zh } from '../ext/zh.js';
+import { enc as enc_zh } from '../enc/zh.js';
+import { bgc as bgc_zh } from '../bgc/zh.js';
+import { esc as esc_zh } from '../esc/zh.js';
+import { jac as jac_zh } from '../jac/zh.js';
+import { withExtras } from './util.js';
+const P = zh;
+Object.assign(P.path, ext_zh.path); Object.assign(P.words, ext_zh.words);
+Object.assign(P.path, enc_zh.path); Object.assign(P.words, enc_zh.words);
+Object.assign(P.path, bgc_zh.path); Object.assign(P.words, bgc_zh.words);
+Object.assign(P.path, jac_zh.path); Object.assign(P.words, jac_zh.words);
+Object.assign(P.path, esc_zh.path); Object.assign(P.words, esc_zh.words);
+export default P;

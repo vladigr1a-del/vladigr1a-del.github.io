@@ -1,6 +1,6 @@
 // Двигател: запазване на напредъка, умно повторение, подбор на думи за сесия.
 import { WORD_GROUPS, PATH, ALL_PATH, COURSES, courseOfGroup } from './content.js';
-import { wordMeaning } from './i18n.js';
+import { wordMeaning, getLang } from './i18n.js';
 import { CONFIG, paywallOn } from './config.js';
 import { levelOfGroup } from './content.js';
 import { EMOJI } from './emoji.js';
@@ -103,7 +103,13 @@ export function surpriseWords(groups) {
 export function advanceDay() { state.dayOffset += 1; save(); }
 
 // Всички думи като обекти
+let _wc = { key: '', all: [], by: new Map() };
 export function allWords() {
+  const key = getCourse() + '|' + getLang();
+  if (_wc.key !== key) { const all = buildWords(); const by = new Map(); for (const w of all) { if (!by.has(w.group)) by.set(w.group, []); by.get(w.group).push(w); } _wc = { key, all, by }; }
+  return _wc.all.slice();
+}
+function buildWords() {
   const out = [];
   const course = getCourse();
   for (const gid of Object.keys(WORD_GROUPS)) {
@@ -131,7 +137,11 @@ export function allWords() {
   return out;
 }
 
-export function wordsOf(group) { return allWords().filter((w) => (Array.isArray(group) ? group.includes(w.group) : w.group === group)); }
+export function wordsOf(group) {
+  allWords();
+  if (Array.isArray(group)) return group.flatMap((g) => _wc.by.get(g) || []);
+  return (_wc.by.get(group) || []).slice();
+}
 
 export function wState(id) {
   return state.words[id] || { box: -1, due: 0 };

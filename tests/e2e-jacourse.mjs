@@ -13,7 +13,7 @@ for (const locale of LOCALES) {
   const errors = [];
   page.on('pageerror', (e) => errors.push(e.message));
   page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
-  await page.goto(URL + '?nointro=1');
+  await page.goto(URL + '?nointro=1'); await page.evaluate(() => window.__app && window.__app.ready);
   await page.evaluate(() => localStorage.clear());
   await page.reload();
   await page.evaluate(() => { const a = window.__app; a.E.setAge('adult'); a.E.setCourse('ja'); a.home(); });

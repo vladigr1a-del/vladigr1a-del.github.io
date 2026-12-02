@@ -30,7 +30,7 @@ const clickText = async (t, opts = {}) => {
 };
 const shot = (n) => page.screenshot({ path: `${OUT}/${n}.png` });
 
-await page.goto(URL);
+await page.goto(URL); await page.evaluate(() => window.__app && window.__app.ready);
 await page.evaluate(() => localStorage.clear());
 await page.reload();
 

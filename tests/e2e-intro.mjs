@@ -11,7 +11,7 @@ for (const locale of ['bg-BG', 'en-US', 'ar-SA', 'zh-CN', 'ja-JP', 'bn-BD']) {
   const errors = [];
   page.on('pageerror', (e) => errors.push(String(e)));
   page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
-  await page.goto(URL);
+  await page.goto(URL); await page.evaluate(() => window.__app && window.__app.ready);
   await page.evaluate(() => localStorage.clear());
   await page.reload();
   ok(`${locale}: началният екран се показва`, (await page.locator('.intro').count()) === 1);
