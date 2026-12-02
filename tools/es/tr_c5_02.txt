@@ -1,0 +1,105 @@
+reproduce||Възпроизвеждам|Воспроизводить|دوبارہ پیدا کرنا|بیا جوړول|بازتولید کردن|पुनः उत्पन्न करना|Tái tạo|Atveidot|Atkurti|Odtwarzać||Reproduzir|A reproduce|Yeniden üretmek|يعيد إنتاج|复制|Toistaa|Відтворювати|Reproduire|পুনরুৎপাদন করা|再現する
+relive||Преживявам отново|Пережить заново|دوبارہ جینا|بیا ژوندی کول|دوباره زنده کردن|फिर से जीना|Sống lại|Pārdzīvot no jauna|Išgyventi iš naujo|Przeżyć na nowo||Reviver|A retrăi|Yeniden yaşamak|يعيش من جديد|重温|Elää uudelleen|Переживати заново|Revivre|আবার অনুভব করা|追体験する
+lasting||Траен|Прочный|پائیدار|دوامدار|ماندگار|टिकाऊ|Lâu dài|Ilgstošs|Ilgalaikis|Trwały||Duradouro|Durabil|Kalıcı|دائم|持久的|Kestävä|Тривалий|Durable|দীর্ঘস্থায়ী|長持ちする
+provisionally||Временно|Временно|عارضی طور پر|په لنډمهاله ډول|به‌طور موقت|अस्थायी रूप से|Tạm thời|Pagaidām|Laikinai|Tymczasowo||Provisoriamente|Provizoriu|Geçici olarak|مؤقتًا|暂时地|Väliaikaisesti|Тимчасово|Provisoirement|সাময়িকভাবে|一時的に
+permanently||Постоянно|Постоянно|مستقل طور پر|په دایمي ډول|به‌طور دائم|स्थायी रूप से|Vĩnh viễn|Pastāvīgi|Visam laikui|Na stałe||Permanentemente|Permanent|Kalıcı olarak|بشكل دائم|永久地|Pysyvästi|Постійно|Définitivement|স্থায়ীভাবে|永久に
+half-yearly||Полугодишен|Полугодовой|ششماہی|شپږمیاشتنی|شش‌ماهه|छमाही|Nửa năm một lần|Reizi pusgadā|Kas pusmetį|Półroczny||Semestral|Semestrial|Altı aylık|نصف سنوي|半年一次的|Puolivuosittainen|Піврічний|Semestriel|ষান্মাসিক|半年ごとの
+variation||Вариация|Вариация|تغیر|توپیر|تغییر|भिन्नता|Sự biến thiên|Variācija|Variacija|Wariacja||Variação|Variație|Değişim|تباين|变化|Vaihtelu|Варіація|Variation|তারতম্য|変動
+alteration||Промяна|Изменение|ترمیم|بدلون|دگرگونی|परिवर्तन|Sự thay đổi|Izmaiņa|Pakeitimas|Zmiana||Alteração|Modificare|Değişiklik|تعديل|改动|Muutos|Зміна|Altération|পরিবর্তন|変更
+transition||Преход|Переход|منتقلی|تېرېدنه|گذار|संक्रमण|Sự chuyển tiếp|Pāreja|Perėjimas|Przejście||Transição|Tranziție|Geçiş|انتقال|过渡|Siirtymä|Перехід|Transition|রূপান্তর|移行
+innovative||Новаторски|Инновационный|جدت پسند|نوښتګر|نوآورانه|नवोन्मेषी|Đổi mới|Novatorisks|Naujoviškas|Innowacyjny||Inovador|Inovator|Yenilikçi|مبتكر|创新的|Innovatiivinen|Інноваційний|Innovant|উদ্ভাবনী|革新的な
+transforming||Преобразяващ|Преобразующий|بدلنے والا|بدلوونکی|دگرگون‌کننده|रूपांतरकारी|Biến đổi|Pārveidojošs|Keičiantis|Przekształcający||Transformador|Transformator|Dönüştürücü|محوِّل|变革性的|Muuttava|Трансформуючий|Transformateur|রূপান্তরকারী|変革をもたらす
+convertible||Преобразуем|Обратимый|قابل تبدیل|اوښتونکی|قابل تبدیل|परिवर्तनीय|Có thể chuyển đổi|Konvertējams|Konvertuojamas|Zamienny||Convertível|Convertibil|Dönüştürülebilir|قابل للتحويل|可转换的|Muunnettava|Конвертований|Convertible|রূপান্তরযোগ্য|変換可能な
+vary||Променям се|Меняться|بدلنا|بدلېدل|تغییر کردن|बदलना|Thay đổi|Mainīties|Keistis|Zmieniać się||Variar|A varia|Değişmek|يتغير|变化|Vaihdella|Змінюватися|Varier|বদলানো|変わる
+innovate||Новаторствам|Внедрять новое|جدت لانا|نوښت کول|نوآوری کردن|नवाचार करना|Đổi mới|Jauninot|Diegti naujoves|Wprowadzać nowości||Inovar|A inova|Yenilik yapmak|يبتكر|创新|Innovoida|Запроваджувати нове|Innover|উদ্ভাবন করা|革新する
+cheapen||Поевтинявам|Удешевлять|سستا کرنا|ارزانول|ارزان کردن|सस्ता करना|Làm rẻ đi|Padarīt lētāku|Atpiginti|Obniżać cenę||Baratear|A ieftini|Ucuzlatmak|يرخّص|降价|Halventaa|Здешевлювати|Rendre moins cher|সস্তা করা|安くする
+soften||Омеквявам|Смягчать|نرم کرنا|نرمول|نرم کردن|नरम करना|Làm mềm|Mīkstināt|Suminkštinti|Zmiękczać||Amolecer|A înmuia|Yumuşatmak|يلين|软化|Pehmentää|Пом'якшувати|Ramollir|নরম করা|柔らかくする
+become dearer||Поскъпвам|Дорожать|مہنگا ہونا|ګران کېدل|گران شدن|महँगा होना|Tăng giá|Kļūt dārgākam|Brangti|Drożeć||Encarecer|A se scumpi|Pahalılaşmak|يغلو|涨价|Kallistua|Дорожчати|Renchérir|দাম বাড়া|値上がりする
+infuriate||Вбесявам|Приводить в ярость|غصہ دلانا|په قهر کول|خشمگین کردن|आगबबूला करना|Làm tức giận|Satracināt|Siutinti|Wściekać||Enfurecer|A înfuria|Çıldırtmak|يغضب|激怒|Raivostuttaa|Розлючувати|Rendre furieux|ক্ষেপিয়ে দেওয়া|激怒させる
+moisten||Навлажнявам|Увлажнять|نم کرنا|لندول|مرطوب کردن|नम करना|Làm ẩm|Mitrināt|Drėkinti|Nawilżać||Humedecer|A umezi|Nemlendirmek|يرطّب|弄湿|Kostuttaa|Зволожувати|Humidifier|ভেজানো|湿らせる
+immortality||Безсмъртие|Бессмертие|لافانیت|نه مرګ|جاودانگی|अमरत्व|Sự bất tử|Nemirstība|Nemirtingumas|Nieśmiertelność||Imortalidade|Nemurire|Ölümsüzlük|خلود|不朽|Kuolemattomuus|Безсмертя|Immortalité|অমরত্ব|不死
+indelible||Незаличим|Неизгладимый|انمٹ|نه پاکېدونکی|پاک‌نشدنی|अमिट|Không thể xóa nhòa|Neizdzēšams|Neišdildomas|Niezatarty||Indelével|Neșters|Silinmez|لا يُمحى|不可磨灭的|Pyyhkimätön|Незгладимий|Indélébile|অমোচনীয়|消えない
+indestructible||Неразрушим|Неразрушимый|ناقابلِ تباہی|نه ورانېدونکی|نابودنشدنی|अविनाशी|Không thể phá hủy|Neiznīcināms|Nesunaikinamas|Niezniszczalny||Indestrutível|Indestructibil|Yıkılmaz|لا يُدمَّر|坚不可摧的|Tuhoutumaton|Незнищенний|Indestructible|অবিনাশী|破壊できない
+invariable||Неизменен|Неизменный|غیر متغیر|نه بدلېدونکی|تغییرناپذیر|अपरिवर्तनशील|Bất biến|Nemainīgs|Nekintamas|Niezmienny||Invariável|Invariabil|Değişmez|ثابت|不变的|Muuttumaton|Незмінний|Invariable|অপরিবর্তনীয়|不変の
+silhouette||Силует|Силуэт|خاکہ|سیوري بڼه|سایه‌نما|छायाचित्र|Bóng dáng|Silueta|Siluetas|Sylwetka||Silhueta|Siluetă|Siluet|ظل|轮廓|Siluetti|Силует|Silhouette|ছায়ামূর্তি|シルエット
+circumference||Окръжност|Окружность|محیط|محیط|محیط دایره|परिधि|Chu vi|Apkārtmērs|Apskritimas|Obwód okręgu||Circunferência|Circumferință|Çevre|محيط الدائرة|圆周|Ympärysmitta|Окружність|Circonférence|বৃত্তের পরিধি|円周
+ellipse||Елипса|Эллипс|بیضوی شکل|بیضوي|بیضی|दीर्घवृत्त|Hình elip|Elipse|Elipsė|Elipsa||Elipse|Elipsă|Elips|قطع ناقص|椭圆|Ellipsi|Еліпс|Ellipse|উপবৃত্ত|楕円
+rhombus||Ромб|Ромб|معین|معین|لوزی|समचतुर्भुज|Hình thoi|Rombs|Rombas|Romb||Losango|Romb|Eşkenar dörtgen|معين|菱形|Vinoneliö|Ромб|Losange|রম্বস|ひし形
+parabola||Парабола|Парабола|قطع مکافی|پارابولا|سهمی|परवलय|Parabol|Parabola|Parabolė|Parabola||Parábola|Parabolă|Parabol|قطع مكافئ|抛物线|Paraabeli|Парабола|Parabole|পরাবৃত্ত|放物線
+mold||Форма|Форма|سانچہ|قالب|قالب|साँचा|Khuôn|Veidne|Forma|Forma do odlewania||Molde|Matriță|Kalıp|قالب|模具|Muotti|Форма|Moule|ছাঁচ|型
+rounded||Закръглен|Округлённый|گول کیا ہوا|ګردې شوی|گرد شده|गोलाकार|Được bo tròn|Noapaļots|Suapvalintas|Zaokrąglony||Arredondado|Rotunjit|Yuvarlatılmış|مدوّر|圆形的|Pyöristetty|Закруглений|Arrondi|গোলাকৃতি|丸みを帯びた
+elongated||Издължен|Вытянутый|لمبوترا|اوږد شوی|کشیده|लंबा|Thuôn dài|Izstiepts|Pailgas|Wydłużony||Alongado|Alungit|Uzamış|مستطيل|细长的|Pitkänomainen|Видовжений|Allongé|লম্বাটে|細長い
+wavy||Вълнообразен|Волнистый|لہراتا ہوا|څپه ییز|موج‌دار|लहरदार|Gợn sóng|Viļņains|Banguotas|Falisty||Ondulado|Ondulat|Dalgalı|متموج|波浪形的|Aaltoileva|Хвилястий|Ondulé|ঢেউখেলানো|波打った
+flattened||Сплескан|Сплющенный|چپٹا کیا ہوا|پلن شوی|له‌شده|चपटा|Bị dẹt|Saplacināts|Suplotas|Spłaszczony||Achatado|Turtit|Yassılaşmış|مسطّح|压扁的|Litistynyt|Сплюснутий|Aplati|চ্যাপ্টা|つぶれた
+deform||Деформирам|Деформировать|بگاڑنا|بدڼول|تغییر شکل دادن|विकृत करना|Làm biến dạng|Deformēt|Deformuoti|Deformować||Deformar|A deforma|Biçimini bozmak|يشوّه الشكل|使变形|Vääristää|Деформувати|Déformer|বিকৃত করা|変形させる
+shape||Оформям|Лепить|ڈھالنا|بڼه ورکول|شکل دادن|आकार देना|Tạo hình|Veidot|Formuoti|Kształtować||Modelar|A modela|Şekillendirmek|يشكّل|塑造|Muotoilla|Ліпити|Modeler|আকার দেওয়া|形作る
+twist||Извивам|Крутить|مروڑنا|تاوول|پیچاندن|मरोड़ना|Vặn|Savērpt|Sukti|Skręcać||Torcer|A răsuci|Bükmek|يلوي|扭|Vääntää|Крутити|Tordre|মোচড়ানো|ねじる
+firmness||Твърдост|Твёрдость|مضبوطی|کلکوالی|سفتی|दृढ़ता|Độ cứng chắc|Stingrība|Tvirtumas|Jędrność||Firmeza|Fermitate|Sertlik|صلابة|坚固|Napakkuus|Твердість|Fermeté|দৃঢ়তা|堅さ
+porosity||Порьозност|Пористость|مسامیت|سوري والی|تخلخل|सरंध्रता|Độ xốp|Porainība|Poringumas|Porowatość||Porosidade|Porozitate|Gözeneklilik|مسامية|多孔性|Huokoisuus|Пористість|Porosité|ছিদ্রময়তা|多孔性
+plasticity||Пластичност|Пластичность|لچک|پلاستیکیت|شکل‌پذیری|संघटनीयता|Tính dẻo|Plastiskums|Plastiškumas|Plastyczność||Plasticidade|Plasticitate|Plastiklik|لدونة|可塑性|Muovautuvuus|Пластичність|Plasticité|নমনীয়তা|可塑性
+porous||Порест|Пористый|مسام دار|سوري لرونکی|متخلخل|सरंध्र|Xốp|Porains|Porėtas|Porowaty||Poroso|Poros|Gözenekli|مسامي|多孔的|Huokoinen|Пористий|Poreux|ছিদ্রযুক্ত|多孔質の
+vigorous||Енергичен|Энергичный|توانا|ځواکمن|نیرومند|ऊर्जावान|Mạnh mẽ|Enerģisks|Energingas|Energiczny||Vigoroso|Viguros|Dinç|قوي|有活力的|Voimakas|Енергійний|Vigoureux|তেজস্বী|活力のある
+flabby||Отпуснат|Дряблый|ڈھیلا|نرم|شل|ढीला-ढाला|Nhão|Ļengans|Suglebęs|Wiotki||Flácido|Flasc|Sarkık|مترهل|松弛的|Veltto|В'ялий|Flasque|ঢিলেঢালা|たるんだ
+moldable||Моделируем|Поддающийся формовке|ڈھالنے کے قابل|جوړیدونکی|قالب‌پذیر|ढाला जा सकने वाला|Dễ tạo hình|Veidojams|Formuojamas|Plastyczny||Moldável|Modelabil|Şekillendirilebilir|قابل للتشكيل|可塑的|Muovattava|Піддатливий формуванню|Moulable|ঢালাইযোগ্য|成形しやすい
+oily||Мазен|Маслянистый|تیل والا|غوړ لرونکی|چرب|तैलीय|Nhờn|Eļļains|Riebus|Tłusty||Oleoso|Uleios|Yağlı|زيتي|油腻的|Öljyinen|Жирний|Huileux|তৈলাক্ত|油っぽい
+sandy||Пясъчен|Песчаный|ریتیلا|شګنی|شنی|रेतीला|Có cát|Smilšains|Smėlėtas|Piaszczysty||Arenoso|Nisipos|Kumlu|رملي|沙质的|Hiekkainen|Піщаний|Sableux|বালুময়|砂の多い
+adherent||Прилепващ|Липкий|چپکنے والا|نښلېدونکی|چسبنده|चिपकने वाला|Dính|Pielipīgs|Lipnus|Przylegający||Aderente|Aderent|Yapışkan|لاصق|黏附的|Tarttuva|Липкий|Adhérent|আঠালো|付着性のある
+adhesive||Лепило|Клей|چپکنے والا مادہ|چسپ|چسب|चिपकाने वाला पदार्थ|Chất kết dính|Līme|Klijai|Klej||Adesivo|Adeziv|Yapıştırıcı|لاصق|粘合剂|Liima|Клей|Adhésif|আঠা|接着剤
+finishing touch||Завършващ щрих|Завершающий штрих|آخری ٹچ|وروستی ټچ|لمس نهایی|अंतिम स्पर्श|Nét hoàn thiện|Pēdējais pieskāriens|Paskutinis štrichas|Ostatnie wykończenie||Acabamento|Retușul final|Son dokunuş|لمسة أخيرة|收尾|Viimeistelyviiva|Завершальний штрих|Touche finale|শেষ ছোঁয়া|仕上げ
+lining||Подплата|Подкладка|استر|استر|آستر|अस्तर|Lớp lót|Odere|Pamušalas|Podszewka||Forro|Căptușeală|Astar|بطانة|衬里|Vuori|Підкладка|Doublure|আস্তরণ|裏地
+varnished||Лакиран|Покрытый лаком|وارنش کیا ہوا|وارنش شوی|لاک‌زده|वार्निश किया हुआ|Được đánh vecni|Lakots|Lakuotas|Polakierowany||Envernizado|Lăcuit|Vernikli|مطلي بالورنيش|上过漆的|Lakattu|Покритий лаком|Verni|বার্নিশ করা|ニスを塗った
+upholstered||Тапициран|Обитый|گدی دار|پوښل شوی|روکش‌دار|गद्देदार|Được bọc|Polsterēts|Aptrauktas|Tapicerowany||Estofado|Tapițat|Döşenmiş|منجّد|软包的|Verhoiltu|Оббитий|Rembourré|গদি লাগানো|布張りの
+waterproofed||Водоустойчив|Водонепроницаемый|واٹر پروف|اوبه نه منونکی|ضدآب|जलरोधी|Chống thấm nước|Ūdensizturīgs|Atsparus vandeniui|Wodoszczelny||Impermeabilizado|Impermeabilizat|Su geçirmez|مقاوم للماء|防水的|Vedenpitävä|Водонепроникний|Imperméabilisé|জলরোধী|防水加工された
+finish off||Довършвам|Доделывать|مکمل کرنا|بشپړول|تمام کردن|पूरा करना|Hoàn thiện|Pabeigt|Užbaigti|Wykańczać||Rematar|A finisa|Bitirmek|يُنهي|完成|Viimeistellä|Закінчувати|Finir|শেষ করা|仕上げる
+upholster||Тапицирам|Обивать|گدی لگانا|پوښل|روکش کردن|गद्दी चढ़ाना|Bọc|Polsterēt|Aptraukti|Tapicerować||Estofar|A tapița|Döşemek|ينجّد|给…包面|Verhoilla|Оббивати|Rembourrer|গদি লাগানো|張る
+absorption||Поглъщане|Поглощение|جذب|جذب|جذب|अवशोषण|Sự hấp thụ|Absorbcija|Absorbcija|Wchłanianie||Absorção|Absorbție|Emilim|امتصاص|吸收|Imeytyminen|Поглинання|Absorption|শোষণ|吸収
+arid||Сух|Засушливый|خشک|وچ|خشک|शुष्क|Khô cằn|Sauss|Sausas|Suchy||Árido|Arid|Kurak|قاحل|干旱的|Kuiva|Посушливий|Aride|শুষ্ক|乾燥した
+drip||Капя|Капать|ٹپکنا|څڅېدل|چکیدن|टपकना|Nhỏ giọt|Pilēt|Lašėti|Kapać||Pingar|A picura|Damlamak|يقطر|滴落|Tippua|Капати|Goutter|টপটপ করে পড়া|滴る
+gush||Блика|Хлестать|پھوٹنا|رغیدل|فوران کردن|फूट पड़ना|Phun ra|Plūst|Veržtis|Tryskać||Jorrar|A țâșni|Fışkırmak|يتدفق|喷涌|Syöksyä|Бити струменем|Jaillir|ফোয়ারার মতো বেরোনো|噴き出す
+platinum||Платина|Платина|پلاٹینم|پلاټین|پلاتین|प्लैटिनम|Bạch kim|Platīns|Platina|Platyna||Platina|Platină|Platin|بلاتين|铂|Platina|Платина|Platine|প্ল্যাটিনাম|プラチナ
+cork||Корк|Пробка|کارک|کارک|چوب‌پنبه|कॉर्क|Nút bần|Korķis|Kamštis|Korek||Cortiça|Plută|Mantar|فلين|软木|Korkki|Корок|Liège|কর্ক|コルク
+visibility||Видимост|Видимость|نظر آنا|لیدلتوب|دید|दृश्यता|Tầm nhìn|Redzamība|Matomumas|Widoczność||Visibilidade|Vizibilitate|Görünürlük|رؤية|能见度|Näkyvyys|Видимість|Visibilité|দৃশ্যমানতা|視界
+spy||Шпионирам|Шпионить|جاسوسی کرنا|جاسوسي کول|جاسوسی کردن|जासूसी करना|Theo dõi|Spiegot|Šnipinėti|Szpiegować||Espiar|A spiona|Casusluk yapmak|يتجسس|窥探|Vakoilla|Шпигувати|Espionner|গুপ্তচরবৃত্তি করা|スパイする
+acoustics||Акустика|Акустика|صوتیات|اکوستیک|آکوستیک|ध्वनिकी|Âm học|Akustika|Akustika|Akustyka||Acústica|Acustică|Akustik|صوتيات|声学|Akustiikka|Акустика|Acoustique|শব্দবিদ্যা|音響
+auditory||Слухов|Слуховой|سمعی|اورېدنیز|شنوایی|श्रवण संबंधी|Thuộc thính giác|Dzirdes|Klausos|Słuchowy||Auditivo|Auditiv|İşitsel|سمعي|听觉的|Kuulo-|Слуховий|Auditif|শ্রবণ সংক্রান্ত|聴覚の
+strident||Пронизителен|Резкий|تیز کرخت|کرغېړن|گوش‌خراش|कर्कश|Chói tai|Griezīgs|Rėžiantis|Ostry||Estridente|Strident|Tiz ve sert|حاد|刺耳的|Kimeä|Різкий|Strident|কর্কশ|耳障りな
+penetrating||Проникващ|Проникающий|گہرا اثر کرنے والا|ننوتونکی|نافذ|भेदने वाला|Xuyên thấu|Caururbjošs|Skverbiantis|Przenikliwy||Penetrante|Pătrunzător|Nüfuz eden|نافذ|刺骨的|Läpitunkeva|Проникливий|Pénétrant|ভেদকারী|鋭い
+harmonious||Хармоничен|Гармоничный|ہم آہنگ|همغږی|هماهنگ|सुरीला|Hài hòa|Harmonisks|Darnus|Harmonijny||Harmonioso|Armonios|Uyumlu|متناغم|和谐的|Sopusointuinen|Гармонійний|Harmonieux|সুসংগত|調和のとれた
+shrill||Писклив|Визгливый|چیختی ہوئی|تیزه|جیغ‌مانند|चीखता हुआ|The thé|Spalgs|Spiegiantis|Piskliwy||Estridente|Țipător|Cırlak|حاد الصوت|尖厉的|Kimeä|Пронизливий|Strident|তীক্ষ্ণ|甲高い
+nasal||Носов|Носовой|ناک کا|پزه ایز|خیشومی|नासिक|Âm mũi|Deguna|Nosinis|Nosowy||Nasal|Nazal|Genizsel|أنفي|鼻音的|Nenä-|Носовий|Nasal|নাসিক্য|鼻にかかった
+emit||Излъчвам|Излучать|خارج کرنا|وتل|ساطع کردن|उत्सर्जित करना|Phát ra|Izstarot|Skleisti|Emitować||Emitir|A emite|Yaymak|يُصدر|发出|Lähettää|Випромінювати|Émettre|নির্গত করা|発する
+resound||Отеква|Звучать|گونجنا|انګازې کول|طنین‌انداز شدن|गूँजना|Vang vọng|Skanēt|Aidėti|Rozbrzmiewać||Ressoar|A răsuna|Yankılanmak|يتردد صداه|回响|Kaikua|Лунати|Résonner|প্রতিধ্বনিত হওয়া|響き渡る
+soundproof||Звукоизолирам|Звукоизолировать|آواز روک بنانا|غږ بندول|عایق صدا کردن|ध्वनिरोधी बनाना|Cách âm|Skaņas izolēt|Garsiai izoliuoti|Wygłuszać||Insonorizar|A izola fonic|Ses yalıtımı yapmak|يعزل صوتيًا|隔音|Äänieristää|Звукоізолювати|Insonoriser|শব্দরোধী করা|防音する
+tasting||Дегустация|Дегустация|چکھنا|خوند کول|چشیدن|चखना|Nếm thử|Degustācija|Degustacija|Degustacja||Prova|Degustare|Tadım|تذوّق|品尝|Maistelu|Дегустація|Dégustation|স্বাদ নেওয়া|試飲
+savor||Наслаждавам се|Смаковать|لطف لینا|خوند اخیستل|مزه کردن|स्वाद लेना|Thưởng thức|Baudīt|Mėgautis|Smakować||Saborear|A savura|Tadını çıkarmak|يتلذذ|品味|Nautiskella|Смакувати|Savourer|উপভোগ করা|味わう
+stinking||Воняещ|Вонючий|بدبودار|بدبويه|بدبو|बदबूदार|Hôi thối|Smirdošs|Smirdantis|Śmierdzący||Fedorento|Puturos|Pis kokulu|نتن|臭的|Haiseva|Смердючий|Puant|দুর্গন্ধময়|臭い
+sniff||Душа|Нюхать|سونگھنا|بوی کول|بو کشیدن|सूँघना|Ngửi|Ošņāt|Uostyti|Wąchać||Cheirar|A mirosi|Koklamak|يشمّ|嗅|Nuuskia|Нюхати|Renifler|শোঁকা|嗅ぐ
+stink||Воня|Вонять|بدبو آنا|بد بوی کول|بو دادن|बदबू आना|Bốc mùi|Smirdēt|Smirdėti|Śmierdzieć||Feder|A pute|Kokmak|ينتن|发臭|Haista|Смердіти|Puer|দুর্গন্ধ ছড়ানো|悪臭を放つ
+coloring||Оцветяване|Окраска|رنگت|رنګ|رنگ‌آمیزی|रंगत|Màu sắc|Krāsojums|Spalvinimas|Zabarwienie||Coloração|Colorație|Renklendirme|تلوين|着色|Väritys|Забарвлення|Coloration|রঙ|色づけ
+fade||Избелявам|Выцветать|رنگ اڑنا|رنګ ورکېدل|رنگ پریدن|रंग उड़ना|Phai màu|Izbalēt|Blukti|Blaknąć||Desbotar|A se decolora|Solmak|يبهت|褪色|Haalistua|Вицвітати|Déteindre|রং ফিকে হওয়া|色あせる
+bleach||Избелвам|Отбеливать|بلیچ کرنا|سپینول|سفید کردن|ब्लीच करना|Tẩy trắng|Balināt|Balinti|Wybielać||Descolorar|A decolora|Ağartmak|يبيّض|漂白|Valkaista|Відбілювати|Décolorer|ব্লিচ করা|漂白する
+whiten||Посивявам|Белить|سفید کرنا|سپینول|سفید کردن|सफ़ेद करना|Làm trắng|Padarīt baltu|Baltinti|Bielić||Branquear|A albi|Beyazlatmak|يبيّض|变白|Valkaista|Білити|Blanchir|সাদা করা|白くする
+redden||Зачервявам|Краснеть|سرخ ہونا|سور کېدل|سرخ شدن|लाल होना|Đỏ lên|Pasarkt|Parausti|Czerwienić się||Avermelhar|A se înroși|Kızarmak|يحمرّ|变红|Punastua|Червоніти|Rougir|লাল হওয়া|赤くなる
+deterioration||Влошаване|Ухудшение|بگاڑ|خرابېدل|وخامت|बिगड़ना|Sự xuống cấp|Pasliktināšanās|Blogėjimas|Pogorszenie||Deterioração|Deteriorare|Kötüleşme|تدهور|恶化|Heikkeneminen|Погіршення|Détérioration|অবনতি|悪化
+aging||Остаряване|Старение|بڑھاپا|زړښت|پیر شدن|बुढ़ापा|Sự lão hóa|Novecošana|Senėjimas|Starzenie się||Envelhecimento|Îmbătrânire|Yaşlanma|شيخوخة|衰老|Ikääntyminen|Старіння|Vieillissement|বার্ধক্য|老化
+renewal||Обновяване|Обновление|تجدید|نوی کول|نوسازی|नवीकरण|Sự đổi mới|Atjaunošana|Atnaujinimas|Odnowienie||Renovação|Reînnoire|Yenileme|تجديد|更新|Uudistuminen|Оновлення|Renouvellement|নবায়ন|更新
+primitive||Примитивен|Примитивный|قدیم|لومړنی|ابتدایی|आदिम|Nguyên thủy|Primitīvs|Primityvus|Prymitywny||Primitivo|Primitiv|İlkel|بدائي|原始的|Alkukantainen|Примітивний|Primitif|আদিম|原始的な
+accessibility||Достъпност|Доступность|رسائی|لاسرسی|دسترس‌پذیری|सुलभता|Khả năng tiếp cận|Pieejamība|Prieinamumas|Dostępność||Acessibilidade|Accesibilitate|Erişilebilirlik|إمكانية الوصول|可访问性|Saavutettavuus|Доступність|Accessibilité|সহজলভ্যতা|アクセスのしやすさ
+obstruction||Запушване|Закупорка|رکاوٹ|بندښت|انسداد|रुकावट|Sự tắc nghẽn|Aizsprostojums|Užsikimšimas|Zatkanie||Obstrução|Obstrucție|Tıkanıklık|انسداد|堵塞|Tukos|Закупорка|Obstruction|বাধা|閉塞
+blocked||Запушен|Заблокированный|بند|بند شوی|مسدود|अवरुद्ध|Bị tắc|Nobloķēts|Užkimštas|Zablokowany||Bloqueado|Blocat|Tıkalı|مسدود|堵住的|Tukossa|Заблокований|Bloqué|অবরুদ্ধ|詰まった
+accessible||Достъпен|Доступный|قابلِ رسائی|لاسرسی وړ|قابل دسترس|सुलभ|Có thể tiếp cận|Pieejams|Prieinamas|Dostępny||Acessível|Accesibil|Erişilebilir|متاح|可到达的|Saavutettava|Доступний|Accessible|সহজলভ্য|アクセスしやすい
+filth||Мръсотия|Грязь|گندگی|ککړتیا|کثافت|कचरा|Rác rưởi|Netīrumi|Nešvarumai|Brud||Porcaria|Murdărie|Pislik|قذارة|污秽|Törky|Бруд|Saleté|নোংরামি|汚物
+clean up||Почиствам|Очищать|صاف کرنا|پاکول|پاک‌سازی کردن|साफ़ करना|Làm sạch|Sakopt|Sutvarkyti|Oczyszczać||Sanear|A curăța|Temizlemek|ينظّف|整治|Siivota|Очищати|Assainir|পরিষ্কার করা|浄化する
+appreciation||Оценка|Оценка|قدر دانی|ستاینه|ارزیابی|सराहना|Sự đánh giá|Novērtējums|Įvertinimas|Docenienie||Apreciação|Apreciere|Değerlendirme|تقدير|赏识|Arvostus|Оцінка|Appréciation|মূল্যায়ন|評価
+extraordinary||Изключителен|Необыкновенный|غیر معمولی|غیرعادي|فوق‌العاده|असाधारण|Phi thường|Ārkārtējs|Nepaprastas|Niezwykły||Extraordinário|Extraordinar|Olağanüstü|استثنائي|非凡的|Poikkeuksellinen|Надзвичайний|Extraordinaire|অসাধারণ|並外れた
+optimal||Оптимален|Оптимальный|بہترین|غوره|بهینه|इष्टतम|Tối ưu|Optimāls|Optimalus|Optymalny||Ótimo|Optim|Optimal|أمثل|最佳的|Optimaalinen|Оптимальний|Optimal|সর্বোত্তম|最適な
+unbeatable||Непобедим|Непревзойдённый|بے مثال|ماتې نه ورکوونکی|بی‌رقیب|अजेय|Không thể đánh bại|Neuzvarams|Nenugalimas|Niepokonany||Insuperável|De neegalat|Rakipsiz|لا يُضاهى|无敌的|Voittamaton|Неперевершений|Imbattable|অপরাজেয়|無敵の
+admirable||Възхитителен|Достойный восхищения|قابلِ تعریف|د ستاینې وړ|ستودنی|प्रशंसनीय|Đáng ngưỡng mộ|Apbrīnojams|Žavėtinas|Godny podziwu||Admirável|Admirabil|Takdire değer|جدير بالإعجاب|令人钦佩的|Ihailtava|Захоплюючий|Admirable|প্রশংসনীয়|称賛に値する
+advisable||Препоръчителен|Желательный|مناسب|سپارښتل شوی|توصیه‌شده|उचित|Nên làm|Ieteicams|Rekomenduotinas|Wskazany||Aconselhável|Recomandabil|Tavsiye edilir|يُنصح به|可取的|Suositeltava|Бажаний|Recommandable|পরামর্শযোগ্য|望ましい
+passable||Приемлив|Сносный|قابلِ قبول|منل کېدونکی|قابل‌قبول|चलने लायक|Tạm được|Pieņemams|Pakenčiamas|Znośny||Passável|Acceptabil|Idare eder|مقبول|尚可的|Välttävä|Прийнятний|Passable|চলনসই|まずまずの
+outstanding||Отличен|Отличный|نمایاں|غوره|برجسته|उत्कृष्ट|Xuất sắc|Teicams|Puikus|Wybitny||Excelente|Remarcabil|Üstün|متميز|杰出的|Erinomainen|Видатний|Remarquable|অসামান্য|優秀な
+regrettable||Прискърбен|Достойный сожаления|افسوسناک|د افسوس وړ|تأسف‌بار|खेदजनक|Đáng tiếc|Nožēlojams|Apgailėtinas|Godny ubolewania||Lamentável|Regretabil|Üzücü|مؤسف|令人遗憾的|Valitettava|Прикрий|Regrettable|দুঃখজনক|残念な
+disastrous||Катастрофален|Катастрофический|تباہ کن|ورانوونکی|فاجعه‌بار|विनाशकारी|Thảm hại|Postošs|Pražūtingas|Fatalny||Desastroso|Dezastruos|Felaket gibi|كارثي|灾难性的|Tuhoisa|Згубний|Désastreux|বিপর্যয়কর|悲惨な
+catastrophic||Катастрофален|Катастрофический|تباہ کن|ناورين|فاجعه‌آمیز|विनाशकारी|Mang tính thảm họa|Katastrofāls|Katastrofiškas|Katastrofalny||Catastrófico|Catastrofal|Yıkıcı|كارثي|灾难性的|Katastrofaalinen|Катастрофічний|Catastrophique|ধ্বংসাত্মক|破滅的な
+painful||Мъчителен|Мучительный|تکلیف دہ|دردناک|دردناک|कष्टदायक|Đau đớn|Sāpīgs|Skausmingas|Bolesny||Penoso|Dureros|Acı verici|مؤلم|痛苦的|Tuskallinen|Болісний|Pénible|যন্ত্রণাদায়ক|痛ましい
+rate||Оценявам|Оценивать|درجہ بندی کرنا|درجه بندي کول|ارزیابی کردن|दर्जा देना|Đánh giá|Novērtēt|Vertinti|Oceniać||Qualificar|A evalua|Değerlendirmek|يقيّم|评定|Arvioida|Оцінювати|Évaluer|মূল্যায়ন করা|評価する

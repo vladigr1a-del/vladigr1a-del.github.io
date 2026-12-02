@@ -1,0 +1,110 @@
+emerge||Появявам се|Возникать|ابھرنا|را څرګندېدل|پدیدار شدن|उभरना|Xuất hiện|Rasties|Atsirasti|Wyłaniać się||Surgir|A apărea|Ortaya çıkmak|ينشأ|出现|Ilmaantua|Виникати|Surgir|উদ্ভূত হওয়া|現れる
+devise||Измислям|Придумывать|ایجاد کرنا|جوړول|ابداع کردن|तरकीब निकालना|Nghĩ ra|Izdomāt|Sugalvoti|Wymyślać||Idealizar|A născoci|Tasarlamak|يبتكر|想出|Keksiä|Вигадувати|Concevoir|উদ্ভাবন করা|考案する
+arouse||Пораждам|Вызывать|جگانا|را پاروول|برانگیختن|जगाना|Khơi dậy|Izraisīt|Sukelti|Wzbudzać||Suscitar|A stârni|Uyandırmak|يثير|引起|Herättää|Викликати|Susciter|জাগিয়ে তোলা|呼び起こす
+suppress||Потискам|Подавлять|دبانا|ځپل|سرکوب کردن|दबाना|Đàn áp|Apspiest|Slopinti|Tłumić||Suprimir|A suprima|Bastırmak|يقمع|压制|Tukahduttaa|Придушувати|Supprimer|দমন করা|抑える
+appearance of||Появяване|Появление|ظہور|څرګندېدل|ظهور|प्रकट होना|Sự xuất hiện|Parādīšanās|Atsiradimas|Pojawienie się||Aparição|Apariție|Ortaya çıkış|ظهور|出现|Ilmestyminen|Поява|Apparition|আবির্ভাব|出現
+reappear||Появявам се отново|Появляться снова|دوبارہ ظاہر ہونا|بیا څرګندېدل|دوباره ظاهر شدن|दोबारा प्रकट होना|Xuất hiện lại|Atkal parādīties|Vėl pasirodyti|Pojawić się ponownie||Reaparecer|A reapărea|Yeniden ortaya çıkmak|يعاود الظهور|重新出现|Ilmestyä uudelleen|З'явитися знову|Réapparaître|আবার দেখা দেওয়া|再び現れる
+substance||Вещество|Вещество|مادہ|ماده|ماده|पदार्थ|Chất|Viela|Medžiaga|Substancja||Substância|Substanță|Madde|مادة|物质|Aine|Речовина|Substance|পদার্থ|物質
+essence||Същност|Сущность|جوہر|ذات|ذات|सार|Bản chất|Būtība|Esmė|Istota||Essência|Esență|Öz|جوهر|本质|Olemus|Суть|Essence|সারবস্তু|本質
+variety||Разнообразие|Разнообразие|تنوع|ډول ډول والی|تنوع|विविधता|Sự đa dạng|Daudzveidība|Įvairovė|Różnorodność||Variedade|Varietate|Çeşitlilik|تنوع|多样性|Monimuotoisuus|Різноманітність|Variété|বৈচিত্র্য|多様性
+basis||Основа|Основа|بنیاد|بنسټ|پایه|आधार|Cơ sở|Pamats|Pagrindas|Podstawa||Base|Bază|Temel|أساس|基础|Perusta|Основа|Base|ভিত্তি|基礎
+incident||Инцидент|Инцидент|واقعہ|پېښه|حادثه|घटना|Sự cố|Incidents|Incidentas|Incydent||Incidente|Incident|Olay|حادثة|事件|Välikohtaus|Інцидент|Incident|ঘটনা|出来事
+break out||Избухвам|Вспыхивать|پھوٹ پڑنا|راوتل|شروع شدن|भड़क उठना|Bùng nổ|Uzliesmot|Prasidėti|Wybuchać||Rebentar|A izbucni|Patlak vermek|ينفجر|爆发|Puhjeta|Спалахувати|Éclater|ফেটে পড়া|勃発する
+improbability||Невероятност|Маловероятность|نا ممکنیت|ناشونتیا|بعید بودن|असंभाव्यता|Sự khó xảy ra|Neticamība|Mažai tikėtinumas|Nieprawdopodobieństwo||Improbabilidade|Improbabilitate|Olasılıksızlık|استبعاد|不可能性|Epätodennäköisyys|Малоймовірність|Improbabilité|অসম্ভাব্যতা|ありえなさ
+unquestionable||Безспорен|Бесспорный|بلاشبہ|بې شکه|بی‌چون‌وچرا|निस्संदेह|Không thể nghi ngờ|Nešaubīgs|Neginčijamas|Bezsporny||Indubitável|Indubitabil|Su götürmez|لا شك فيه|毋庸置疑的|Kiistaton|Безсумнівний|Indiscutable|সন্দেহাতীত|疑いようのない
+utopia||Утопия|Утопия|مثالی دنیا|آرمانشهر|آرمان‌شهر|आदर्शलोक|Không tưởng|Utopija|Utopija|Utopia||Utopia|Utopie|Ütopya|مدينة فاضلة|乌托邦|Utopia|Утопія|Utopie|আদর্শ সমাজ|ユートピア
+hallucination||Халюцинация|Галлюцинация|واہمہ|توهم|توهم|मतिभ्रम|Ảo giác|Halucinācija|Haliucinacija|Halucynacja||Alucinação|Halucinație|Halüsinasyon|هلوسة|幻觉|Hallusinaatio|Галюцинація|Hallucination|বিভ্রম|幻覚
+virtual||Виртуален|Виртуальный|مجازی|مجازي|مجازی|आभासी|Ảo|Virtuāls|Virtualus|Wirtualny||Virtual|Virtual|Sanal|افتراضي|虚拟的|Virtuaalinen|Віртуальний|Virtuel|ভার্চুয়াল|仮想の
+deceptive||Измамен|Обманчивый|فریب دینے والا|غولوونکی|فریبنده|भ्रामक|Lừa dối|Mānīgs|Apgaulingas|Zwodniczy||Enganoso|Înșelător|Aldatıcı|مضلل|欺骗性的|Petollinen|Оманливий|Trompeur|প্রতারণামূলক|惑わす
+idealize||Идеализирам|Идеализировать|مثالی بنانا|ایډیال کول|آرمانی کردن|आदर्श बनाना|Lý tưởng hóa|Idealizēt|Idealizuoti|Idealizować||Idealizar|A idealiza|İdealleştirmek|يُثالي|理想化|Idealisoida|Ідеалізувати|Idéaliser|আদর্শায়িত করা|理想化する
+dispensable||Ненужен|Необязательный|غیر ضروری|غیرضروري|قابل صرف‌نظر|अनावश्यक|Không cần thiết|Nebūtisks|Nebūtinas|Zbędny||Dispensável|Neesențial|Gereksiz|يمكن الاستغناء عنه|可有可无的|Tarpeeton|Необов'язковий|Dispensable|অপ্রয়োজনীয়|なくてもよい
+timely||Своевременен|Своевременный|بروقت|په وخت|به‌موقع|समयोचित|Kịp thời|Savlaicīgs|Savalaikis|Na czasie||Oportuno|La timp|Zamanında|في الوقت المناسب|及时的|Oikea-aikainen|Слушний|Opportun|সময়োপযোগী|タイムリーな
+indispensable||Незаменим|Незаменимый|ناگزیر|ناجوړ|ضروری|अपरिहार्य|Không thể thiếu|Neaizstājams|Būtinas|Niezbędny||Indispensável|Indispensabil|Vazgeçilmez|لا غنى عنه|不可或缺的|Välttämätön|Незамінний|Indispensable|অপরিহার্য|不可欠な
+vital||Жизненоважен|Жизненно важный|اہم|حیاتي|حیاتی|अत्यावश्यक|Sống còn|Dzīvībai svarīgs|Gyvybiškai svarbus|Niezbędny dla życia||Vital|Vital|Hayati|حيوي|至关重要的|Elintärkeä|Життєво важливий|Vital|অত্যাবশ্যক|極めて重要な
+irremediably||Непоправимо|Непоправимо|ناقابلِ تلافی طور پر|بې چارې|جبران‌ناپذیر|अपरिवर्तनीय रूप से|Không thể cứu vãn|Neatgriezeniski|Nepataisomai|Nieodwracalnie||Irremediavelmente|Iremediabil|Düzeltilemez biçimde|بشكل لا رجعة فيه|无可挽回地|Peruuttamattomasti|Непоправно|Irrémédiablement|অপূরণীয়ভাবে|取り返しのつかないほど
+totality||Цялост|Совокупность|مجموعہ|بشپړتیا|مجموعه|समग्रता|Toàn bộ|Kopums|Visuma|Całość||Totalidade|Totalitate|Bütünlük|مجموع|整体|Kokonaisuus|Сукупність|Totalité|সমগ্রতা|全体
+peculiarity||Особеност|Особенность|خاصیت|ځانګړتیا|ویژگی خاص|विशेषता|Nét đặc thù|Īpatnība|Ypatybė|Osobliwość||Particularidade|Particularitate|Özellik|خصوصية|特殊性|Erikoisuus|Особливість|Particularité|বৈশিষ্ট্য|特殊性
+trait||Черта|Черта|خصوصیت|ځانګړتیا|ویژگی|लक्षण|Đặc điểm|Iezīme|Bruožas|Cecha||Traço|Trăsătură|Özellik|سمة|特征|Piirre|Риса|Trait|বৈশিষ্ট্য|特徴
+distinctive||Характерен|Характерный|نمایاں|ځانګړی|متمایز|विशिष्ट|Đặc trưng|Raksturīgs|Būdingas|Charakterystyczny||Distintivo|Distinctiv|Ayırt edici|مميز|独特的|Erottuva|Характерний|Distinctif|স্বতন্ত্র|特有の
+personalize||Персонализирам|Персонализировать|ذاتی بنانا|شخصي کول|شخصی‌سازی کردن|वैयक्तिकृत करना|Cá nhân hóa|Personalizēt|Suasmeninti|Personalizować||Personalizar|A personaliza|Kişiselleştirmek|يخصّص|个性化|Personoida|Персоналізувати|Personnaliser|ব্যক্তিগতকৃত করা|パーソナライズする
+enumerate||Изброявам|Перечислять|گنوانا|شمېرل|برشمردن|गिनाना|Liệt kê|Uzskaitīt|Išvardyti|Wymieniać||Enumerar|A enumera|Sıralamak|يعدد|列举|Luetella|Перелічувати|Énumérer|তালিকাভুক্ত করা|列挙する
+gang||Банда|Банда|ٹولی|ډله|دسته|गिरोह|Băng nhóm|Banda|Gauja|Banda||Bando|Bandă|Çete|عصابة|团伙|Jengi|Банда|Bande|দল|ギャング
+considerable||Значителен|Значительный|قابلِ ذکر|ښه ډېر|قابل توجه|काफ़ी|Đáng kể|Ievērojams|Nemažas|Znaczny||Considerável|Considerabil|Hatırı sayılır|كبير|相当大的|Huomattava|Значний|Considérable|উল্লেখযোগ্য|かなりの
+reduced||Намален|Намалённый|کم کیا ہوا|کم شوی|کاهش‌یافته|घटा हुआ|Giảm bớt|Samazināts|Sumažintas|Zmniejszony||Reduzido|Redus|Azaltılmış|مخفّض|减少的|Vähentynyt|Зменшений|Réduit|হ্রাসপ্রাপ্ত|減少した
+abound||Изобилствам|Изобиловать|بھرا ہونا|ډېر والی|فراوان بودن|भरपूर होना|Dồi dào|Būt pārpilnībā|Būti gausu|Obfitować||Abundar|A abunda|Bol olmak|يكثر|盛产|Olla runsaasti|Рясніти|Abonder|প্রচুর থাকা|豊富にある
+be scarce||Недостига|Не хватать|کم ہونا|کم والی|کمیاب بودن|कम पड़ना|Khan hiếm|Trūkt|Trūkti|Brakować||Escassear|A fi puțin|Kıt olmak|يندر|稀缺|Olla vähissä|Бракувати|Se faire rare|দুষ্প্রাপ্য হওয়া|不足する
+gradual||Постепенен|Постепенный|بتدریج|تدریجي|تدریجی|क्रमिक|Dần dần|Pakāpenisks|Laipsniškas|Stopniowy||Gradual|Gradual|Kademeli|تدريجي|逐渐的|Asteittainen|Поступовий|Graduel|ক্রমান্বয়ে|段階的な
+spectacular||Впечатляващ|Эффектный|شاندار|ځلانده|خیره‌کننده|शानदार|Ngoạn mục|Iespaidīgs|Įspūdingas|Spektakularny||Espetacular|Spectaculos|Muhteşem|مذهل|壮观的|Upea|Вражаючий|Spectaculaire|দর্শনীয়|壮観な
+growing||Нарастващ|Растущий|بڑھتا ہوا|زیاتیدونکی|رو به رشد|बढ़ता हुआ|Ngày càng tăng|Augošs|Augantis|Rosnący||Crescente|Crescând|Artan|متزايد|增长的|Kasvava|Зростаючий|Croissant|ক্রমবর্ধমান|増加する
+proportionate||Съразмерен|Соразмерный|متناسب|متناسب|متناسب|आनुपातिक|Cân xứng|Samērīgs|Proporcingas|Proporcjonalny||Proporcionado|Proporțional|Orantılı|متناسب|成比例的|Suhteellinen|Пропорційний|Proportionné|আনুপাতিক|釣り合った
+comparison||Сравнение|Сравнение|موازنہ|پرتله|مقایسه|तुलना|Sự so sánh|Salīdzinājums|Palyginimas|Porównanie||Comparação|Comparație|Karşılaştırma|مقارنة|比较|Vertailu|Порівняння|Comparaison|তুলনা|比較
+exaggerated||Преувеличен|Преувеличенный|مبالغہ آمیز|مبالغه شوی|اغراق‌آمیز|बढ़ा-चढ़ाकर|Phóng đại|Pārspīlēts|Perdėtas|Przesadzony||Exagerado|Exagerat|Abartılı|مبالغ فيه|夸张的|Liioiteltu|Перебільшений|Exagéré|অতিরঞ্জিত|誇張された
+lengthen||Удължавам|Удлинять|لمبا کرنا|اوږدول|طولانی کردن|लंबा करना|Kéo dài|Pagarināt|Pailginti|Wydłużać||Alongar|A lungi|Uzatmak|يطيل|加长|Pidentää|Подовжувати|Allonger|দীর্ঘ করা|長くする
+unhurried||Неподтикван|Неторопливый|آہستہ|ورو|بی‌شتاب|आराम से|Thong thả|Nesteidzīgs|Neskubus|Niespieszny||Pausado|Fără grabă|Acelesiz|متمهل|从容的|Rauhallinen|Неквапливий|Posé|ধীরস্থির|ゆったりした
+dizzying||Главозамайващ|Головокружительный|سر چکرا دینے والا|سر ګرځوونکی|سرگیجه‌آور|चक्कर में डालने वाला|Chóng mặt|Reibinošs|Svaiginantis|Zawrotny||Vertiginoso|Ameţitor|Baş döndürücü|مُدوِّخ|令人眩晕的|Huimaava|Запаморочливий|Vertigineux|মাথা ঘোরানো|目まぐるしい
+swift||Бърз|Быстрый|تیز|چټک|تیز|तेज़|Nhanh nhẹn|Ātrs|Greitas|Szybki||Veloz|Iute|Çevik|سريع|迅速的|Nopea|Швидкий|Rapide|দ্রুত|素早い
+overload||Претоварване|Перегрузка|زیادہ بوجھ|ډېر بار|اضافه‌بار|अधिक भार|Quá tải|Pārslodze|Perkrova|Przeciążenie||Sobrecarga|Suprasarcină|Aşırı yük|حمل زائد|过载|Ylikuormitus|Перевантаження|Surcharge|অতিরিক্ত বোঝা|過負荷
+extensive||Обширен|Обширный|وسیع|پراخ|گسترده|व्यापक|Rộng lớn|Plašs|Plačiai išplitęs|Rozległy||Extenso|Extins|Geniş|واسع|广泛的|Laaja|Обширний|Étendu|বিস্তৃত|広範な
+bulge||Подутина|Выпуклость|ابھار|پړسوب|برآمدگی|उभार|Chỗ phồng|Izciļņa|Iškilimas|Wybrzuszenie||Volume|Umflătură|Şişkinlik|انتفاخ|隆起|Pullistuma|Випуклість|Renflement|ফুলে ওঠা অংশ|膨らみ
+swollen||Подут|Опухший|سوجا ہوا|پړسیدلی|متورم|सूजा हुआ|Sưng|Uztūcis|Ištinęs|Spuchnięty||Inchado|Umflat|Şişmiş|منتفخ|肿胀的|Turvonnut|Опухлий|Gonflé|ফোলা|腫れた
+sultry heat||Задуха|Духота|حبس|ګرمي|گرمای خفه‌کننده|उमस|Oi bức|Tveice|Tvanka|Parność||Calor abafado|Zăpușeală|Bunaltıcı sıcak|حرّ خانق|闷热|Painostava helle|Задуха|Chaleur étouffante|গুমোট গরম|蒸し暑さ
+oppressive||Потискащ|Гнетущий|گھٹن والا|خپه کوونکی|طاقت‌فرسا|दमघोंटू|Ngột ngạt|Nomācošs|Slegiantis|Przytłaczający||Opressivo|Apăsător|Bunaltıcı|خانق|令人窒息的|Painostava|Гнітючий|Oppressant|দমবন্ধ করা|息苦しい
+suffocating||Задушаващ|Удушающий|دم گھوٹنے والا|ساه بندوونکی|خفه‌کننده|दम घोंटने वाला|Ngạt thở|Smacīgs|Troškinantis|Duszący||Sufocante|Sufocant|Boğucu|خانق|令人窒息的|Tukahduttava|Задушливий|Suffocant|শ্বাসরোধকর|息が詰まる
+lukewarm||Хладък|Тёплый|نیم گرم|نیمګړی توده|ولرم|गुनगुना|Âm ấm|Remdens|Drungnas|Letni||Morno|Căldicel|Ilık|فاتر|温的|Haalea|Теплуватий|Tiède|কুসুম গরম|ぬるい
+whereabouts||Местонахождение|Местонахождение|جائے وقوع|ځای|محل|ठिकाना|Vị trí|Atrašanās vieta|Buvimo vieta|Miejsce pobytu||Localização|Locație|Bulunduğu yer|موقع|所在地|Olinpaikka|Місцезнаходження|Emplacement|অবস্থান|所在
+tilted||Наклонен|Наклонённый|جھکا ہوا|مایل|کج|झुका हुआ|Nghiêng|Noliekts|Pasviręs|Przechylony||Inclinado|Înclinat|Eğik|مائل|倾斜的|Kallistunut|Нахилений|Incliné|হেলানো|傾いた
+crooked||Крив|Кривой|ٹیڑھا|کوږ|کج|टेढ़ा|Cong|Šķībs|Kreivas|Krzywy||Torto|Strâmb|Eğri|معوج|歪的|Vino|Кривий|Tordu|বাঁকা|曲がった
+leaning||Облегнат|Опирающийся|ٹیک لگائے|ټیکه شوی|تکیه‌داده|टिका हुआ|Dựa vào|Atspiests|Atsirėmęs|Oparty||Apoiado|Sprijinit|Dayanmış|مستند|倚靠的|Nojaava|Спертий|Appuyé|হেলান দেওয়া|寄りかかった
+crossed||Кръстосан|Скрещённый|آڑا|متقاطع|ضربدری|आड़ा|Bắt chéo|Sakrustots|Sukryžiuotas|Skrzyżowany||Cruzado|Încrucișat|Çapraz|متقاطع|交叉的|Ristissä oleva|Схрещений|Croisé|আড়াআড়ি|交差した
+steep||Стръмен|Крутой|کھڑی ڈھلوان|سخت|شیب‌دار|खड़ी|Dốc đứng|Stāvs|Status|Stromy||Íngreme|Abrupt|Dik|شديد الانحدار|陡峭的|Jyrkkä|Крутий|Raide|খাড়া|急な
+lying||Легнал|Лежащий|لیٹا ہوا|پروت|دراز کشیده|लेटा हुआ|Nằm|Gulošs|Gulintis|Leżący||Deitado|Întins|Uzanmış|مستلقٍ|躺着的|Makaava|Лежачий|Allongé|শোয়া|横たわった
+perpendicular||Перпендикулярен|Перпендикулярный|عمودی|عمودي|عمود|लंबवत|Vuông góc|Perpendikulārs|Statmenas|Prostopadły||Perpendicular|Perpendicular|Dik|عمودي|垂直的|Kohtisuora|Перпендикулярний|Perpendiculaire|লম্ব|垂直な
+stuck||Залепен|Приклеенный|چپکا ہوا|نښتی|چسبیده|चिपका हुआ|Dính|Pielipis|Prilipęs|Przylegający||Colado|Lipit|Yapışık|ملتصق|贴着的|Kiinni|Приклеєний|Collé|আটকে থাকা|くっついた
+nearness||Близост|Близость|قربت|نژدېوالی|نزدیکی|निकटता|Sự gần gũi|Tuvums|Artumas|Bliskość||Proximidade|Apropiere|Yakınlık|قرب|临近|Läheisyys|Близькість|Proximité|নৈকট্য|近さ
+stillness||Неподвижност|Неподвижность|سکون|ارامي|سکون|स्थिरता|Sự tĩnh lặng|Nekustīgums|Ramybė|Bezruch||Quietude|Nemișcare|Hareketsizlik|سكون|静止|Liikkumattomuus|Нерухомість|Immobilité|স্থিরতা|静止
+turmoil||Вълнение|Смятение|ہلچل|ګډوډي|آشفتگی|उथल-पुथल|Sự xáo động|Satraukums|Sumaištis|Wzburzenie||Agitação|Agitație|Çalkantı|اضطراب|动荡|Levottomuus|Хвилювання|Agitation|অস্থিরতা|動揺
+abrupt||Рязък|Резкий|اچانک|ناڅاپي|ناگهانی|अचानक|Đột ngột|Pēkšņs|Staigus|Gwałtowny||Brusco|Brusc|Ani|مفاجئ|突然的|Äkillinen|Різкий|Brusque|আকস্মিক|突然の
+ceaseless||Непрекъснат|Непрерывный|مسلسل|دوامداره|بی‌وقفه|अनवरत|Không ngừng|Nemitīgs|Nenutrūkstamas|Nieustanny||Incessante|Neîncetat|Durmak bilmeyen|متواصل|不停的|Taukoamaton|Безперервний|Incessant|অবিরাম|絶え間ない
+motionless||Неподвижен|Неподвижный|ساکت|بې حرکته|بی‌حرکت|गतिहीन|Bất động|Nekustīgs|Nejudantis|Nieruchomy||Imóvel|Nemișcat|Hareketsiz|ساكن|不动的|Liikkumaton|Нерухомий|Immobile|নিশ্চল|動かない
+ascend||Изкачвам се|Подниматься|اوپر چڑھنا|پورته کېدل|بالا رفتن|ऊपर चढ़ना|Đi lên|Pacelties|Kilti|Wznosić się||Ascender|A urca|Yükselmek|يصعد|上升|Nousta|Підніматися|Monter|ওপরে ওঠা|上昇する
+descend||Спускам се|Спускаться|نیچے اترنا|ښکته کېدل|پایین آمدن|नीचे उतरना|Đi xuống|Nolaisties|Leistis|Schodzić||Descer|A coborî|Alçalmak|ينزل|下降|Laskeutua|Спускатися|Descendre|নেমে আসা|下降する
+ride horseback||Яздя|Ехать верхом|گھڑ سواری کرنا|په آس سپرېدل|اسب‌سواری کردن|घुड़सवारी करना|Cưỡi ngựa|Jāt zirgā|Joti žirgu|Jechać konno||Cavalgar|A merge călare|At sürmek|يركب الخيل|骑马|Ratsastaa|Їхати верхи|Chevaucher|ঘোড়ায় চড়া|馬に乗る
+drive forward||Тласкам напред|Двигать вперёд|آگے بڑھانا|مخکې بیول|پیش بردن|आगे बढ़ाना|Thúc đẩy|Virzīt uz priekšu|Stumti pirmyn|Napędzać||Impulsionar|A impulsiona|İleri itmek|يدفع قُدُمًا|推动|Edistää|Просувати|Impulser|এগিয়ে নিয়ে যাওয়া|推進する
+take a shortcut||Минавам напряко|Срезать путь|شارٹ کٹ لینا|لنډه لاره نیول|میان‌بر زدن|छोटा रास्ता लेना|Đi đường tắt|Iet pa īso ceļu|Eiti trumpesniu keliu|Skrócić drogę||Apanhar um atalho|A lua o scurtătură|Kestirme yoldan gitmek|يسلك طريقًا مختصرًا|抄近路|Oikaista|Іти навпростець|Prendre un raccourci|শর্টকাট নেওয়া|近道をする
+send on||Препращам|Пересылать|آگے بھیجنا|لیږل|ارسال کردن|आगे भेजना|Chuyển tiếp|Pārsūtīt|Persiųsti|Przesyłać dalej||Remeter|A trimite mai departe|Yönlendirmek|يحيل|转交|Lähettää eteenpäin|Пересилати|Transmettre|পাঠিয়ে দেওয়া|転送する
+succession||Последователност|Последовательность|تسلسل|ترتیب|توالی|क्रम|Sự kế tiếp|Secība|Seka|Następstwo||Sucessão|Succesiune|Ardışıklık|تعاقب|连续|Peräkkäisyys|Послідовність|Succession|পরম্পরা|連続
+second to last||Предпоследен|Предпоследний|آخری سے پہلے والا|وروستی نه مخکې|ماقبل آخر|अंतिम से पहले का|Áp chót|Priekšpēdējais|Priešpaskutinis|Przedostatni||Penúltimo|Penultim|Sondan bir önceki|ما قبل الأخير|倒数第二的|Toiseksi viimeinen|Передостанній|Avant-dernier|শেষের আগের|最後から二番目の
+successively||Последователно|Последовательно|یکے بعد دیگرے|یو بل پسې|به‌ترتیب|क्रमशः|Liên tiếp|Secīgi|Paeiliui|Kolejno||Sucessivamente|Succesiv|Art arda|تباعًا|依次|Peräkkäin|Послідовно|Successivement|ক্রমান্বয়ে|次々に
+festivity||Празненство|Празднество|تہوار|جشن|جشن|उत्सव|Lễ hội|Svinības|Šventė|Uroczystość||Festividade|Sărbătoare|Şenlik|احتفال|庆典|Juhla|Свято|Festivité|উৎসব|祝祭
+instant||Мигновен|Мгновенный|فوری|سمدستي|فوری|तात्कालिक|Tức thì|Acumirklīgs|Momentinis|Natychmiastowy||Instantâneo|Instantaneu|Anlık|فوري|瞬间的|Välitön|Миттєвий|Instantané|তাৎক্ষণিক|即時の
+time with a stopwatch||Засичам с хронометър|Засекать время|اسٹاپ واچ سے وقت ناپنا|په ساعت وخت اندازه کول|با کرنومتر زمان گرفتن|स्टॉपवॉच से समय नापना|Bấm giờ|Mērīt laiku ar hronometru|Matuoti laiką chronometru|Mierzyć czas stoperem||Cronometrar|A cronometra|Kronometreyle zaman tutmak|يقيس بالتوقيت|计时|Ottaa aikaa|Засікати час|Chronométrer|স্টপওয়াচে সময় মাপা|ストップウォッチで計る
+modernity||Модерност|Современность|جدیدیت|عصریت|مدرنیته|आधुनिकता|Tính hiện đại|Modernitāte|Modernybė|Nowoczesność||Modernidade|Modernitate|Modernlik|حداثة|现代性|Moderniteetti|Сучасність|Modernité|আধুনিকতা|近代性
+novelty||Новост|Новинка|نیا پن|نویوالی|تازگی|नवीनता|Sự mới lạ|Jaunums|Naujovė|Nowość||Novidade|Noutate|Yenilik|جِدّة|新鲜感|Uutuus|Новизна|Nouveauté|নতুনত্ব|目新しさ
+archaic||Архаичен|Архаичный|متروک|لرغوني|کهن|प्राचीन|Cổ xưa|Arhaisks|Archajiškas|Archaiczny||Arcaico|Arhaic|Arkaik|قديم|古旧的|Vanhahtava|Архаїчний|Archaïque|প্রাচীন|古風な
+future ahead||Предстоящо бъдеще|Будущее|آنے والا وقت|راتلونکی وخت|آینده|आने वाला कल|Tương lai phía trước|Nākotne|Ateitis|Przyszłość||Porvir|Viitor|Gelecek|المستقبل|前景|Tulevaisuus|Майбутнє|Avenir|ভবিষ্যৎ|行く末
+uncertain||Несигурен|Неопределённый|غیر یقینی|ناڅرګند|نامعلوم|अनिश्चित|Không chắc chắn|Nenoteikts|Neaiškus|Niepewny||Incerto|Incert|Belirsiz|غير مؤكد|不确定的|Epävarma|Невизначений|Incertain|অনিশ্চিত|不確かな
+promising||Обещаващ|Многообещающий|امید افزا|هیله لرونکی|امیدوارکننده|आशाजनक|Đầy hứa hẹn|Daudzsološs|Žadantis|Obiecujący||Prometedor|Promițător|Umut verici|واعد|有前途的|Lupaava|Багатообіцяючий|Prometteur|প্রতিশ্রুতিশীল|有望な
+synchronize||Синхронизирам|Синхронизировать|ہم آہنگ کرنا|همغږي کول|هماهنگ کردن|समकालिक करना|Đồng bộ hóa|Sinhronizēt|Sinchronizuoti|Synchronizować||Sincronizar|A sincroniza|Eşzamanlamak|يزامن|同步|Synkronoida|Синхронізувати|Synchroniser|সমন্বিত করা|同期させる
+precedent||Прецедент|Прецедент|نظیر|مثال|سابقه|मिसाल|Tiền lệ|Precedents|Precedentas|Precedens||Precedente|Precedent|Emsal|سابقة|先例|Ennakkotapaus|Прецедент|Précédent|নজির|前例
+prior||Предварителен|Предварительный|پیشگی|مخکینی|پیشین|पूर्व|Trước|Iepriekšējs|Ankstesnis|Uprzedni||Prévio|Prealabil|Önceki|مسبق|事先的|Aiempi|Попередній|Préalable|পূর্ববর্তী|事前の
+precede||Предхождам|Предшествовать|پہلے آنا|مخکې کېدل|پیش از…آمدن|पहले आना|Đi trước|Pirms|Eiti prieš|Poprzedzać||Preceder|A precede|Önce gelmek|يسبق|先于|Edeltää|Передувати|Précéder|আগে আসা|先行する
+early riser||Ранобудна птица|Ранняя пташка|سویرے اٹھنے والا|سهار وختي پاڅېدونکی|سحرخیز|सुबह जल्दी उठने वाला|Người dậy sớm|Agrais cēlājs|Anksti keliantis|Ranny ptaszek||Madrugador|Matinal|Erken kalkan|مبكّر الاستيقاظ|早起的人|Aamuvirkku|Рання пташка|Lève-tôt|ভোরে ওঠা মানুষ|早起きの人
+far-sighted||Предвидлив|Предусмотрительный|دور اندیش|ليرې ليدونکی|آینده‌نگر|दूरदर्शी|Biết lo xa|Tālredzīgs|Numatantis|Przezorny||Previdente|Prevăzător|Öngörülü|بعيد النظر|有远见的|Ennakoiva|Передбачливий|Prévoyant|দূরদর্শী|先見の明のある
+prediction||Прогноза|Предсказание|پیشگوئی|وړاندوینه|پیش‌بینی|भविष्यवाणी|Sự dự đoán|Prognoze|Prognozė|Przepowiednia||Previsão|Predicție|Tahmin|توقع|预测|Ennustus|Передбачення|Prédiction|ভবিষ্যদ্বাণী|予測
+premature||Преждевременен|Преждевременный|قبل از وقت|وختي|زودرس|समय से पहले|Quá sớm|Priekšlaicīgs|Ankstyvas|Przedwczesny||Prematuro|Prematur|Erken|سابق لأوانه|过早的|Ennenaikainen|Передчасний|Prématuré|অকালপক্ব|早すぎる
+precocious||Преждевременно развит|Преждевременно развитый|قبل از وقت پختہ|وختي پوخ|زودرس|समय से पहले विकसित|Sớm phát triển|Priekšlaicīgi attīstījies|Ankstyvos brandos|Przedwcześnie rozwinięty||Precoce|Precoce|Erken gelişmiş|مبكّر النضج|早熟的|Varhaiskypsä|Не за віком розвинений|Précoce|অকালপরিণত|早熟な
+lag||Закъснение|Отставание|تاخیر|وروسته پاتې والی|عقب‌ماندگی|पिछड़ाव|Sự chậm trễ|Atpalicība|Atsilikimas|Opóźnienie||Atraso|Întârziere|Gecikme|تأخر|滞后|Viive|Відставання|Retard|পিছিয়ে থাকা|遅れ
+postponement||Отлагане|Откладывание|التوا|ځنډول|به تعویق انداختن|स्थगन|Sự hoãn lại|Atlikšana|Atidėjimas|Odroczenie||Adiamento|Amânare|Erteleme|تأجيل|推迟|Lykkäys|Відкладення|Report|স্থগিতকরণ|延期
+make a debut||Дебютирам|Дебютировать|پہلی بار پیش ہونا|لومړی ځل ښکاره کېدل|اولین حضور داشتن|पदार्पण करना|Ra mắt|Debitēt|Debiutuoti|Debiutować||Estrear-se|A debuta|Çıkış yapmak|يظهر لأول مرة|首次亮相|Debytoida|Дебютувати|Faire ses débuts|অভিষেক করা|デビューする
+completion||Завършване|Завершение|تکمیل|بشپړول|تکمیل|समापन|Sự hoàn thành|Pabeigšana|Užbaigimas|Ukończenie||Conclusão|Finalizare|Tamamlanma|إنجاز|完成|Valmistuminen|Завершення|Achèvement|সমাপ্তি|完了
+closing||Закриване|Закрытие|اختتام|بندیدل|اختتامیه|समापन|Lễ bế mạc|Slēgšana|Uždarymas|Zamknięcie||Encerramento|Închidere|Kapanış|اختتام|闭幕|Päätös|Закриття|Clôture|সমাপনী|閉会
+expiry||Изтичане|Истечение|میعاد ختم|پای ته رسېدل|انقضا|समाप्ति|Sự hết hạn|Termiņa beigas|Pasibaigimas|Wygaśnięcie||Vencimento|Expirare|Sona erme|انتهاء|到期|Päättyminen|Закінчення|Échéance|মেয়াদ শেষ|満期
+expiration||Изтекла валидност|Срок годности|معیاد|د پای نیټه|تاریخ انقضا|समाप्ति तिथि|Hạn sử dụng|Derīguma beigas|Galiojimo pabaiga|Utrata ważności||Caducidade|Caducitate|Geçerlilik sonu|انتهاء الصلاحية|失效|Vanhentuminen|Закінчення терміну|Péremption|মেয়াদোত্তীর্ণ|失効
+inexhaustible||Неизчерпаем|Неисчерпаемый|لا متناہی|نه ختمېدونکی|پایان‌ناپذیر|अक्षय|Vô tận|Neizsmeļams|Neišsemiamas|Niewyczerpany||Inesgotável|Inepuizabil|Tükenmez|لا ينضب|取之不尽的|Ehtymätön|Невичерпний|Inépuisable|অফুরন্ত|尽きない
+close down||Закривам|Закрывать|بند کرنا|بندول|تعطیل کردن|बंद करना|Đóng cửa|Slēgt|Uždaryti|Zamykać||Encerrar|A închide|Kapatmak|يغلق|关闭|Lopettaa|Закривати|Fermer|বন্ধ করা|閉鎖する
+come true||Сбъдвам се|Сбываться|پورا ہونا|پوره کېدل|محقق شدن|पूरा होना|Trở thành sự thật|Piepildīties|Išsipildyti|Spełniać się||Cumprir-se|A se împlini|Gerçekleşmek|يتحقق|实现|Toteutua|Збуватися|Se réaliser|পূর্ণ হওয়া|実現する
+persevering||Упорит|Настойчивый|ثابت قدم|کلک|پشتکاردار|दृढ़|Kiên trì|Neatlaidīgs|Atkaklus|Wytrwały||Perseverante|Perseverent|Azimli|مثابر|坚持不懈的|Sinnikäs|Наполегливий|Persévérant|অধ্যবসায়ী|粘り強い
+persistent||Постоянен|Упорный|مسلسل|دوامداره|مداوم|लगातार|Dai dẳng|Pastāvīgs|Nuolatinis|Uporczywy||Persistente|Persistent|Israrcı|مستمر|持续的|Sitkeä|Наполегливий|Persistant|অবিরাম|しつこい
+remain||Оставам|Оставаться|ٹھہرنا|پاتې کېدل|ماندن|बने रहना|Ở lại|Palikt|Likti|Pozostawać||Permanecer|A rămâne|Kalmak|يبقى|留下|Pysyä|Залишатися|Rester|থেকে যাওয়া|とどまる
+resume||Възобновявам|Возобновлять|دوبارہ شروع کرنا|بیا پيلول|از سر گرفتن|फिर से शुरू करना|Tiếp tục|Atsākt|Atnaujinti|Wznawiać||Retomar|A relua|Yeniden başlamak|يستأنف|恢复|Jatkaa|Відновлювати|Reprendre|আবার শুরু করা|再開する
+redundant||Излишен|Избыточный|غیر ضروری|ډېر|زائد|फ़ालतू|Thừa|Lieks|Perteklinis|Zbędny||Redundante|Redundant|Gereksiz|زائد|多余的|Tarpeeton|Зайвий|Redondant|অতিরিক্ত|冗長な

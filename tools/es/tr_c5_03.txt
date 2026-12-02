@@ -1,0 +1,97 @@
+praise||Хваля|Хвалить|تعریف کرنا|ستایل|ستایش کردن|प्रशंसा करना|Khen ngợi|Slavēt|Girti|Chwalić||Elogiar|A lăuda|Övmek|يمتدح|表扬|Kehua|Хвалити|Louer|প্রশংসা করা|褒める
+despise||Презирам|Презирать|حقارت سے دیکھنا|سپکول|تحقیر کردن|तिरस्कार करना|Khinh thường|Nicināt|Niekinti|Pogardzać||Desprezar|A disprețui|Küçümsemek|يحتقر|轻视|Halveksia|Зневажати|Mépriser|অবজ্ঞা করা|軽蔑する
+amount due||Дължима сума|Сумма к оплате|واجب الادا رقم|د ورکړې مبلغ|مبلغ قابل پرداخت|देय राशि|Số tiền phải trả|Maksājamā summa|Mokėtina suma|Kwota do zapłaty||Montante a pagar|Suma de plată|Ödenecek tutar|المبلغ المستحق|应付金额|Maksettava summa|Сума до сплати|Montant dû|প্রদেয় অর্থ|支払額
+distinguished||Изискан|Изысканный|ممتاز|ممتاز|برجسته|प्रतिष्ठित|Lịch lãm|Cienījams|Išsilavinęs|Dystyngowany||Distinto|Distins|Seçkin|مميز|高雅的|Arvostettu|Вишуканий|Distingué|সম্ভ্রান্ত|気品のある
+unsightly||Грозен|Некрасивый|بدصورت|بدشکله|زشت|बदसूरत|Xấu xí|Neglīts|Negražus|Nieestetyczny||Antiestético|Inestetic|Çirkin|غير جميل|难看的|Ruma|Негарний|Inesthétique|কুৎসিত|見苦しい
+acceptance||Приемане|Принятие|قبولیت|منل|پذیرش|स्वीकृति|Sự chấp nhận|Pieņemšana|Priėmimas|Akceptacja||Aceitação|Acceptare|Kabul|قبول|接受|Hyväksyntä|Прийняття|Acceptation|গ্রহণযোগ্যতা|受け入れ
+nonsense talk||Глупост|Глупость|بکواس|بې معنی خبره|حرف بی‌معنی|बकवास|Lời vô nghĩa|Nejēdzības|Nesąmonė|Bzdura||Disparate|Prostie|Saçmalık|هراء|胡话|Hölynpöly|Нісенітниця|Absurdité|আজেবাজে কথা|ばかげた話
+outrage||Безобразие|Безобразие|زیادتی|ظلم|ناهنجاری|अत्याचार|Điều quá quắt|Neģēlība|Begėdystė|Skandal||Barbaridade|Barbarie|Rezalet|فظاعة|暴行|Törkeys|Неподобство|Énormité|জঘন্য কাজ|ひどい話
+incoherence||Несвързаност|Бессвязность|بے ربطی|بې اړیکې والی|ناهمخوانی|असंगति|Sự thiếu mạch lạc|Nesakarīgums|Nenuoseklumas|Niespójność||Incoerência|Incoerență|Tutarsızlık|عدم الترابط|不连贯|Epäjohdonmukaisuus|Непослідовність|Incohérence|অসঙ্গতি|一貫性のなさ
+illogical||Нелогичен|Нелогичный|غیر منطقی|غیرمنطقي|غیرمنطقی|अतार्किक|Phi logic|Neloģisks|Nelogiškas|Nielogiczny||Ilógico|Ilogic|Mantıksız|غير منطقي|不合逻辑的|Epäloogisen|Нелогічний|Illogique|অযৌক্তিক|非論理的な
+excuse||Извинявам|Извинять|معاف کرنا|بخښل|بخشیدن|माफ़ करना|Bào chữa|Attaisnot|Atleisti|Wybaczać||Desculpar|A scuza|Mazur görmek|يعذر|原谅|Antaa anteeksi|Вибачати|Excuser|ক্ষমা করা|大目に見る
+suitability||Пригодност|Пригодность|موزونیت|مناسبوالی|تناسب|उपयुक्तता|Sự phù hợp|Piemērotība|Tinkamumas|Stosowność||Adequação|Adecvare|Uygunluk|ملاءمة|适宜性|Sopivuus|Придатність|Adéquation|উপযুক্ততা|適切さ
+sanity||Здрав разум|Здравомыслие|ہوش مندی|هوښیارتیا|سلامت عقل|विवेक|Sự tỉnh táo|Saprāts|Sveikas protas|Zdrowy rozsądek||Sensatez|Luciditate|Akıl sağlığı|رشد|理智|Järki|Розсудливість|Bon sens|বিবেক|正気
+inappropriate||Неподходящ|Неуместный|نامناسب|ناوړه|نامناسب|अनुचित|Không phù hợp|Nepiemērots|Netinkamas|Niewłaściwy||Inapropriado|Nepotrivit|Uygunsuz|غير مناسب|不合适的|Sopimaton|Недоречний|Inapproprié|অনুপযুক্ত|不適切な
+favorable||Благоприятен|Благоприятный|سازگار|ګټور|مساعد|अनुकूल|Thuận lợi|Labvēlīgs|Palankus|Sprzyjający||Propício|Favorabil|Elverişli|مواتٍ|有利的|Suotuisa|Сприятливий|Propice|অনুকূল|好都合な
+fruitful||Плодотворен|Плодотворный|مفید|ګټور|پربار|फलदायी|Hiệu quả|Auglīgs|Vaisingas|Owocny||Frutífero|Fructuos|Verimli|مثمر|富有成果的|Hedelmällinen|Плідний|Fructueux|ফলপ্রসূ|実りある
+advantageous||Изгоден|Выгодный|فائدہ مند|ګټور|سودمند|लाभदायक|Có lợi|Izdevīgs|Naudingas|Korzystny||Vantajoso|Avantajos|Avantajlı|مفيد|有利的|Edullinen|Вигідний|Avantageux|সুবিধাজনক|有利な
+consent||Съгласие|Согласие|رضامندی|رضایت|رضایت|सहमति|Sự đồng ý|Piekrišana|Sutikimas|Zgoda||Consentimento|Consimțământ|Rıza|موافقة|同意|Suostumus|Згода|Consentement|সম্মতি|同意
+exactness||Точност|Точность|درستگی|دقت|دقت|यथार्थता|Sự chính xác|Precizitāte|Tikslumas|Dokładność||Exatidão|Exactitate|Kesinlik|دقة|精确|Tarkkuus|Точність|Exactitude|যথার্থতা|正確さ
+carelessness||Небрежност|Небрежность|لاپروائی|بې پروايي|بی‌دقتی|लापरवाही|Sự bất cẩn|Neuzmanība|Aplaidumas|Niedbalstwo||Descuido|Neglijență|Dikkatsizlik|إهمال|疏忽|Huolimattomuus|Недбалість|Négligence|অসাবধানতা|不注意
+absent-mindedness||Разсеяност|Рассеянность|بھول|هیرجنتیا|بی‌حواسی|भुलक्कड़पन|Sự đãng trí|Izklaidība|Išsiblaškymas|Roztargnienie||Distração|Neatenție|Dalgınlık|شرود الذهن|心不在焉|Hajamielisyys|Неуважність|Étourderie|অন্যমনস্কতা|うっかり
+accuracy||Прецизност|Точность|درستی|دقیقوالی|دقت|सटीकता|Độ chính xác|Precizitāte|Tikslumas|Precyzja||Precisão|Precizie|Hassasiyet|دقة|精度|Täsmällisyys|Точність|Précision|নির্ভুলতা|精度
+right choice||Правилен избор|Верный выбор|درست انتخاب|سم انتخاب|انتخاب درست|सही चुनाव|Lựa chọn đúng|Pareizā izvēle|Teisingas pasirinkimas|Trafny wybór||Acerto|Alegere bună|Doğru seçim|اختيار موفق|明智之选|Oikea valinta|Влучний вибір|Bon choix|সঠিক সিদ্ধান্ত|正しい選択
+faulty||Дефектен|Дефектный|ناقص|ناقص|معیوب|दोषपूर्ण|Có lỗi|Bojāts|Sugedęs|Wadliwy||Defeituoso|Defect|Kusurlu|معيب|有缺陷的|Viallinen|Дефектний|Défectueux|ত্রুটিপূর্ণ|欠陥のある
+rectify||Поправям|Исправлять|درست کرنا|سمول|اصلاح کردن|सुधारना|Sửa chữa|Labot|Taisyti|Poprawiać||Retificar|A rectifica|Düzeltmek|يصحّح|纠正|Oikaista|Виправляти|Rectifier|সংশোধন করা|訂正する
+simplicity||Простота|Простота|سادگی|سادگي|سادگی|सरलता|Sự đơn giản|Vienkāršība|Paprastumas|Prostota||Simplicidade|Simplitate|Sadelik|بساطة|简单|Yksinkertaisuus|Простота|Simplicité|সরলতা|素朴さ
+transparency||Прозрачност|Прозрачность|شفافیت|شفافیت|شفافیت|पारदर्शिता|Sự minh bạch|Caurspīdība|Skaidrumas|Przejrzystość||Transparência|Transparență|Şeffaflık|شفافية|透明度|Läpinäkyvyys|Прозорість|Transparence|স্বচ্ছতা|透明性
+confusion||Объркване|Путаница|الجھن|ګډوډي|سردرگمی|भ्रम|Sự bối rối|Apjukums|Painiava|Zamieszanie||Confusão|Confuzie|Karışıklık|ارتباك|混乱|Sekaannus|Плутанина|Confusion|বিভ্রান্তি|混乱
+understandable||Разбираем|Понятный|قابلِ فہم|د پوهېدو وړ|قابل فهم|समझने योग्य|Dễ hiểu|Saprotams|Suprantamas|Zrozumiały||Compreensível|Înțeles|Anlaşılır|مفهوم|可理解的|Ymmärrettävä|Зрозумілий|Compréhensible|বোধগম্য|理解できる
+proven||Доказан|Доказанный|ثابت شدہ|ثابت شوی|اثبات‌شده|प्रमाणित|Đã được chứng minh|Pierādīts|Įrodytas|Udowodniony||Provado|Dovedit|Kanıtlanmış|مثبت|已证实的|Todistettu|Доведений|Prouvé|প্রমাণিত|証明済みの
+confusing||Объркващ|Запутанный|الجھا ہوا|ګډوډ|گیج‌کننده|उलझन भरा|Gây rối|Mulsinošs|Painus|Mylący||Confuso|Confuz|Kafa karıştırıcı|مربك|令人困惑的|Sekava|Заплутаний|Confus|বিভ্রান্তিকর|紛らわしい
+contradictory||Противоречив|Противоречивый|متضاد|متضاد|متناقض|विरोधाभासी|Mâu thuẫn|Pretrunīgs|Prieštaringas|Sprzeczny||Contraditório|Contradictoriu|Çelişkili|متناقض|矛盾的|Ristiriitainen|Суперечливий|Contradictoire|পরস্পরবিরোধী|矛盾した
+fascination||Очарование|Очарование|دلکشی|جذبه|شیفتگی|मोहकता|Sự say mê|Valdzinājums|Žavesys|Fascynacja||Fascínio|Fascinație|Büyülenme|افتتان|着迷|Lumous|Захоплення|Fascination|মুগ্ধতা|魅了
+indifference||Безразличие|Безразличие|بے حسی|بې پروايي|بی‌تفاوتی|उदासीनता|Sự thờ ơ|Vienaldzība|Abejingumas|Obojętność||Indiferença|Indiferență|Kayıtsızlık|لامبالاة|冷漠|Välinpitämättömyys|Байдужість|Indifférence|উদাসীনতা|無関心
+annoyance||Досада|Досада|جھنجھلاہٹ|خپګان|دلخوری|झुंझलाहट|Sự bực mình|Kaitinājums|Susierzinimas|Irytacja||Aborrecimento|Enervare|Sıkıntı|انزعاج|烦恼|Ärtymys|Прикрість|Contrariété|বিরক্তি|苛立ち
+tedium||Досада|Тягомотина|اکتاہٹ|ستړیا|ملال‌آوری|नीरसता|Sự nhàm chán|Garlaicība|Nuobodulys|Nuda||Aborrecimento|Plictiseală|Bıkkınlık|رتابة|乏味|Ikävystyminen|Нудьга|Lassitude|একঘেয়েমি|退屈さ
+seductive||Съблазнителен|Соблазнительный|دلفریب|زړه راښکونکی|اغواگر|मोहक|Quyến rũ|Valdzinošs|Viliojantis|Uwodzicielski||Sedutor|Seducător|Baştan çıkarıcı|مغرٍ|诱人的|Viettelevä|Спокусливий|Séduisant|প্রলুব্ধকর|魅惑的な
+astonishing||Удивителен|Поразительный|حیران کن|حیرانوونکی|شگفت‌آور|चौंकाने वाला|Đáng kinh ngạc|Pārsteidzošs|Stulbinantis|Zdumiewający||Assombroso|Uluitor|Şaşırtıcı|مذهل|惊人的|Hämmästyttävä|Дивовижний|Stupéfiant|বিস্ময়কর|驚くべき
+thrilling||Вълнуващ|Захватывающий|دلچسپ|زړه راښکونکی|هیجان‌انگیز|रोमांचक|Hấp dẫn|Aizraujošs|Jaudinantis|Pasjonujący||Apaixonante|Pasionant|Heyecan verici|مشوّق|扣人心弦的|Jännittävä|Захопливий|Passionnant|রোমাঞ্চকর|わくわくする
+entertaining||Забавен|Занимательный|دلچسپ|ساتیرن|سرگرم‌کننده|मनोरंजक|Giải trí|Izklaidējošs|Linksmas|Zajmujący||Divertido|Distractiv|Eğlenceli|ممتع|有趣的|Viihdyttävä|Цікавий|Divertissant|মনোরঞ্জক|楽しい
+exceptional||Изключителен|Исключительный|استثنائی|استثنایي|استثنایی|असाधारण|Đặc biệt|Izņēmuma|Išskirtinis|Wyjątkowy||Excecional|Excepțional|Müstesna|استثنائي|卓越的|Poikkeuksellinen|Винятковий|Exceptionnel|ব্যতিক্রমী|例外的な
+unbearable||Непоносим|Невыносимый|ناقابلِ برداشت|نه زغملو وړ|تحمل‌ناپذیر|असहनीय|Không thể chịu nổi|Nepanesams|Nepakeliamas|Nie do zniesienia||Insuportável|Insuportabil|Dayanılmaz|لا يُطاق|无法忍受的|Sietämätön|Нестерпний|Insupportable|অসহনীয়|耐えられない
+attract||Привличам|Привлекать|متوجہ کرنا|جذبول|جذب کردن|आकर्षित करना|Thu hút|Piesaistīt|Traukti|Przyciągać||Atrair|A atrage|Çekmek|يجذب|吸引|Houkutella|Приваблювати|Attirer|আকর্ষণ করা|引きつける
+fascinate||Очаровам|Очаровывать|مسحور کرنا|جذبول|مجذوب کردن|मोह लेना|Làm say mê|Valdzināt|Žavėti|Fascynować||Fascinar|A fascina|Büyülemek|يفتن|使着迷|Lumota|Зачаровувати|Fasciner|মুগ্ধ করা|魅了する
+reputation||Репутация|Репутация|ساکھ|شهرت|اعتبار|प्रतिष्ठा|Danh tiếng|Reputācija|Reputacija|Reputacja||Reputação|Reputație|İtibar|سمعة|声誉|Maine|Репутація|Réputation|সুনাম|評判
+failure||Провал|Провал|ناکامی|ناکامي|شکست|विफलता|Thất bại|Neveiksme|Nesėkmė|Porażka||Fracasso|Eșec|Başarısızlık|فشل|失败|Epäonnistuminen|Невдача|Échec|ব্যর্থতা|失敗
+frustrated||Разочарован|Разочарованный|مایوس|مایوسه|ناکام‌شده|निराश|Thất vọng|Vīlies|Nusivylęs|Sfrustrowany||Frustrado|Frustrat|Hayal kırıklığına uğramış|محبط|受挫的|Turhautunut|Розчарований|Frustré|হতাশ|挫折した
+invincible||Непобедим|Непобедимый|ناقابلِ شکست|نه ماتېدونکی|شکست‌ناپذیر|अजेय|Bất khả chiến bại|Neuzvarams|Nenugalimas|Niezwyciężony||Invencível|Invincibil|Yenilmez|لا يُقهر|不可战胜的|Voittamaton|Непереможний|Invincible|অজেয়|無敵の
+fight||Боря се|Бороться|لڑنا|جګړه کول|مبارزه کردن|लड़ना|Chiến đấu|Cīnīties|Kovoti|Walczyć||Combater|A lupta|Savaşmak|يقاتل|战斗|Taistella|Боротися|Combattre|লড়াই করা|戦う
+utensil||Прибор|Утварь|برتن|لوښی|ابزار|बर्तन|Dụng cụ|Piederums|Reikmuo|Przybór||Utensílio|Ustensilă|Gereç|أداة|用具|Väline|Знаряддя|Ustensile|পাত্র|道具
+convenient||Удобен|Удобный|آسان|اسانه|مناسب|सुविधाजनक|Thuận tiện|Ērts|Patogus|Wygodny||Conveniente|Convenabil|Elverişli|ملائم|方便的|Kätevä|Зручний|Pratique|সুবিধাজনক|便利な
+usable||Използваем|Годный к использованию|قابلِ استعمال|د کارونې وړ|قابل استفاده|उपयोग योग्य|Dùng được|Izmantojams|Panaudojamas|Nadający się do użytku||Aproveitável|Utilizabil|Kullanılabilir|صالح للاستخدام|可用的|Käyttökelpoinen|Придатний до використання|Utilisable|ব্যবহারযোগ্য|使える
+efficient||Ефективен|Эффективный|کارآمد|اغیزمن|کارآمد|कुशल|Hiệu quả|Efektīvs|Efektyvus|Wydajny||Eficiente|Eficient|Verimli|كفء|高效的|Tehokas|Ефективний|Efficace|দক্ষ|効率的な
+valid||Валиден|Действительный|درست|اعتبار لرونکی|معتبر|मान्य|Hợp lệ|Derīgs|Galiojantis|Ważny||Válido|Valid|Geçerli|صالح|有效的|Voimassa oleva|Дійсний|Valide|বৈধ|有効な
+exploit||Експлоатирам|Эксплуатировать|استحصال کرنا|ګټه اخیستل|بهره‌برداری کردن|शोषण करना|Khai thác|Izmantot|Eksploatuoti|Wykorzystywać||Explorar|A exploata|Sömürmek|يستغل|开发利用|Hyödyntää|Експлуатувати|Exploiter|শোষণ করা|利用する
+uselessly||Напразно|Напрасно|بے فائدہ|بې ګټې|بیهوده|व्यर्थ में|Một cách vô ích|Velti|Veltui|Na próżno||Inutilmente|Inutil|Boşuna|عبثًا|徒劳地|Turhaan|Марно|Inutilement|বৃথাই|無駄に
+effectiveness||Ефикасност|Эффективность|تاثیر|اغیزمنتوب|اثربخشی|प्रभावशीलता|Hiệu lực|Efektivitāte|Veiksmingumas|Skuteczność||Eficácia|Eficacitate|Etkililik|فعالية|有效性|Tehokkuus|Ефективність|Efficacité|কার্যকারিতা|有効性
+gifted||Надарен|Одарённый|ہونہار|استعدادمن|بااستعداد|प्रतिभाशाली|Có năng khiếu|Apdāvināts|Gabus|Utalentowany||Superdotado|Supradotat|Üstün zekalı|موهوب|天赋异禀的|Lahjakas|Обдарований|Surdoué|প্রতিভাধর|才能ある
+effective||Ефективен|Действенный|موثر|اغیزمن|مؤثر|प्रभावी|Hiệu quả|Efektīvs|Veiksmingas|Skuteczny||Eficaz|Eficace|Etkili|فعّال|有效的|Tehokas|Дієвий|Efficace|কার্যকর|効果的な
+educated||Образован|Образованный|تعلیم یافتہ|زده کړه لرونکی|تحصیل‌کرده|शिक्षित|Có học thức|Izglītots|Išsilavinęs|Wykształcony||Instruído|Instruit|Eğitimli|متعلّم|受过教育的|Koulutettu|Освічений|Instruit|শিক্ষিত|教養のある
+trained||Обучен|Обученный|تربیت یافتہ|روزل شوی|آموزش‌دیده|प्रशिक्षित|Được đào tạo|Apmācīts|Apmokytas|Wyszkolony||Treinado|Antrenat|Eğitimli|مدرّب|训练有素的|Koulutettu|Навчений|Entraîné|প্রশিক্ষিত|訓練された
+relevance||Значимост|Значимость|اہمیت|اهمیت|اهمیت|प्रासंगिकता|Tính liên quan|Nozīmība|Svarba|Znaczenie||Relevância|Relevanță|Önem|أهمية|相关性|Merkitys|Значущість|Pertinence|প্রাসঙ্গিকতা|関連性
+scope||Обхват|Охват|دائرہ کار|پراختیا|دامنه|दायरा|Phạm vi|Apjoms|Aprėptis|Zasięg||Alcance|Amploare|Kapsam|نطاق|范围|Laajuus|Охоплення|Portée|পরিধি|範囲
+intensity||Интензивност|Интенсивность|شدت|شدت|شدت|तीव्रता|Cường độ|Intensitāte|Intensyvumas|Intensywność||Intensidade|Intensitate|Yoğunluk|شدة|强度|Voimakkuus|Інтенсивність|Intensité|তীব্রতা|強度
+seriousness||Сериозност|Серьёзность|سنجیدگی|جدي والی|جدیت|गंभीरता|Mức độ nghiêm trọng|Nopietnība|Rimtumas|Powaga||Gravidade|Gravitate|Ciddiyet|خطورة|严重性|Vakavuus|Серйозність|Gravité|গুরুত্ব|深刻さ
+primary||Основен|Основной|بنیادی|لومړنی|اصلی|प्राथमिक|Chính|Primārs|Pirminis|Podstawowy||Primário|Primar|Birincil|أساسي|首要的|Ensisijainen|Первинний|Primaire|প্রাথমিক|第一の
+unexpected||Неочакван|Неожиданный|غیر متوقع|ناڅاپي|غیرمنتظره|अप्रत्याशित|Bất ngờ|Negaidīts|Netikėtas|Nieoczekiwany||Inesperado|Neașteptat|Beklenmedik|غير متوقع|意外的|Odottamaton|Несподіваний|Inattendu|অপ্রত্যাশিত|予想外の
+unusual||Необичаен|Необычный|غیر معمولی|غیرعادي|غیرمعمول|असामान्य|Bất thường|Neparasts|Neįprastas|Niezwykły||Inusual|Neobișnuit|Alışılmadık|غير معتاد|不寻常的|Epätavallinen|Незвичний|Inhabituel|অস্বাভাবিক|珍しい
+conventional||Конвенционален|Общепринятый|روایتی|دودیزه|مرسوم|पारंपरिक|Thông thường|Konvencionāls|Įprastas|Konwencjonalny||Convencional|Convențional|Geleneksel|تقليدي|传统的|Tavanomainen|Загальноприйнятий|Conventionnel|প্রচলিত|従来の
+established||Утвърден|Установленный|قائم شدہ|ټاکل شوی|مستقر|स्थापित|Đã được thiết lập|Iedibināts|Nusistovėjęs|Ustalony||Estabelecido|Stabilit|Yerleşik|راسخ|既定的|Vakiintunut|Усталений|Établi|প্রতিষ্ঠিত|確立された
+standard||Стандартен|Стандартный|معیاری|معیاري|استاندارد|मानक|Tiêu chuẩn|Standarta|Standartinis|Standardowy||Padrão|Standard|Standart|معياري|标准的|Vakio|Стандартний|Standard|মানসম্মত|標準の
+believable||Правдоподобен|Правдоподобный|قابلِ یقین|د باور وړ|باورپذیر|विश्वसनीय|Đáng tin|Ticams|Tikėtinas|Wiarygodny||Credível|Credibil|İnandırıcı|معقول|可信的|Uskottava|Правдоподібний|Crédible|বিশ্বাসযোগ্য|信じられる
+normalize||Нормализирам|Нормализовать|معمول پر لانا|نورمال کول|عادی‌سازی کردن|सामान्य बनाना|Bình thường hóa|Normalizēt|Normalizuoti|Normalizować||Normalizar|A normaliza|Normalleştirmek|يطبّع|使正常化|Normalisoida|Нормалізувати|Normaliser|স্বাভাবিক করা|正常化する
+problematic||Проблематичен|Проблемный|مسئلہ خیز|ستونزمن|مسئله‌ساز|समस्याग्रस्त|Có vấn đề|Problemātisks|Problemiškas|Problematyczny||Problemático|Problematic|Sorunlu|إشكالي|有问题的|Ongelmallinen|Проблемний|Problématique|সমস্যাজনক|問題のある
+make possible||Правя възможно|Делать возможным|ممکن بنانا|ممکن کول|ممکن ساختن|संभव बनाना|Làm cho khả thi|Padarīt iespējamu|Padaryti įmanomą|Umożliwiać||Possibilitar|A face posibil|Mümkün kılmak|يتيح|使成为可能|Mahdollistaa|Уможливлювати|Rendre possible|সম্ভব করা|可能にする
+speed up||Ускорявам|Ускорять|تیز کرنا|ګړندی کول|تسریع کردن|तेज़ करना|Đẩy nhanh|Paātrināt|Pagreitinti|Przyspieszać||Agilizar|A grăbi|Hızlandırmak|يسرّع|加快|Nopeuttaa|Пришвидшувати|Accélérer|ত্বরান্বিত করা|早める
+distraction||Разсейване|Отвлечение|توجہ ہٹنا|ګډوډوالی|حواس‌پرتی|ध्यान भटकना|Sự xao nhãng|Uzmanības novēršana|Išsiblaškymas|Rozproszenie||Distração|Distragere|Dikkat dağınıklığı|تشتّت|分心|Häiriötekijä|Відволікання|Distraction|মনোযোগ বিচ্যুতি|気晴らし
+lack of knowledge||Незнание|Незнание|لاعلمی|نه پوهېدل|ناآگاهی|अज्ञान|Sự thiếu hiểu biết|Nezināšana|Nežinojimas|Nieznajomość||Desconhecimento|Necunoaștere|Bilgisizlik|جهل|不了解|Tietämättömyys|Незнання|Méconnaissance|অজ্ঞতা|知識不足
+ignorance||Невежество|Невежество|جہالت|ناپوهي|جهل|अज्ञानता|Sự ngu dốt|Nezināšana|Neišmanymas|Ignorancja||Ignorância|Ignoranță|Cehalet|جهل|无知|Tietämättömyys|Неосвіченість|Ignorance|অজ্ঞতা|無知
+wit||Остроумие|Остроумие|ذہانت|هوښیارتیا|نکته‌سنجی|चतुराई|Sự hóm hỉnh|Atjautība|Sąmojis|Dowcip||Engenho|Spirit|Nükte|بديهة|机智|Sukkeluus|Дотепність|Esprit|বুদ্ধিমত্তা|機知
+judgment||Преценка|Суждение|رائے|قضاوت|داوری|विवेक|Sự phán đoán|Spriedums|Sprendimas|Osąd||Critério|Judecată|Muhakeme|حُكم|判断力|Arvostelukyky|Судження|Jugement|বিচারবুদ্ধি|判断力
+wise||Мъдър|Мудрый|دانا|هوښیار|دانا|बुद्धिमान|Khôn ngoan|Gudrs|Išmintingas|Mądry||Sábio|Înțelept|Bilge|حكيم|明智的|Viisas|Мудрий|Sage|জ্ঞানী|賢い
+ignorant||Невеж|Невежественный|جاہل|ناپوه|نادان|अज्ञानी|Ngu dốt|Neizglītots|Neišmanantis|Ignorancki||Ignorante|Ignorant|Cahil|جاهل|无知的|Tietämätön|Неосвічений|Ignorant|অজ্ঞ|無知な
+ingenious||Изобретателен|Изобретательный|ذہین|ابتکاري|مبتکر|कुशाग्र|Tài tình|Atjautīgs|Išradingas|Pomysłowy||Engenhoso|Ingenios|Dahiyane|بارع|巧妙的|Nokkela|Винахідливий|Ingénieux|উদ্ভাবনপটু|機知に富んだ
+intuitive||Интуитивен|Интуитивный|وجدانی|وجداني|شهودی|सहज|Trực giác|Intuitīvs|Intuityvus|Intuicyjny||Intuitivo|Intuitiv|Sezgisel|حدسي|直觉的|Intuitiivinen|Інтуїтивний|Intuitif|স্বজ্ঞাত|直感的な
+ignore||Пренебрегвам|Игнорировать|نظر انداز کرنا|پام نه کول|نادیده گرفتن|अनदेखा करना|Phớt lờ|Ignorēt|Ignoruoti|Ignorować||Ignorar|A ignora|Görmezden gelmek|يتجاهل|忽视|Sivuuttaa|Ігнорувати|Ignorer|উপেক্ষা করা|無視する
+associate||Свързвам|Ассоциировать|منسلک کرنا|تړل|مرتبط کردن|जोड़ना|Liên tưởng|Saistīt|Susieti|Kojarzyć||Associar|A asocia|İlişkilendirmek|يربط|联想|Yhdistää|Асоціювати|Associer|যুক্ত করা|結びつける
+get distracted||Разсейвам се|Отвлекаться|دھیان بھٹکنا|ګډوډېدل|حواس‌پرت شدن|ध्यान भटकना|Bị phân tâm|Novērst uzmanību|Išsiblaškyti|Rozpraszać się||Distrair-se|A se distrage|Dikkati dağılmak|يتشتت|分心|Hajaantua|Відволікатися|Se distraire|অন্যমনস্ক হওয়া|気が散る
+argumentation||Аргументация|Аргументация|دلائل|دلیل|استدلال|तर्क-वितर्क|Lập luận|Argumentācija|Argumentavimas|Argumentacja||Argumentação|Argumentare|Argümantasyon|حجاج|论证|Argumentointi|Аргументація|Argumentation|যুক্তি প্রদর্শন|論証
+intervention||Намеса|Вмешательство|مداخلت|مداخله|مداخله|हस्तक्षेप|Sự can thiệp|Iejaukšanās|Įsikišimas|Interwencja||Intervenção|Intervenție|Müdahale|تدخل|干预|Väliintulo|Втручання|Intervention|হস্তক্ষেপ|介入
+synthesis||Синтез|Синтез|ترکیب|ترکیب|ترکیب|संश्लेषण|Sự tổng hợp|Sintēze|Sintezė|Synteza||Síntese|Sinteză|Sentez|تركيب|综合|Synteesi|Синтез|Synthèse|সংশ্লেষণ|統合
+confidence shared||Поверителност|Откровение|راز کی بات|محرمه خبره|اعتماد|गोपनीय बात|Lời tâm sự|Uzticēšanās|Prisipažinimas|Zwierzenie||Confidência|Confidență|İtiraf|بوح|倾诉|Uskoutuminen|Довірливе зізнання|Confidence|গোপন কথা|打ち明け話
+chatterbox||Бърборко|Болтун|باتونی|ډېرغږی|پرچانه|बातूनी|Người lắm lời|Pļāpa|Plepys|Gaduła||Tagarela|Palavragiu|Geveze|ثرثار|话匣子|Lörpöttelijä|Балакун|Bavard|বাচাল|おしゃべり
+intervene||Намесвам се|Вмешиваться|مداخلت کرنا|مداخله کول|مداخله کردن|हस्तक्षेप करना|Can thiệp|Iejaukties|Įsikišti|Interweniować||Intervir|A interveni|Müdahale etmek|يتدخل|干预|Puuttua|Втручатися|Intervenir|হস্তক্ষেপ করা|介入する
+reproach||Упреквам|Упрекать|ملامت کرنا|ملامتول|سرزنش کردن|दोष देना|Trách móc|Pārmest|Priekaištauti|Wyrzucać komuś||Repreender|A reproșa|Sitem etmek|يعاتب|责备|Moittia|Дорікати|Reprocher|তিরস্কার করা|非難する
+scold||Мъмря|Ругать|ڈانٹنا|غندل|سرزنش کردن|डाँटना|Mắng|Bārt|Barti|Besztać||Ralhar|A certa|Azarlamak|يوبخ|责骂|Torua|Сварити|Gronder|বকা দেওয়া|叱る
+accuse||Обвинявам|Обвинять|الزام لگانا|تور لګول|متهم کردن|आरोप लगाना|Cáo buộc|Apsūdzēt|Kaltinti|Oskarżać||Acusar|A acuza|Suçlamak|يتهم|指控|Syyttää|Звинувачувати|Accuser|অভিযুক্ত করা|非難する

@@ -1,0 +1,53 @@
+foster (encourage)||Насърчавам|Поощрять|فروغ دینا|هڅول|ترویج دادن|बढ़ावा देना|Thúc đẩy|Veicināt|Skatinti|Wspierać rozwój||Fomentar|A încuraja|Teşvik etmek|يعزّز|促进|Edistää|Заохочувати|Favoriser|উৎসাহিত করা|促進する
+frequent (visit often)||Посещавам често|Часто посещать|بار بار جانا|ډېر ځله تلل|مکرر رفت‌وآمد کردن|बार-बार जाना|Thường lui tới|Bieži apmeklēt|Dažnai lankytis|Często bywać||Frequentar|A frecventa|Sık sık gitmek|يتردد على|常去|Käydä usein|Часто відвідувати|Fréquenter|ঘন ঘন যাওয়া|頻繁に通う
+chance (accidental)||Случаен|Случайный|اتفاقی|تصادفي|تصادفی|संयोगवश|Tình cờ|Nejaušs|Atsitiktinis|Przypadkowy||Casual|Întâmplător|Rastlantısal|عرضي|偶然的|Sattumanvarainen|Випадковий|Fortuit|আকস্মিক|偶然の
+assurance (certainty)||Увереност|Уверенность|یقین دہانی|ډاډ|اطمینان|आश्वासन|Sự chắc chắn|Pārliecība|Užtikrintumas|Pewność||Certeza|Siguranță|Kesinlik|يقين|把握|Varmuus|Певність|Certitude|নিশ্চয়তা|確信
+suspect (verb)||Подозирам|Подозревать|شک کرنا|شک کول|مشکوک بودن|संदेह करना|Nghi ngờ|Aizdomāties|Įtarti|Podejrzewać||Suspeitar|A bănui|Şüphelenmek|يشك|怀疑|Epäillä|Підозрювати|Soupçonner|সন্দেহ করা|疑う
+increase (growth)||Нарастване|Рост|اضافہ|زیاتوالی|افزایش|बढ़ोतरी|Sự gia tăng|Pieaugums|Padidėjimas|Wzrost||Aumento|Creștere|Artış|زيادة|增加|Lisäys|Зростання|Augmentation|বৃদ্ধি|増加
+narrow (verb)||Стеснявам|Сужать|تنگ کرنا|تنګول|باریک کردن|संकरा करना|Thu hẹp|Sašaurināt|Siaurinti|Zwężać||Estreitar|A îngusta|Daraltmak|يضيّق|变窄|Kaventaa|Звужувати|Rétrécir|সংকীর্ণ করা|狭める
+slight (minor)||Лек|Лёгкий|ہلکا|سپک|جزئی|हल्का|Nhẹ|Viegls|Nežymus|Lekki||Leve|Ușor|Hafif|طفيف|轻微的|Lievä|Незначний|Léger|সামান্য|軽い
+cram (fill)||Препълвам|Набивать|ٹھونسنا|ډکول|پر کردن|ठूँस-ठूँसकर भरना|Nhồi nhét|Piebāzt|Prikimšti|Zapełniać do granic||Abarrotar|A înghesui|Tıka basa doldurmak|يحشو|塞满|Ahtaa täyteen|Набивати|Bourrer|ঠেসে ভরা|詰め込む
+burn (verb)||Горя|Гореть|جلنا|سوځېدل|سوختن|जलना|Cháy|Degt|Degti|Płonąć||Arder|A arde|Yanmak|يحترق|燃烧|Palaa|Горіти|Brûler|পোড়া|燃える
+stretch (distance)||Участък|Отрезок|حصہ|برخه|مسیر|टुकड़ा|Đoạn đường|Posms|Atkarpa|Odcinek||Trecho|Porțiune|Mesafe|مسافة|一段路|Matka|Відрізок|Trajet|দূরত্বের অংশ|道のり
+displacement (movement)||Преместване|Перемещение|منتقلی|ځای بدلون|جابه‌جایی|स्थानांतरण|Sự di chuyển|Pārvietošanās|Judėjimas|Przemieszczenie||Deslocamento|Deplasare|Yer değiştirme|انتقال|移动|Siirtyminen|Переміщення|Déplacement|স্থানান্তর|移動
+crossing (journey)||Пътуване|Переезд|سفر|سفر|سفر|यात्रा|Hành trình|Brauciens|Kelionė|Podróż||Travessia|Călătorie|Yolculuk|رحلة عبور|旅程|Matka|Подорож|Traversée|যাত্রা|道中
+parade (march)||Марширам|Маршировать|پریڈ کرنا|پریډ کول|رژه رفتن|परेड करना|Diễu hành|Soļot parādē|Žygiuoti|Defilować||Desfilar|A defila|Geçit yapmak|يتسابق في العرض|游行|Marssia|Марширувати|Défiler|কুচকাওয়াজ করা|行進する
+date (a document)||Датирам|Датировать|تاریخ ڈالنا|نیټه ورکول|تاریخ زدن|तारीख डालना|Ghi ngày|Datēt|Datuoti|Datować||Datar|A data|Tarih atmak|يؤرّخ|标注日期|Päivätä|Датувати|Dater|তারিখ দেওয়া|日付を入れる
+update (verb)||Актуализирам|Обновлять|اپ ڈیٹ کرنا|تازه کول|به‌روز کردن|अपडेट करना|Cập nhật|Atjaunināt|Atnaujinti|Aktualizować||Atualizar|A actualiza|Güncellemek|يحدّث|更新|Päivittää|Оновлювати|Actualiser|হালনাগাদ করা|更新する
+forecast (verb)||Прогнозирам|Прогнозировать|پیش گوئی کرنا|وړاندوینه کول|پیش‌بینی کردن|पूर्वानुमान लगाना|Dự báo|Prognozēt|Prognozuoti|Prognozować||Prever|A prognoza|Tahmin etmek|يتنبأ|预报|Ennustaa|Прогнозувати|Pronostiquer|পূর্বাভাস দেওয়া|予報する
+sustained (continuous)||Продължителен|Продолжительный|مسلسل|دوامداره|مداوم|लगातार|Liên tục|Ilgstošs|Ilgalaikis|Ciągły||Contínuo|Susținut|Sürekli|متواصل|持续的|Jatkuva|Тривалий|Soutenu|ক্রমাগত|持続的な
+keep up (stay)||Поддържам се|Держаться|برقرار رہنا|پاتې کېدل|ادامه دادن|बने रहना|Duy trì|Noturēties|Išlaikyti|Utrzymywać się||Manter-se|A se menține|Ayakta kalmak|يستمر|保持|Pysyä|Триматися|Se maintenir|টিকে থাকা|維持する
+eternal (endless)||Вечен|Вечный|ابدی|تل پاتې|ابدی|शाश्वत|Vĩnh cửu|Mūžīgs|Amžinas|Wieczny||Eterno|Veșnic|Ebedi|أبدي|永恒的|Ikuinen|Вічний|Éternel|চিরন্তন|永遠の
+endure (last)||Трая|Длиться долго|برقرار رہنا|دوام کول|دوام آوردن|टिके रहना|Tồn tại lâu dài|Ilgi pastāvēt|Išlikti|Trwać||Perdurar|A dăinui|Dayanmak|يدوم|持续|Kestää|Тривати|Perdurer|স্থায়ী হওয়া|長く続く
+pasty (doughy)||Тестообразен|Тестообразный|گوندھا ہوا|خمیري|خمیری|लसदार|Dẻo quánh|Mīklains|Tešlos pavidalo|Ciastowaty||Pastoso|Păstos|Hamurumsu|عجيني|糊状的|Taikinamainen|Тістоподібний|Pâteux|ময়দার মতো|どろっとした
+sand (smooth)||Шлифовам|Шлифовать|رگڑنا|هواروول|سنباده زدن|घिसना|Chà nhám|Slīpēt|Šlifuoti|Szlifować||Lixar|A șlefui|Zımparalamak|يصنفر|打磨|Hioa|Шліфувати|Poncer|ঘষে মসৃণ করা|紙やすりをかける
+polish (verb)||Полирам|Полировать|چمکانا|ځلول|صیقل دادن|चमकाना|Đánh bóng|Pulēt|Poliruoti|Polerować||Polir|A lustrui|Parlatmak|يصقل|抛光|Kiillottaa|Полірувати|Polir|পালিশ করা|磨く
+varnish (verb)||Лакирам|Лакировать|وارنش کرنا|وارنش کول|لاک زدن|वार्निश करना|Đánh vecni|Lakot|Lakuoti|Lakierować||Envernizar|A lăcui|Vernik sürmek|يطلي بالورنيش|上漆|Lakata|Лакувати|Vernir|বার্নিশ করা|ニスを塗る
+desert (adj)||Пустинен|Пустынный|صحرائی|دښتي|بیابانی|रेगिस्तानी|Thuộc sa mạc|Tuksneša|Dykumų|Pustynny||Desértico|Deșertic|Çöl gibi|صحراوي|沙漠的|Autiomainen|Пустельний|Désertique|মরুভূমির|砂漠の
+splash (verb)||Пръскам|Брызгать|چھینٹے اڑانا|ورېښل|پاشیدن|छींटे मारना|Bắn tung tóe|Šļakstīt|Taškyti|Pryskać||Salpicar|A stropi|Sıçratmak|يرشّ|溅|Roiskuttaa|Бризкати|Éclabousser|ছিটানো|はねかける
+sheet (thin plate)||Тънка плоча|Тонкий лист|پتلی چادر|نری پاڼه|ورقه نازک|पतली चादर|Tấm mỏng|Plāksne|Plona plokštė|Cienka płyta||Lâmina|Foaie subțire|İnce levha|صفيحة|薄板|Levy|Тонка пластина|Feuille mince|পাতলা পাত|薄板
+plaster (gypsum)||Гипс|Гипс|جپسم|ګچ|گچ|जिप्सम|Thạch cao|Ģipsis|Gipsas|Gips||Gesso|Ghips|Alçı|جص|石膏|Kipsi|Гіпс|Plâtre|জিপসাম|石膏
+sharp (clear)||Ясен|Чёткий|واضح|څرګند|واضح|साफ़|Sắc nét|Skaidrs|Ryškus|Wyraźny||Nítido|Clar|Net|واضح|清晰的|Terävä|Чіткий|Net|স্পষ্ট|鮮明な
+whisper (noun)||Шепот|Шёпот|سرگوشی|پسوږی|زمزمه|फुसफुसाहट|Tiếng thì thầm|Čuksts|Šnabždesys|Szept||Sussurro|Șoaptă|Fısıltı|همس|低语|Kuiskaus|Шепіт|Murmure|ফিসফিসানি|ささやき
+shriek (noun)||Писък|Визг|چیخ|چیغه|جیغ|चीख|Tiếng thét|Kliedziens|Spiegimas|Pisk||Grito agudo|Țipăt|Çığlık|صرخة|尖叫|Kirkaisu|Вереск|Cri perçant|চিৎকার|悲鳴
+novel (new)||Нов|Новый|نیا|نوی|نو|नया|Mới lạ|Jauns|Naujoviškas|Nowatorski||Novo|Nou|Yeni|جديد|新颖的|Uusi|Новий|Nouveau|নতুন|斬新な
+cost (price)||Цена|Стоимость|لاگت|لګښت|هزینه|लागत|Chi phí|Izmaksas|Kaina|Koszt||Custo|Cost|Maliyet|تكلفة|费用|Kustannus|Вартість|Coût|খরচ|費用
+vulgar (common)||Вулгарен|Вульгарный|عامیانہ|عامیانه|مبتذل|अभद्र|Thô tục|Vulgārs|Vulgarus|Wulgarny||Vulgar|Vulgar|Bayağı|مبتذل|庸俗的|Vulgaari|Вульгарний|Vulgaire|অশালীন|下品な
+repair (verb)||Поправям|Чинить|مرمت کرنا|ترمیمول|تعمیر کردن|मरम्मत करना|Sửa chữa|Labot|Taisyti|Naprawiać||Reparar|A repara|Onarmak|يصلح|修理|Korjata|Ремонтувати|Réparer|মেরামত করা|修理する
+waste (squander)||Пропилявам|Упускать|ضائع کرنا|ضایع کول|هدر دادن|बर्बाद करना|Lãng phí|Izšķiest|Švaistyti|Marnować||Desperdiçar|A irosi|Boşa harcamak|يهدر|浪费|Tuhlata|Змарнувати|Gaspiller|অপচয় করা|無駄にする
+abuse (misuse)||Злоупотребявам|Злоупотреблять|غلط استعمال کرنا|ناوړه ګټه اخیستل|سوءاستفاده کردن|दुरुपयोग करना|Lạm dụng|Ļaunprātīgi izmantot|Piktnaudžiauti|Nadużywać||Abusar|A abuza|Suistimal etmek|يسيء استخدام|滥用|Käyttää väärin|Зловживати|Abuser|অপব্যবহার করা|乱用する
+yield (produce)||Давам резултат|Давать результат|نتیجہ دینا|پایله ورکول|بازده دادن|परिणाम देना|Mang lại kết quả|Dot rezultātu|Duoti rezultatą|Przynosić efekty||Render|A da randament|Verim vermek|يُجدي|产出|Tuottaa|Давати результат|Rapporter|ফল দেওয়া|成果を出す
+train (qualify)||Квалифицирам|Подготавливать|اہل بنانا|وړتیا ورکول|توانمند ساختن|योग्य बनाना|Đào tạo|Kvalificēt|Kvalifikuoti|Szkolić||Capacitar|A califica|Yetkinleştirmek|يؤهّل|培训|Kouluttaa|Кваліфікувати|Former|প্রশিক্ষিত করা|能力を養う
+value (appreciate)||Ценя|Ценить|قدر کرنا|ارزول|ارزش قائل شدن|कद्र करना|Trân trọng|Novērtēt|Vertinti|Cenić||Valorizar|A prețui|Değer vermek|يقدّر|重视|Arvostaa|Цінувати|Apprécier|মূল্য দেওয়া|重んじる
+reason (think)||Разсъждавам|Рассуждать|استدلال کرنا|استدلال کول|استدلال کردن|तर्क करना|Lập luận|Spriest|Samprotauti|Rozumować||Raciocinar|A raționa|Akıl yürütmek|يستدل|推理|Päätellä|Міркувати|Raisonner|যুক্তি করা|論理的に考える
+hope (illusion)||Надежда|Надежда|امید|هيله|امید|उम्मीद|Niềm hy vọng|Cerība|Viltis|Nadzieja||Esperança|Speranță|Umut|أمل|憧憬|Toivo|Надія|Espoir|আশা|期待
+approach (way of seeing)||Подход|Подход|نقطۂ نظر|لیدلوری|رویکرد|दृष्टिकोण|Cách tiếp cận|Pieeja|Požiūris|Podejście||Abordagem|Abordare|Yaklaşım|مقاربة|思路|Lähestymistapa|Підхід|Approche|দৃষ্টিভঙ্গি|アプローチ
+talk (chat)||Разговор|Беседа|بات چیت|خبرې اترې|گفت‌وگو|बातचीत|Cuộc trò chuyện|Saruna|Pokalbis|Pogawędka||Conversa|Discuție|Sohbet|حديث|交谈|Keskustelu|Бесіда|Discussion|আলাপ|おしゃべり
+converse (chat)||Беседвам|Беседовать|گفتگو کرنا|خبرې کول|گفتگو کردن|बातचीत करना|Trò chuyện|Sarunāties|Kalbėtis|Rozmawiać||Conversar|A conversa|Sohbet etmek|يتحدث|交谈|Keskustella|Розмовляти|Converser|কথা বলা|会話する
+raise (put forward)||Повдигам|Поднимать вопрос|اٹھانا|مطرح کول|مطرح کردن|उठाना|Đặt ra|Izvirzīt|Iškelti|Poruszać||Colocar|A ridica|Gündeme getirmek|يطرح|提出|Nostaa esille|Порушувати|Soulever|উত্থাপন করা|提起する
+recount (narrate)||Разказвам|Рассказывать|بیان کرنا|بیانول|روایت کردن|बयान करना|Kể lại|Atstāstīt|Pasakoti|Opowiadać||Relatar|A povesti|Anlatmak|يروي|讲述|Kertoa|Розповідати|Raconter|বর্ণনা করা|語る
+present (set out)||Излагам|Излагать|پیش کرنا|وړاندې کول|ارائه کردن|प्रस्तुत करना|Trình bày|Izklāstīt|Išdėstyti|Przedstawiać||Expor|A expune|Sunmak|يعرض|陈述|Esittää|Викладати|Exposer|উপস্থাপন করা|述べる
+name (appoint)||Назначавам|Назначать|مقرر کرنا|ټاکل|منصوب کردن|नियुक्त करना|Bổ nhiệm|Iecelt|Skirti|Mianować||Nomear|A numi|Atamak|يعيّن|任命|Nimittää|Призначати|Nommer|নিয়োগ করা|任命する
+claim (demand)||Искам|Требовать|مطالبہ کرنا|غوښتل|مطالبه کردن|माँगना|Đòi hỏi|Pieprasīt|Reikalauti|Domagać się||Reclamar|A revendica|Talep etmek|يطالب|索取|Vaatia|Вимагати|Réclamer|দাবি করা|要求する
+indisputable (beyond dispute)||Безспорен|Неоспоримый|مسلمہ|بې شکه|مسلم|निर्विवाद|Không thể tranh cãi|Neapstrīdams|Neginčijamas|Niepodważalny||Indiscutível|Indiscutabil|Tartışılmaz|لا جدال فيه|无可争议的|Kiistaton|Безперечний|Incontestable|অবিসংবাদিত|議論の余地のない
+flock (of sheep)||Стадо|Стадо|ریوڑ|رمه|گله|झुंड|Đàn|Ganāmpulks|Banda|Stado||Rebanho|Turmă|Sürü|قطيع|羊群|Lauma|Отара|Troupeau|পাল|群れ
