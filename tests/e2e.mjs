@@ -32,7 +32,8 @@ const shot = (n) => page.screenshot({ path: `${OUT}/${n}.png` });
 
 await page.goto(URL); await page.evaluate(() => window.__app && window.__app.ready);
 await page.evaluate(() => localStorage.clear());
-await page.reload();
+await page.reload(); await page.evaluate(() => window.__app && window.__app.ready);
+if (await page.locator('[data-intro-skip]').count()) await page.locator('[data-intro-skip]').click();
 
 // 1. Начален екран
 ok('Показва се изборът кой учи', (await text()).includes('Кой ще учи'));
@@ -155,7 +156,8 @@ await page.locator('button[aria-label="Назад"]').click();
 await shot('14-home-senior');
 
 // 7. Запазване след презареждане
-await page.reload();
+await page.reload(); await page.evaluate(() => window.__app && window.__app.ready);
+if (await page.locator('[data-intro-skip]').count()) await page.locator('[data-intro-skip]').click();
 ok('Напредъкът се пази след презареждане', (await text()).includes('Финландски, A1'));
 const cAll = await page.evaluate(() => window.__app.E.groupCounts(null));
 ok('Научените думи са запазени', cAll.known >= 20, JSON.stringify(cAll));
