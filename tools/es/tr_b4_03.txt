@@ -1,0 +1,62 @@
+certainty||Сигурност|Уверенность|یقین|ډاډ|اطمینان|निश्चितता|Sự chắc chắn|Pārliecība|Tikrumas|Pewność||Certeza|Certitudine|Kesinlik|اليقين|确定性|Varmuus|Упевненість|Certitude|নিশ্চয়তা|確実性
+define||Определям|Определять|تعریف کرنا|تعریف کول|تعریف کردن|परिभाषित करना|Định nghĩa|Definēt|Apibrėžti|Definiować||Definir|A defini|Tanımlamak|يعرّف|定义|Määritellä|Визначати|Définir|সংজ্ঞায়িত করা|定義する
+specifically||Конкретно|Конкретно|خاص طور پر|په ځانګړي ډول|به طور مشخص|विशेष रूप से|Cụ thể là|Konkrēti|Konkrečiai|Konkretnie||Concretamente|Concret|Özellikle|تحديدًا|具体地|Nimenomaan|Конкретно|Concrètement|বিশেষভাবে|具体的に
+mainly||Главно|Главным образом|بنیادی طور پر|اساسا|عمدتاً|मुख्य रूप से|Chủ yếu|Galvenokārt|Daugiausia|Głównie||Principalmente|În principal|Esas olarak|بشكل رئيسي|主要地|Pääasiassa|Головним чином|Principalement|মূলত|主に
+basically||По принцип|В основном|بنیادی طور پر|په بنسټیز ډول|اساساً|मूल रूप से|Về cơ bản|Būtībā|Iš esmės|Zasadniczo||Basicamente|În esență|Temelde|أساسًا|基本上|Pohjimmiltaan|В основному|Fondamentalement|মূলত|基本的に
+event||Събитие|Событие|واقعہ|پېښه|رویداد|घटना|Sự kiện|Notikums|Įvykis|Zdarzenie||Acontecimento|Eveniment|Olay|حدث|事件|Tapahtuma|Подія|Événement|ঘটনা|出来事
+process||Процес|Процесс|عمل|بهیر|فرایند|प्रक्रिया|Quá trình|Process|Procesas|Proces||Processo|Proces|Süreç|عملية|过程|Prosessi|Процес|Processus|প্রক্রিয়া|過程
+cycle||Цикъл|Цикл|چکر|دوره|چرخه|चक्र|Chu kỳ|Cikls|Ciklas|Cykl||Ciclo|Ciclu|Döngü|دورة|周期|Kierto|Цикл|Cycle|চক্র|周期
+recent||Скорошен|Недавний|حالیہ|وروستی|اخیر|हाल का|Gần đây|Nesens|Neseniai buvęs|Niedawny||Recente|Recent|Yakın zamanlı|حديث|最近的|Tuore|Недавній|Récent|সাম্প্রতিক|最近の
+speed||Бързина|Скорость|رفتار|چټکتیا|سرعت|गति|Tốc độ|Ātrums|Greitis|Szybkość||Rapidez|Viteză|Hız|سرعة|速度|Nopeus|Швидкість|Rapidité|গতি|速さ
+accelerate||Ускорявам|Ускорять|تیز کرنا|ګړندی کول|شتاب دادن|तेज़ करना|Tăng tốc|Paātrināt|Pagreitinti|Przyspieszać||Acelerar|A accelera|Hızlandırmak|يسرّع|加速|Kiihdyttää|Прискорювати|Accélérer|ত্বরান্বিত করা|加速する
+contain||Съдържам|Содержать|شامل ہونا|لرل|شامل بودن|समाहित करना|Chứa|Saturēt|Turėti savyje|Zawierać||Conter|A conține|İçermek|يحتوي|包含|Sisältää|Містити|Contenir|ধারণ করা|含む
+location||Местоположение|Местоположение|مقام|موقعیت|مکان‌یابی|स्थान|Vị trí|Atrašanās vieta|Vieta|Lokalizacja||Localização|Locație|Konum|موقع|位置|Sijainti|Місцезнаходження|Localisation|অবস্থান|所在地
+transport||Превозвам|Перевозить|لے جانا|وړل|حمل کردن|ढोना|Vận chuyển|Pārvadāt|Gabenti|Transportować||Transportar|A transporta|Taşımak|ينقل|运输|Kuljettaa|Перевозити|Transporter|পরিবহন করা|運ぶ
+darkness||Тъмнина|Темнота|اندھیرا|تیاره|تاریکی|अंधेरा|Bóng tối|Tumsa|Tamsa|Ciemność||Escuridão|Întuneric|Karanlık|ظلام|黑暗|Pimeys|Темрява|Obscurité|অন্ধকার|暗闇
+stain||Петно|Пятно|داغ|ټکی|لکه|दाग़|Vết bẩn|Traips|Dėmė|Plama||Mancha|Pată|Leke|بقعة|污渍|Tahra|Пляма|Tache|দাগ|染み
+dirt||Мръсотия|Грязь|گندگی|ککړتیا|کثیفی|गंदगी|Bụi bẩn|Netīrumi|Purvas|Brud||Sujeira|Murdărie|Kir|وسخ|污垢|Lika|Бруд|Saleté|ময়লা|汚れ
+exact||Точен|Точный|درست|دقیق|دقیق|सटीक|Chính xác|Precīzs|Tikslus|Dokładny||Exato|Exact|Kesin|دقيق|准确的|Tarkka|Точний|Exact|নির্ভুল|正確な
+boredom||Скука|Скука|بوریت|ستړیا|حوصله‌سر رفتگی|ऊब|Sự chán nản|Garlaicība|Nuobodulys|Nuda||Tédio|Plictiseală|Can sıkıntısı|ملل|无聊|Tylsyys|Нудьга|Ennui|একঘেয়েমি|退屈
+surprising||Изненадващ|Удивительный|حیران کن|حیرانوونکی|شگفت‌انگیز|आश्चर्यजनक|Đáng ngạc nhiên|Pārsteidzošs|Stebinantis|Zaskakujący||Surpreendente|Surprinzător|Şaşırtıcı|مفاجئ|令人惊讶的|Yllättävä|Дивовижний|Surprenant|আশ্চর্যজনক|意外な
+complexity||Сложност|Сложность|پیچیدگی|پیچلتیا|پیچیدگی|जटिलता|Sự phức tạp|Sarežģītība|Sudėtingumas|Złożoność||Complexidade|Complexitate|Karmaşıklık|تعقيد|复杂性|Monimutkaisuus|Складність|Complexité|জটিলতা|複雑さ
+facilitate||Улеснявам|Облегчать|آسان بنانا|اسانول|تسهیل کردن|सुगम बनाना|Tạo điều kiện thuận lợi|Atvieglot|Palengvinti|Ułatwiać||Facilitar|A facilita|Kolaylaştırmak|يسهّل|促进|Helpottaa|Полегшувати|Faciliter|সহজ করা|容易にする
+recommendation||Препоръка|Рекомендация|سفارش|سپارښتنه|توصیه|सिफ़ारिश|Lời khuyên|Ieteikums|Rekomendacija|Zalecenie||Recomendação|Recomandare|Tavsiye|توصية|建议|Suositus|Рекомендація|Recommandation|সুপারিশ|推薦
+communication||Общуване|Общение|رابطہ|اړیکه|ارتباط|संचार|Giao tiếp|Komunikācija|Bendravimas|Komunikacja||Comunicação|Comunicare|İletişim|تواصل|交流|Viestintä|Спілкування|Communication|যোগাযোগ|コミュニケーション
+request||Молба|Просьба|درخواست|غوښتنه|درخواست|अनुरोध|Yêu cầu|Lūgums|Prašymas|Prośba||Pedido|Cerere|Rica|طلب|请求|Pyyntö|Прохання|Demande|অনুরোধ|依頼
+describe||Описвам|Описывать|بیان کرنا|تشریح کول|توصیف کردن|वर्णन करना|Mô tả|Aprakstīt|Aprašyti|Opisywać||Descrever|A descrie|Tarif etmek|يصف|描述|Kuvata|Описувати|Décrire|বর্ণনা করা|描写する
+criticize||Критикувам|Критиковать|تنقید کرنا|انتقاد کول|انتقاد کردن|आलोचना करना|Chỉ trích|Kritizēt|Kritikuoti|Krytykować||Criticar|A critica|Eleştirmek|ينتقد|批评|Kritisoida|Критикувати|Critiquer|সমালোচনা করা|批判する
+threaten||Заплашвам|Угрожать|دھمکانا|ګواښل|تهدید کردن|धमकाना|Đe dọa|Draudēt|Grasinti|Grozić||Ameaçar|A amenința|Tehdit etmek|يهدد|威胁|Uhata|Погрожувати|Menacer|হুমকি দেওয়া|脅す
+pregnancy||Бременност|Беременность|حمل|امیندواري|بارداری|गर्भावस्था|Thai kỳ|Grūtniecība|Nėštumas|Ciąża||Gravidez|Sarcină|Hamilelik|حمل|怀孕|Raskaus|Вагітність|Grossesse|গর্ভাবস্থা|妊娠
+childbirth||Раждане|Роды|زچگی|زېږون|زایمان|प्रसव|Sinh nở|Dzemdības|Gimdymas|Poród||Parto|Naștere|Doğum|ولادة|分娩|Synnytys|Пологи|Accouchement|প্রসব|出産
+enemy||Враг|Враг|دشمن|دښمن|دشمن|दुश्मन|Kẻ thù|Ienaidnieks|Priešas|Wróg||Inimigo|Dușman|Düşman|عدو|敌人|Vihollinen|Ворог|Ennemi|শত্রু|敵
+bravery||Храброст|Храбрость|بہادری|زړورتیا|شجاعت|बहादुरी|Sự dũng cảm|Drosme|Drąsa|Odwaga||Coragem|Curaj|Cesaret|شجاعة|勇敢|Rohkeus|Хоробрість|Courage|সাহসিকতা|勇気
+shyness||Свенливост|Застенчивость|شرمیلا پن|شرم|خجالت|शर्मीलापन|Sự nhút nhát|Kautrība|Drovumas|Nieśmiałość||Timidez|Timiditate|Utangaçlık|خجل|害羞|Ujous|Сором'язливість|Timidité|লাজুকতা|内気
+anger||Гняв|Гнев|غصہ|غوسه|خشم|गुस्सा|Cơn giận|Dusmas|Pyktis|Gniew||Raiva|Furie|Öfke|غضب|愤怒|Viha|Гнів|Colère|রাগ|怒り
+skill||Умение|Умение|مہارت|مهارت|مهارت|कौशल|Kỹ năng|Prasme|Įgūdis|Umiejętność||Habilidade|Abilitate|Beceri|مهارة|技能|Taito|Вміння|Compétence|দক্ষতা|技能
+solidarity||Солидарност|Солидарность|یکجہتی|یووالی|همبستگی|एकजुटता|Sự đoàn kết|Solidaritāte|Solidarumas|Solidarność||Solidariedade|Solidaritate|Dayanışma|تضامن|团结|Solidaarisuus|Солідарність|Solidarité|সংহতি|連帯
+admiration||Възхищение|Восхищение|تعریف|ستاینه|تحسین|प्रशंसा|Sự ngưỡng mộ|Apbrīna|Susižavėjimas|Podziw||Admiração|Admirație|Hayranlık|إعجاب|钦佩|Ihailu|Захоплення|Admiration|প্রশংসা|称賛
+detest||Ненавиждам|Ненавидеть|نفرت کرنا|کرکه کول|متنفر بودن|घृणा करना|Ghét cay ghét đắng|Nīst|Bjaurėtis|Nie cierpieć||Detestar|A detesta|Nefret etmek|يمقت|憎恶|Inhota|Ненавидіти|Détester|ঘৃণা করা|嫌悪する
+checkup||Профилактичен преглед|Медосмотр|طبی معائنہ|روغتیايي معاینه|معاینه عمومی|स्वास्थ्य जाँच|Khám sức khỏe|Veselības pārbaude|Sveikatos patikra|Badanie kontrolne||Check-up|Control medical|Sağlık kontrolü|فحص طبي|体检|Terveystarkastus|Медичний огляд|Bilan de santé|স্বাস্থ্য পরীক্ষা|健康診断
+first aid kit||Аптечка|Аптечка|ابتدائی طبی امداد کا ڈبہ|د لومړنۍ مرستې بکس|جعبه کمک‌های اولیه|प्राथमिक चिकित्सा किट|Hộp sơ cứu|Pirmās palīdzības aptieciņa|Vaistinėlė|Apteczka||Kit de primeiros socorros|Trusă de prim ajutor|İlk yardım çantası|حقيبة الإسعافات الأولية|急救箱|Ensiapulaukku|Аптечка|Trousse de secours|প্রাথমিক চিকিৎসার বাক্স|救急箱
+operate||Опериране|Оперировать|آپریشن کرنا|عملیات کول|عمل جراحی کردن|ऑपरेशन करना|Phẫu thuật|Operēt|Operuoti|Operować||Operar|A opera|Ameliyat etmek|يجري عملية|做手术|Leikata|Оперувати|Opérer|অস্ত্রোপচার করা|手術する
+tiredness||Умора|Усталость|تھکاوٹ|ستړیا|خستگی|थकान|Sự mệt mỏi|Nogurums|Nuovargis|Zmęczenie||Cansaço|Oboseală|Yorgunluk|تعب|疲劳|Väsymys|Втома|Fatigue|ক্লান্তি|疲れ
+cooperate||Сътруднича|Сотрудничать|تعاون کرنا|همکاري کول|همکاری کردن|सहयोग करना|Hợp tác|Sadarboties|Bendradarbiauti|Współpracować||Cooperar|A coopera|İş birliği yapmak|يتعاون|合作|Tehdä yhteistyötä|Співпрацювати|Coopérer|সহযোগিতা করা|協力する
+housing||Жилище|Жильё|رہائش|استوګنځی|مسکن|आवास|Nhà ở|Mājoklis|Būstas|Mieszkalnictwo||Habitação|Locuință|Konut|سكن|住房|Asuminen|Житло|Logement|আবাসন|住居
+leisure||Свободно време|Досуг|فرصت|رخصت|اوقات فراغت|फ़ुर्सत|Thời gian rảnh|Brīvais laiks|Laisvalaikis|Czas wolny||Lazer|Timp liber|Boş zaman|وقت الفراغ|休闲|Vapaa-aika|Дозвілля|Loisirs|অবসর|余暇
+bet||Обзалагам се|Делать ставку|شرط لگانا|شرط ایښودل|شرط بستن|शर्त लगाना|Đặt cược|Derēt|Lažintis|Obstawiać||Apostar|A paria|Bahis oynamak|يراهن|打赌|Lyödä vetoa|Робити ставку|Parier|বাজি ধরা|賭ける
+listener||Слушател|Слушатель|سامع|اورېدونکی|شنونده|श्रोता|Thính giả|Klausītājs|Klausytojas|Słuchacz||Ouvinte|Ascultător|Dinleyici|مستمع|听众|Kuuntelija|Слухач|Auditeur|শ্রোতা|聴取者
+viewer||Зрител|Телезритель|ناظر|لیدونکی|بیننده|दर्शक|Khán giả|Skatītājs|Žiūrovas|Telewidz||Telespectador|Telespectator|İzleyici|مشاهد|观众|Katsoja|Телеглядач|Téléspectateur|দর্শক|視聴者
+attack||Нападам|Нападать|حملہ کرنا|برید کول|حمله کردن|हमला करना|Tấn công|Uzbrukt|Pulti|Atakować||Atacar|A ataca|Saldırmak|يهاجم|攻击|Hyökätä|Нападати|Attaquer|আক্রমণ করা|攻撃する
+shoot||Стрелям|Стрелять|گولی چلانا|ډزې کول|شلیک کردن|गोली चलाना|Bắn|Šaut|Šauti|Strzelać||Disparar|A trage|Ateş etmek|يطلق النار|开枪|Ampua|Стріляти|Tirer|গুলি করা|撃つ
+bullet||Куршум|Пуля|گولی|ډزه|گلوله|गोली|Viên đạn|Lode|Kulka|Kula||Bala|Glonț|Kurşun|رصاصة|子弹|Luoti|Куля|Balle|বুলেট|弾丸
+mafia||Мафия|Мафия|مافیا|مافیا|مافیا|माफ़िया|Mafia|Mafija|Mafija|Mafia||Máfia|Mafie|Mafya|مافيا|黑手党|Mafia|Мафія|Mafia|মাফিয়া|マフィア
+symphony||Симфония|Симфония|سمفنی|سمفوني|سمفونی|सिम्फ़नी|Bản giao hưởng|Simfonija|Simfonija|Symfonia||Sinfonia|Simfonie|Senfoni|سيمفونية|交响曲|Sinfonia|Симфонія|Symphonie|সিম্ফনি|交響曲
+compose||Композирам|Сочинять|ترتیب دینا|جوړول|ساختن|रचना करना|Sáng tác|Komponēt|Kurti muziką|Komponować||Compor|A compune|Beste yapmak|يؤلف|作曲|Säveltää|Складати|Composer|রচনা করা|作曲する
+conduct||Диригентствам|Дирижировать|رہنمائی کرنا|لارښوونه کول|رهبری کردن|संचालन करना|Chỉ huy|Diriģēt|Dirigouti|Dyrygować||Reger|A dirija|Yönetmek|يقود|指挥|Johtaa|Диригувати|Diriger|পরিচালনা করা|指揮する
+act||Играя роля|Играть|اداکاری کرنا|لوبول|بازی کردن|अभिनय करना|Diễn xuất|Spēlēt lomu|Vaidinti|Grać||Atuar|A juca un rol|Oynamak|يمثّل|表演|Näytellä|Грати роль|Jouer|অভিনয় করা|演じる
+tragedy||Трагедия|Трагедия|المیہ|تراژېدي|تراژدی|त्रासदी|Bi kịch|Traģēdija|Tragedija|Tragedia||Tragédia|Tragedie|Trajedi|مأساة|悲剧|Tragedia|Трагедія|Tragédie|ট্র্যাজেডি|悲劇
+beauty||Красота|Красота|خوبصورتی|ښکلا|زیبایی|सुंदरता|Vẻ đẹp|Skaistums|Grožis|Piękno||Beleza|Frumusețe|Güzellik|جمال|美丽|Kauneus|Краса|Beauté|সৌন্দর্য|美しさ
+creativity||Творчество|Творчество|تخلیقیت|خلاقیت|خلاقیت|रचनात्मकता|Sự sáng tạo|Radošums|Kūrybingumas|Kreatywność||Criatividade|Creativitate|Yaratıcılık|إبداع|创造力|Luovuus|Творчість|Créativité|সৃজনশীলতা|創造性
+sin||Грях|Грех|گناہ|ګناه|گناه|पाप|Tội lỗi|Grēks|Nuodėmė|Grzech||Pecado|Păcat|Günah|خطيئة|罪|Synti|Гріх|Péché|পাপ|罪
+makeup||Грим|Макияж|میک اپ|میک اپ|آرایش|मेकअप|Trang điểm|Grims|Makiažas|Makijaż||Maquiagem|Machiaj|Makyaj|مكياج|化妆品|Meikki|Макіяж|Maquillage|মেকআপ|化粧
+scissors||Ножици|Ножницы|قینچی|قیچۍ|قیچی|कैंची|Cái kéo|Šķēres|Žirklės|Nożyczki||Tesoura|Foarfecă|Makas|مقص|剪刀|Sakset|Ножиці|Ciseaux|কাঁচি|はさみ
