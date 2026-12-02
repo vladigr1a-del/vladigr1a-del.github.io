@@ -237,6 +237,28 @@ import { bgc as bgc_uk } from './i18n/bgc/uk.js';
 import { bgc as bgc_fr } from './i18n/bgc/fr.js';
 import { bgc as bgc_bn } from './i18n/bgc/bn.js';
 import { bgc as bgc_en } from './i18n/bgc/en.js';
+import { esc as esc_ja } from './i18n/esc/ja.js';
+import { esc as esc_en } from './i18n/esc/en.js';
+import { esc as esc_bg } from './i18n/esc/bg.js';
+import { esc as esc_ru } from './i18n/esc/ru.js';
+import { esc as esc_ur } from './i18n/esc/ur.js';
+import { esc as esc_ps } from './i18n/esc/ps.js';
+import { esc as esc_prs } from './i18n/esc/prs.js';
+import { esc as esc_hi } from './i18n/esc/hi.js';
+import { esc as esc_vi } from './i18n/esc/vi.js';
+import { esc as esc_lv } from './i18n/esc/lv.js';
+import { esc as esc_lt } from './i18n/esc/lt.js';
+import { esc as esc_pl } from './i18n/esc/pl.js';
+import { esc as esc_es } from './i18n/esc/es.js';
+import { esc as esc_pt } from './i18n/esc/pt.js';
+import { esc as esc_ro } from './i18n/esc/ro.js';
+import { esc as esc_tr } from './i18n/esc/tr.js';
+import { esc as esc_ar } from './i18n/esc/ar.js';
+import { esc as esc_zh } from './i18n/esc/zh.js';
+import { esc as esc_fi } from './i18n/esc/fi.js';
+import { esc as esc_uk } from './i18n/esc/uk.js';
+import { esc as esc_fr } from './i18n/esc/fr.js';
+import { esc as esc_bn } from './i18n/esc/bn.js';
 import { jac as jac_ja } from './i18n/jac/ja.js';
 import { jac as jac_en } from './i18n/jac/en.js';
 import { jac as jac_bg } from './i18n/jac/bg.js';
@@ -317,6 +339,11 @@ for (const [l, e] of Object.entries(JAC)) {
   Object.assign(PACKS[l].path, e.path);
   Object.assign(PACKS[l].words, e.words);
 }
+const ESC = { ja: esc_ja, en: esc_en, bg: esc_bg, ru: esc_ru, ur: esc_ur, ps: esc_ps, prs: esc_prs, hi: esc_hi, vi: esc_vi, lv: esc_lv, lt: esc_lt, pl: esc_pl, es: esc_es, pt: esc_pt, ro: esc_ro, tr: esc_tr, ar: esc_ar, zh: esc_zh, fi: esc_fi, uk: esc_uk, fr: esc_fr, bn: esc_bn };
+for (const [l, e] of Object.entries(ESC)) {
+  Object.assign(PACKS[l].path, e.path);
+  Object.assign(PACKS[l].words, e.words);
+}
 export const SUPPORTED = Object.keys(PACKS);
 // Тексти за курса по японски във всички езици на интерфейса.
 const JAUI = {
@@ -344,11 +371,37 @@ const JAUI = {
   bn: {"name": "জাপানি", "q": "“{tr}” জাপানি ভাষায় কীভাবে বলে?", "who": "কে জাপানি শিখবে? আপনি পরে এটি বদলাতে পারবেন।", "note": "এটি পরীক্ষামূলক সংস্করণ। জাপানি লেখাগুলো এখনও কোনো শিক্ষক যাচাই করেননি। অগ্রগতি শুধু এই ডিভাইসে সংরক্ষিত থাকে।"},
 };
 for (const [l, u] of Object.entries(JAUI)) Object.assign(PACKS[l].ui, { qHowSayJa: u.q, whoLearnsJa: u.who, trialNoteJa: u.note });
+// Тексти за курса по испански във всички езици на интерфейса.
+const ESUI = {
+  ja: {"name": "スペイン語", "q": "「{tr}」はスペイン語で何と言いますか？", "who": "誰がスペイン語を学びますか？あとで変更できます。", "note": "これは試用版です。スペイン語の文章はまだ先生に確認されていません。進み具合はこの端末にのみ保存されます。"},
+  bg: {"name": "Испански", "q": "Как се казва „{tr}“ на испански?", "who": "Кой ще учи испански? Можеш да го смениш по-късно.", "note": "Това е пробна версия. Испанските текстове още не са проверени от учител. Напредъкът се пази само на това устройство."},
+  en: {"name": "Spanish", "q": "How do you say “{tr}” in Spanish?", "who": "Who will be learning Spanish? You can change this later.", "note": "This is a trial version. The Spanish texts have not been checked by a teacher yet. Progress is kept only on this device."},
+  ru: {"name": "Испанский", "q": "Как будет «{tr}» по-испански?", "who": "Кто будет учить испанский? Это можно изменить позже.", "note": "Это пробная версия. Испанские тексты ещё не проверены учителем. Прогресс хранится только на этом устройстве."},
+  uk: {"name": "Іспанська", "q": "Як буде «{tr}» іспанською?", "who": "Хто вивчатиме іспанську? Це можна змінити пізніше.", "note": "Це пробна версія. Іспанські тексти ще не перевірені вчителем. Прогрес зберігається лише на цьому пристрої."},
+  fi: {"name": "Espanja", "q": "Miten sanotaan ”{tr}” espanjaksi?", "who": "Kuka opiskelee espanjaa? Voit vaihtaa tämän myöhemmin.", "note": "Tämä on kokeiluversio. Opettaja ei ole vielä tarkistanut espanjankielisiä tekstejä. Edistyminen tallentuu vain tälle laitteelle."},
+  ur: {"name": "ہسپانوی", "q": "«{tr}» کو ہسپانوی میں کیسے کہتے ہیں؟", "who": "ہسپانوی کون سیکھے گا؟ آپ اسے بعد میں بدل سکتے ہیں۔", "note": "یہ آزمائشی ورژن ہے۔ ہسپانوی متن کو ابھی کسی استاد نے نہیں جانچا۔ پیش رفت صرف اسی آلے پر محفوظ رہتی ہے۔"},
+  ps: {"name": "هسپانوي", "q": "«{tr}» په هسپانوي کې څنګه وايي؟", "who": "هسپانوي څوک زده کوي؟ تاسو کولی شئ وروسته یې بدل کړئ.", "note": "دا آزموینه نسخه ده. هسپانوي متنونه تر اوسه د ښوونکي له خوا نه دي کتل شوي. پرمختګ یوازې پر همدې وسیله ساتل کیږي."},
+  prs: {"name": "اسپانیایی", "q": "«{tr}» به اسپانیایی چه می‌شود؟", "who": "چه کسی اسپانیایی یاد می‌گیرد؟ بعداً می‌توانید آن را تغییر دهید.", "note": "این نسخهٔ آزمایشی است. متن‌های اسپانیایی هنوز توسط معلم بررسی نشده‌اند. پیشرفت فقط روی همین دستگاه ذخیره می‌شود."},
+  hi: {"name": "स्पेनिश", "q": "«{tr}» को स्पेनिश में कैसे कहते हैं?", "who": "स्पेनिश कौन सीखेगा? आप इसे बाद में बदल सकते हैं।", "note": "यह परीक्षण संस्करण है। स्पेनिश पाठ अभी किसी शिक्षक ने जाँचे नहीं हैं। प्रगति केवल इसी डिवाइस पर रहती है।"},
+  vi: {"name": "Tiếng Tây Ban Nha", "q": "“{tr}” nói thế nào bằng tiếng Tây Ban Nha?", "who": "Ai sẽ học tiếng Tây Ban Nha? Bạn có thể đổi lại sau.", "note": "Đây là bản dùng thử. Các văn bản tiếng Tây Ban Nha chưa được giáo viên kiểm tra. Tiến độ chỉ được lưu trên thiết bị này."},
+  lv: {"name": "Spāņu valoda", "q": "Kā spāņu valodā sakāms “{tr}”?", "who": "Kas mācīsies spāņu valodu? To var mainīt vēlāk.", "note": "Šī ir izmēģinājuma versija. Spāņu tekstus skolotājs vēl nav pārbaudījis. Progress tiek saglabāts tikai šajā ierīcē."},
+  lt: {"name": "Ispanų kalba", "q": "Kaip ispaniškai pasakyti „{tr}“?", "who": "Kas mokysis ispanų kalbos? Tai galima pakeisti vėliau.", "note": "Tai bandomoji versija. Ispaniškų tekstų mokytojas dar nepatikrino. Pažanga saugoma tik šiame įrenginyje."},
+  pl: {"name": "Hiszpański", "q": "Jak powiedzieć „{tr}” po hiszpańsku?", "who": "Kto będzie się uczyć hiszpańskiego? Możesz to zmienić później.", "note": "To wersja próbna. Teksty hiszpańskie nie zostały jeszcze sprawdzone przez nauczyciela. Postępy są zapisywane tylko na tym urządzeniu."},
+  es: {"name": "Español", "q": "¿Cómo se dice «{tr}» en español?", "who": "¿Quién va a aprender español? Puedes cambiarlo más tarde.", "note": "Esta es una versión de prueba. Los textos en español aún no los ha revisado un profesor. El progreso se guarda solo en este dispositivo."},
+  pt: {"name": "Espanhol", "q": "Como se diz «{tr}» em espanhol?", "who": "Quem vai aprender espanhol? Você pode mudar isso depois.", "note": "Esta é uma versão de teste. Os textos em espanhol ainda não foram revisados por um professor. O progresso é guardado apenas neste dispositivo."},
+  ro: {"name": "Spaniolă", "q": "Cum se spune „{tr}” în spaniolă?", "who": "Cine va învăța spaniola? Poți schimba mai târziu.", "note": "Aceasta este o versiune de probă. Textele în spaniolă nu au fost încă verificate de un profesor. Progresul este păstrat doar pe acest dispozitiv."},
+  tr: {"name": "İspanyolca", "q": "“{tr}” İspanyolcada nasıl denir?", "who": "İspanyolca’yı kim öğrenecek? Bunu sonra değiştirebilirsiniz.", "note": "Bu bir deneme sürümüdür. İspanyolca metinler henüz bir öğretmen tarafından kontrol edilmedi. İlerleme yalnızca bu cihazda saklanır."},
+  ar: {"name": "الإسبانية", "q": "كيف تقول «{tr}» بالإسبانية؟", "who": "من سيتعلم الإسبانية؟ يمكنك تغيير ذلك لاحقًا.", "note": "هذه نسخة تجريبية. لم يراجع معلم النصوص الإسبانية بعد. يُحفظ التقدّم على هذا الجهاز فقط."},
+  zh: {"name": "西班牙语", "q": "“{tr}”用西班牙语怎么说？", "who": "谁来学西班牙语？以后可以更改。", "note": "这是试用版。西班牙语文本尚未经过老师检查。学习进度仅保存在此设备上。"},
+  fr: {"name": "Espagnol", "q": "Comment dit-on « {tr} » en espagnol ?", "who": "Qui va apprendre l’espagnol ? Vous pourrez le changer plus tard.", "note": "Ceci est une version d’essai. Les textes espagnols n’ont pas encore été vérifiés par un enseignant. La progression est enregistrée uniquement sur cet appareil."},
+  bn: {"name": "স্প্যানিশ", "q": "“{tr}” স্প্যানিশ ভাষায় কীভাবে বলে?", "who": "কে স্প্যানিশ শিখবে? আপনি পরে এটি বদলাতে পারবেন।", "note": "এটি পরীক্ষামূলক সংস্করণ। স্প্যানিশ লেখাগুলো এখনও কোনো শিক্ষক যাচাই করেননি। অগ্রগতি শুধু এই ডিভাইসে সংরক্ষিত থাকে।"},
+};
+for (const [l, u] of Object.entries(ESUI)) Object.assign(PACKS[l].ui, { qHowSayEs: u.q, whoLearnsEs: u.who, trialNoteEs: u.note });
 
 
 // Как се казва „английски“ на всеки език (за заглавието на курса).
 const EN_NAME = { bg: 'Английски', ru: 'Английский', ur: 'انگریزی', ps: 'انګلیسي', prs: 'انگلیسی', hi: 'अंग्रेज़ी', vi: 'Tiếng Anh', lv: 'Angļu valoda', lt: 'Anglų kalba', pl: 'Angielski', es: 'Inglés', pt: 'Inglês', ro: 'Engleză', tr: 'İngilizce', ar: 'الإنجليزية', zh: '英语', ja: '英語', en: 'English', uk: 'Англійська', fi: 'Englanti', fr: 'Anglais', bn: 'ইংরেজি' };
-export function courseTitle(course, level) { return (course === 'en' ? EN_NAME[current] || EN_NAME.en : course === 'bg' ? (BGUI[current] || BGUI.en).name : course === 'ja' ? (JAUI[current] || JAUI.en).name : '') + ', ' + level; }
+export function courseTitle(course, level) { return (course === 'en' ? EN_NAME[current] || EN_NAME.en : course === 'bg' ? (BGUI[current] || BGUI.en).name : course === 'ja' ? (JAUI[current] || JAUI.en).name : course === 'es' ? (ESUI[current] || ESUI.en).name : '') + ', ' + level; }
 
 // Име на езика на самия език; посока на писане; код за html lang.
 // Латинско (английско) име – показва се до името на езика само за езиците, които не се пишат с латиница.
