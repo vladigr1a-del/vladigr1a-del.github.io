@@ -1,0 +1,83 @@
+architecture||Архитектура|Архитектура|فن تعمیر|معماري|معماری|वास्तुकला|Kiến trúc|Arhitektūra|Architektūra|Architektura||Arquitetura|Arhitectură|Mimarlık|العمارة|建筑|Arkkitehtuuri|Архітектура|Architecture|স্থাপত্য|建築
+dancer||Танцьор|Танцор|رقاص|نڅاګر|رقصنده|नर्तक|Vũ công|Dejotājs|Šokėjas|Tancerz||Bailarino|Dansator|Dansçı|راقص|舞者|Tanssija|Танцюрист|Danseur|নৃত্যশিল্পী|ダンサー
+ballet||Балет|Балет|بیلے|بالې|باله|बैले|Ba lê|Balets|Baletas|Balet||Balé|Balet|Bale|الباليه|芭蕾|Baletti|Балет|Ballet|ব্যালে|バレエ
+aqueduct||Акведукт|Акведук|آبی راستہ|اوبه لار|قنات|जलसेतु|Cầu dẫn nước|Akvedukts|Akveduktas|Akwedukt||Aqueduto|Apeduct|Su kemeri|قناة مائية|水渠|Akvedukti|Акведук|Aqueduc|জলনালী|水道橋
+protagonist||Главен герой|Главный герой|مرکزی کردار|اصلي کرکټر|قهرمان اصلی|मुख्य पात्र|Nhân vật chính|Galvenais varonis|Pagrindinis veikėjas|Protagonista||Protagonista|Protagonist|Başrol|بطل القصة|主人公|Päähenkilö|Головний герой|Protagoniste|প্রধান চরিত্র|主人公
+detective (genre)||Криминален|Детективный|جاسوسی|جاسوسي|پلیسی|जासूसी|Trinh thám|Detektīvs|Detektyvinis|Kryminalny||Policial|Polițist|Polisiye|بوليسي|侦探类|Dekkari-|Детективний|Policier|গোয়েন্দা|探偵もの
+historical||Исторически|Исторический|تاریخی|تاریخي|تاریخی|ऐतिहासिक|Lịch sử|Vēsturisks|Istorinis|Historyczny||Histórico|Istoric|Tarihî|تاريخي|历史的|Historiallinen|Історичний|Historique|ঐতিহাসিক|歴史的な
+science fiction||Научна фантастика|Научная фантастика|سائنس فکشن|ساینسي افسانه|علمی تخیلی|विज्ञान कथा|Khoa học viễn tưởng|Zinātniskā fantastika|Mokslinė fantastika|Fantastyka naukowa||Ficção científica|Științifico-fantastic|Bilim kurgu|الخيال العلمي|科幻|Tieteiskirjallisuus|Наукова фантастика|Science-fiction|বিজ্ঞান কল্পকাহিনি|SF
+adventures||Приключения|Приключения|مہمات|سوداګري ماجراوې|ماجراجویی|रोमांच|Phiêu lưu|Piedzīvojumi|Nuotykiai|Przygody||Aventuras|Aventuri|Maceralar|مغامرات|冒险|Seikkailut|Пригоди|Aventures|অভিযান|冒険
+drama||Драма|Драма|ڈراما|ډراما|درام|नाटक|Kịch|Drāma|Drama|Dramat||Drama|Dramă|Dram|دراما|剧情片|Draama|Драма|Drame|নাটক|ドラマ
+digital||Дигитален|Цифровой|ڈیجیٹل|ډیجیټل|دیجیتال|डिजिटल|Kỹ thuật số|Digitāls|Skaitmeninis|Cyfrowy||Digital|Digital|Dijital|رقمي|数码的|Digitaalinen|Цифровий|Numérique|ডিজিটাল|デジタルの
+print||Отпечатвам|Печатать|پرنٹ کرنا|چاپ کول|چاپ کردن|प्रिंट करना|In|Drukāt|Spausdinti|Drukować||Imprimir|A imprima|Yazdırmak|يطبع|打印|Tulostaa|Друкувати|Imprimer|ছাপা|印刷する
+dubbed||Дублиран|Дублированный|ڈب شدہ|ډب شوی|دوبله‌شده|डब किया हुआ|Lồng tiếng|Dublēts|Dubliuotas|Dubbingowany||Dobrado|Dublat|Dublajlı|مدبلج|配音的|Dubattu|Дубльований|Doublé|ডাব করা|吹き替えの
+subtitled||Със субтитри|С субтитрами|سب ٹائٹل والا|فرعي سرلیکونو سره|زیرنویس‌دار|उपशीर्षक सहित|Có phụ đề|Ar subtitriem|Su subtitrais|Z napisami||Legendado|Subtitrat|Altyazılı|مترجم نصيًا|带字幕的|Tekstitetty|З субтитрами|Sous-titré|সাবটাইটেল সহ|字幕付きの
+continue||Продължавам|Продолжать|جاری رکھنا|دوام ورکول|ادامه دادن|जारी रखना|Tiếp tục|Turpināt|Tęsti|Kontynuować||Continuar|A continua|Devam etmek|يستمر|继续|Jatkaa|Продовжувати|Continuer|চালিয়ে যাওয়া|続ける
+currently||В момента|В настоящее время|فی الحال|اوس مهال|در حال حاضر|वर्तमान में|Hiện nay|Pašlaik|Šiuo metu|Obecnie||Atualmente|În prezent|Şu anda|حاليًا|目前|Tällä hetkellä|Наразі|Actuellement|বর্তমানে|現在
+practical||Практичен|Практичный|عملی|عملي|کاربردی|व्यावहारिक|Thực tế|Praktisks|Praktiškas|Praktyczny||Prático|Practic|Pratik|عملي|实用的|Käytännöllinen|Практичний|Pratique|ব্যবহারিক|実用的な
+work properly||Работя (за уред)|Работать (о приборе)|ٹھیک کام کرنا|سم کار کول|درست کار کردن|सही चलना|Hoạt động|Darboties|Veikti|Działać||Funcionar|A funcționa|Çalışmak (cihaz)|يعمل|运转|Toimia|Працювати (про прилад)|Fonctionner|ঠিকমতো চলা|作動する
+substitute||Заместник|Заместитель|متبادل|بدیل|جانشین|स्थानापन्न|Người thay thế|Aizvietotājs|Pavaduotojas|Zastępca||Substituto|Înlocuitor|Yedek|بديل|替补|Sijainen|Замінник|Remplaçant|বিকল্প|代理
+law firm||Адвокатска кантора|Юридическая контора|قانونی دفتر|حقوقي دفتر|دفتر وکالت|कानूनी फ़र्म|Văn phòng luật|Advokātu birojs|Advokatų kontora|Kancelaria prawna||Escritório de advogados|Cabinet de avocatură|Hukuk bürosu|مكتب محاماة|律师事务所|Lakitoimisto|Адвокатська контора|Cabinet d'avocats|আইনি প্রতিষ্ঠান|法律事務所
+flat shoes||Обувки без ток|Обувь без каблука|بغیر ایڑی کے جوتے|بې بوټانو بوټان|کفش تخت|सपाट जूते|Giày bệt|Apavi bez papēžiem|Batai be kulniuko|Buty płaskie||Sapatos rasos|Pantofi fără toc|Düz ayakkabı|حذاء مسطح|平底鞋|Matalat kengät|Взуття без підборів|Chaussures plates|চ্যাপ্টা জুতা|フラットシューズ
+miniskirt||Мини пола|Мини-юбка|منی اسکرٹ|مني سکرټ|دامن کوتاه|मिनी स्कर्ट|Váy ngắn|Mini svārki|Mini sijonas|Minispódniczka||Minissaia|Mini fustă|Mini etek|تنورة قصيرة|迷你裙|Minihame|Міні-спідниця|Mini-jupe|মিনি স্কার্ট|ミニスカート
+frozen food||Замразени храни|Замороженные продукты|منجمد کھانا|یخ شوي خواړه|غذای منجمد|जमा हुआ खाना|Thực phẩm đông lạnh|Saldēti produkti|Šaldyti produktai|Mrożonki||Congelados|Alimente congelate|Dondurulmuş gıda|أطعمة مجمدة|冷冻食品|Pakasteet|Заморожені продукти|Surgelés|হিমায়িত খাবার|冷凍食品
+dairy products||Млечни продукти|Молочные продукты|دودھ کی مصنوعات|د لبنیاتو محصولات|لبنیات|डेयरी उत्पाद|Sản phẩm từ sữa|Piena produkti|Pieno produktai|Nabiał||Lacticínios|Lactate|Süt ürünleri|منتجات الألبان|乳制品|Maitotuotteet|Молочні продукти|Produits laitiers|দুগ্ধজাত পণ্য|乳製品
+slice of cold meat||Резен колбас|Ломтик колбасы|گوشت کا ٹکڑا|د غوښې توټه|برش گوشت|मांस का टुकड़ा|Lát thịt nguội|Desas šķēle|Dešros griežinėlis|Plasterek wędliny||Fatia de fiambre|Felie de mezel|Dilim sucuk|شريحة لحم بارد|一片冷肉|Leikkelesiivu|Скибочка ковбаси|Tranche de charcuterie|মাংসের টুকরা|ハムの一枚
+expired||Изтекъл срок|Просроченный|میعاد ختم|پای ته رسېدلی|منقضی|समाप्त हो चुका|Hết hạn|Beidzies derīguma termiņš|Pasibaigęs galiojimas|Przeterminowany||Fora do prazo|Expirat|Son kullanma tarihi geçmiş|منتهي الصلاحية|过期的|Vanhentunut|Прострочений|Périmé|মেয়াদোত্তীর্ণ|期限切れの
+owner||Собственик|Владелец|مالک|مالک|صاحب|मालिक|Chủ sở hữu|Īpašnieks|Savininkas|Właściciel||Dono|Proprietar|Sahip|مالك|所有者|Omistaja|Власник|Propriétaire|মালিক|所有者
+decorate||Декорирам|Украшать|سجانا|سینګارول|تزیین کردن|सजाना|Trang trí|Dekorēt|Dekoruoti|Dekorować||Decorar|A decora|Dekore etmek|يزيّن|装饰|Sisustaa|Прикрашати|Décorer|সাজানো|飾る
+light up||Осветявам|Освещать|روشن کرنا|روښانه کول|روشن کردن|रोशन करना|Chiếu sáng|Apgaismot|Apšviesti|Oświetlić||Iluminar|A ilumina|Aydınlatmak|يضيء|照亮|Valaista|Освітлювати|Éclairer|আলোকিত করা|照らす
+coffee maker||Кафемашина|Кофеварка|کافی میکر|کافي جوړونکی|قهوه‌ساز|कॉफ़ी मेकर|Máy pha cà phê|Kafijas automāts|Kavos aparatas|Ekspres do kawy||Máquina de café|Cafetieră|Kahve makinesi|آلة القهوة|咖啡机|Kahvinkeitin|Кавоварка|Cafetière|কফি মেকার|コーヒーメーカー
+plug in||Включвам в контакта|Включать в розетку|پلگ لگانا|په بریښنا نښلول|به برق زدن|प्लग लगाना|Cắm điện|Iespraust kontaktligzdā|Įjungti į kištukinį lizdą|Włączyć do prądu||Ligar à corrente|A băga în priză|Fişe takmak|يوصل بالكهرباء|插上电源|Kytkeä pistorasiaan|Вмикати в розетку|Brancher|প্লাগ লাগানো|プラグを差す
+wear shoes||Нося обувки (размер)|Носить обувь (размер)|جوتے پہننا (سائز)|بوټان اغوستل|کفش پوشیدن|जूते पहनना|Đi giày (cỡ)|Valkāt apavus (izmērs)|Avėti batus (dydis)|Nosić buty (rozmiar)||Calçar|A purta (mărimea de pantofi)|Ayakkabı numarası giymek|ينتعل (مقاس)|穿鞋码|Käyttää kenkäkokoa|Носити взуття (розмір)|Chausser|জুতার মাপ পরা|靴のサイズが…である
+rectangular||Правоъгълен|Прямоугольный|مستطیل نما|مستطیل شکل|مستطیلی|आयताकार|Hình chữ nhật|Taisnstūra|Stačiakampis|Prostokątny||Retangular|Dreptunghiular|Dikdörtgen biçimli|مستطيل|长方形的|Suorakulmainen|Прямокутний|Rectangulaire|আয়তাকার|長方形の
+triangular||Триъгълен|Треугольный|تکونا|درې کونجی|مثلثی|त्रिकोणीय|Hình tam giác|Trīsstūrains|Trikampis|Trójkątny||Triangular|Triunghiular|Üçgen biçimli|مثلث|三角形的|Kolmiomainen|Трикутний|Triangulaire|ত্রিকোণাকার|三角形の
+horizontal||Хоризонтален|Горизонтальный|افقی|افقي|افقی|क्षैतिज|Nằm ngang|Horizontāls|Horizontalus|Poziomy||Horizontal|Orizontal|Yatay|أفقي|水平的|Vaakasuora|Горизонтальний|Horizontal|অনুভূমিক|水平な
+vertical||Вертикален|Вертикальный|عمودی|عمودي|عمودی|ऊर्ध्वाधर|Thẳng đứng|Vertikāls|Vertikalus|Pionowy||Vertical|Vertical|Dikey|عمودي|垂直的|Pystysuora|Вертикальний|Vertical|উল্লম্ব|垂直な
+unique||Единствен|Единственный в своём роде|منفرد|یوازینی|منحصربه‌فرد|अनोखा|Độc nhất|Unikāls|Unikalus|Jedyny w swoim rodzaju||Único|Unic|Eşsiz|فريد|独一无二的|Ainutlaatuinen|Єдиний у своєму роді|Unique|অনন্য|唯一の
+nylon||Найлон|Нейлон|نائلون|نایلون|نایلون|नायलॉन|Ni lông|Neilons|Nailonas|Nylon||Nylon|Nailon|Naylon|نايلون|尼龙|Nailon|Нейлон|Nylon|নাইলন|ナイロン
+synthetic||Синтетичен|Синтетический|مصنوعی|مصنوعي|مصنوعی|कृत्रिम|Tổng hợp|Sintētisks|Sintetinis|Syntetyczny||Sintético|Sintetic|Sentetik|صناعي|合成的|Synteettinen|Синтетичний|Synthétique|কৃত্রিম|合成の
+aluminium||Алуминий|Алюминий|ایلومینیم|المونیم|آلومینیوم|एल्युमीनियम|Nhôm|Alumīnijs|Aliuminis|Aluminium||Alumínio|Aluminiu|Alüminyum|الألمنيوم|铝|Alumiini|Алюміній|Aluminium|অ্যালুমিনিয়াম|アルミニウム
+liquid||Течност|Жидкость|مائع|مایع|مایع|तरल|Chất lỏng|Šķidrums|Skystis|Płyn||Líquido|Lichid|Sıvı|سائل|液体|Neste|Рідина|Liquide|তরল|液体
+saint (title)||Свети|Святой|سینٹ|سنټ|قدیس|संत|Thánh|Svētais|Šventasis|Święty||Santo|Sfântul|Aziz|القديس|圣|Pyhä|Святий|Saint|সন্ত|聖
+mass||Меса|Месса|مذہبی عبادت|مذهبي مراسم|مراسم مذهبی|प्रार्थना सभा|Thánh lễ|Mesa|Mišios|Msza||Missa|Slujbă religioasă|Ayin|قدّاس|弥撒|Messu|Меса|Messe|প্রার্থনা সভা|ミサ
+Anglican||Англикански|Англиканский|اینگلیکن|انګلیکان|انگلیکن|एंग्लिकन|Anh giáo|Anglikāņu|Anglikonų|Anglikański||Anglicano|Anglican|Anglikan|أنغليكاني|英国国教的|Anglikaaninen|Англіканський|Anglican|অ্যাংলিকান|聖公会の
+evangelical||Евангелски|Евангелический|انجیلی|انجیلي|انجیلی|इंजीली|Tin lành|Evaņģēlisks|Evangelikų|Ewangelicki||Evangélico|Evanghelic|Evanjelik|إنجيلي|福音派的|Evankelinen|Євангельський|Évangélique|ইভানজেলিক্যাল|福音派の
+Koran||Коран|Коран|قرآن|قرآن|قرآن|क़ुरान|Kinh Koran|Korāns|Koranas|Koran||Alcorão|Coran|Kuran|القرآن|古兰经|Koraani|Коран|Coran|কুরআন|コーラン
+Torah||Тора|Тора|تورات|تورات|تورات|तोराह|Kinh Torah|Tora|Tora|Tora||Torá|Tora|Tevrat|التوراة|摩西五经|Toora|Тора|Torah|তোরাহ|トーラー
+Catholic||Католически|Католический|کیتھولک|کاتولیک|کاتولیک|कैथोलिक|Công giáo|Katolisks|Katalikų|Katolicki||Católico|Catolic|Katolik|كاثوليكي|天主教的|Katolinen|Католицький|Catholique|ক্যাথলিক|カトリックの
+Protestant||Протестантски|Протестантский|پروٹسٹنٹ|پروټسټنټ|پروتستان|प्रोटेस्टेंट|Tin lành|Protestantisks|Protestantų|Protestancki||Protestante|Protestant|Protestan|بروتستانتي|新教的|Protestanttinen|Протестантський|Protestant|প্রোটেস্ট্যান্ট|プロテスタントの
+Orthodox||Православен|Православный|آرتھوڈوکس|ارتودوکس|ارتدکس|रूढ़िवादी|Chính thống giáo|Pareizticīgs|Stačiatikių|Prawosławny||Ortodoxo|Ortodox|Ortodoks|أرثوذكسي|东正教的|Ortodoksinen|Православний|Orthodoxe|অর্থোডক্স|正教会の
+pray||Моля се|Молиться|دعا کرنا|دعا کول|دعا کردن|प्रार्थना करना|Cầu nguyện|Lūgt|Melstis|Modlić się||Rezar|A se ruga|Dua etmek|يصلي|祈祷|Rukoilla|Молитися|Prier|প্রার্থনা করা|祈る
+escape||Избягвам|Убегать|فرار ہونا|تیښتې|فرار کردن|भागना|Trốn thoát|Aizbēgt|Pabėgti|Uciec||Escapar|A scăpa|Kaçmak|يهرب|逃跑|Paeta|Тікати|S'échapper|পালানো|逃げる
+wrap||Увивам|Заворачивать|لپیٹنا|ورغوی|پیچیدن|लपेटना|Gói|Ietīt|Įvynioti|Zawijać||Embrulhar|A înfășura|Sarmak|يلف|包裹|Kääriä|Загортати|Envelopper|মোড়ানো|包む
+row||Ред (места)|Ряд|قطار|قطار|ردیف|पंक्ति|Hàng ghế|Rinda|Eilė|Rząd||Fila|Rând|Sıra|صف|排|Rivi|Ряд|Rangée|সারি|列
+bullring||Арена за бикове|Арена для боя быков|بیل فائٹنگ کا میدان|د غوا جګړې ډګر|میدان گاوبازی|बुलफ़ाइट अखाड़ा|Đấu trường bò tót|Vēršu cīņu arēna|Bulių kautynių arena|Arena corridy||Praça de touros|Arenă de corridă|Boğa güreşi arenası|ساحة مصارعة الثيران|斗牛场|Härkätaisteluareena|Арена для кориди|Arènes|ষাঁড়ের লড়াইয়ের মাঠ|闘牛場
+sportsman||Спортист|Спортсмен|کھلاڑی|لوبغاړی|ورزشکار|खिलाड़ी|Vận động viên|Sportists|Sportininkas|Sportowiec||Desportista|Sportiv|Sporcu|رياضي|运动员|Urheilija|Спортсмен|Sportif|ক্রীড়াবিদ|スポーツ選手
+video game||Видеоигра|Видеоигра|ویڈیو گیم|ویډیو لوبه|بازی ویدیویی|वीडियो गेम|Trò chơi điện tử|Videospēle|Vaizdo žaidimas|Gra wideo||Videojogo|Joc video|Video oyunu|لعبة فيديو|电子游戏|Videopeli|Відеогра|Jeu vidéo|ভিডিও গেম|ビデオゲーム
+bowling||Боулинг|Боулинг|بولنگ|بولینګ|بولینگ|बॉलिंग|Bowling|Boulings|Boulingas|Kręgle||Bowling|Bowling|Bowling|بولينغ|保龄球|Keilailu|Боулінг|Bowling|বোলিং|ボウリング
+darts||Дартс|Дартс|ڈارٹس|ډارټس|دارت|डार्ट्स|Phi tiêu|Šautriņas|Smiginis|Rzutki||Dardos|Darts|Dart|السهام|飞镖|Tikanheitto|Дартс|Fléchettes|ডার্টস|ダーツ
+billiards||Билярд|Бильярд|بلیئرڈز|بلیارډ|بیلیارد|बिलियर्ड्स|Bi-a|Biljards|Biliardas|Bilard||Bilhar|Biliard|Bilardo|بلياردو|台球|Biljardi|Більярд|Billard|বিলিয়ার্ডস|ビリヤード
+toys||Играчки|Игрушки|کھلونے|لوبو توکي|اسباب‌بازی‌ها|खिलौने|Đồ chơi|Rotaļlietas|Žaislai|Zabawki||Brinquedos|Jucării|Oyuncaklar|ألعاب|玩具|Lelut|Іграшки|Jouets|খেলনা|おもちゃ
+lottery||Лотария|Лотерея|لاٹری|لاټري|لاتاری|लॉटरी|Xổ số|Loterija|Loterija|Loteria||Lotaria|Loterie|Piyango|يانصيب|彩票|Arpajaiset|Лотерея|Loterie|লটারি|宝くじ
+plant (verb)||Засаждам|Сажать|پودا لگانا|کېښودل|کاشتن|पौधा लगाना|Trồng|Stādīt|Sodinti|Sadzić||Plantar|A planta|Dikmek|يزرع|种植|Istuttaa|Саджати|Planter|রোপণ করা|植える
+cloud over||Заоблачава се|Затягиваться облаками|بادل چھا جانا|ورېځ کېدل|ابری شدن|बादल छा जाना|Có mây che phủ|Apmākties|Apsiniaukti|Zachmurzyć się||Nublar-se|A se înnora|Bulutlanmak|يتلبد بالغيوم|转阴|Pilvistyä|Затягуватися хмарами|Se couvrir|মেঘলা হওয়া|曇る
+crocodile||Крокодил|Крокодил|مگرمچھ|تمساح|تمساح|मगरमच्छ|Cá sấu|Krokodils|Krokodilas|Krokodyl||Crocodilo|Crocodil|Timsah|تمساح|鳄鱼|Krokotiili|Крокодил|Crocodile|কুমির|ワニ
+trunk||Ствол|Ствол|تنہ|ډډه|تنه درخت|तना|Thân cây|Stumbrs|Kamienas|Pień||Tronco|Trunchi|Gövde|جذع|树干|Runko|Стовбур|Tronc|কাণ্ড|幹
+usually do||Обикновено правя|Обычно делать|عموماً کرنا|معمولاً کول|معمولاً انجام دادن|आम तौर पर करना|Thường làm|Parasti darīt|Paprastai daryti|Zwykle robić||Costumar|A avea obiceiul|Genellikle yapmak|اعتاد أن|通常做|Tehdä yleensä|Зазвичай робити|Avoir l'habitude de|সাধারণত করা|普段〜する
+habitual||Навик|Привычный|عادی|عادتي|عادتی|आदतन|Thường lệ|Ierasts|Įprastas|Zwyczajowy||Habitual|Obișnuit|Alışılmış|اعتيادي|习惯性的|Tavanomainen|Звичний|Habituel|অভ্যাসগত|習慣的な
+frequent||Чест|Частый|بار بار ہونے والا|ډېر|مکرر|बारंबार|Thường xuyên|Biežs|Dažnas|Częsty||Frequente|Frecvent|Sık|متكرر|频繁的|Yleinen|Частий|Fréquent|ঘন ঘন|頻繁な
+repeated||Повторен|Повторный|دہرایا ہوا|تکرار شوی|تکراری|दोहराया हुआ|Lặp lại|Atkārtots|Pakartotinis|Powtórzony||Repetido|Repetat|Tekrarlanan|متكرر|重复的|Toistuva|Повторний|Répété|পুনরাবৃত্ত|繰り返された
+repetition||Повторение|Повторение|تکرار|تکرار|تکرار|दोहराव|Sự lặp lại|Atkārtojums|Kartojimas|Powtórzenie||Repetição|Repetiție|Tekrar|تكرار|重复|Toisto|Повторення|Répétition|পুনরাবৃত্তি|繰り返し
+lying down||Легнал|Лежащий|لیٹا ہوا|پروت|دراز کشیده|लेटा हुआ|Đang nằm|Guļošs|Gulintis|Leżący||Deitado|Culcat|Yatan|مستلقٍ|躺着的|Makaava|Лежачий|Allongé|শোয়া|横たわっている
+central||Централен|Центральный|مرکزی|مرکزي|مرکزی|केंद्रीय|Trung tâm|Centrāls|Centrinis|Centralny||Central|Central|Merkezî|مركزي|中心的|Keskeinen|Центральний|Central|কেন্দ্রীয়|中心の
+separated||Разделен|Отделённый|الگ|جلا شوی|جدا شده|अलग किया हुआ|Bị tách ra|Atdalīts|Atskirtas|Oddzielony||Separado|Separat|Ayrılmış|منفصل|分开的|Erotettu|Відокремлений|Séparé|বিচ্ছিন্ন|離れた
+origin||Произход|Происхождение|ماخذ|اصل|منشأ|मूल|Nguồn gốc|Izcelsme|Kilmė|Pochodzenie||Origem|Origine|Köken|الأصل|起源|Alkuperä|Походження|Origine|উৎস|起源
+horoscope||Хороскоп|Гороскоп|زائچہ|زایچه|فال‌نامه|राशिफल|Tử vi|Horoskops|Horoskopas|Horoskop||Horóscopo|Horoscop|Burç|الأبراج|星座运势|Horoskooppi|Гороскоп|Horoscope|রাশিফল|星占い
+atmosphere||Атмосфера|Атмосфера|فضا|اتموسفیر|جو|वायुमंडल|Khí quyển|Atmosfēra|Atmosfera|Atmosfera||Atmosfera|Atmosferă|Atmosfer|الغلاف الجوي|大气层|Ilmakehä|Атмосфера|Atmosphère|বায়ুমণ্ডল|大気
+universal||Универсален|Универсальный|عالمگیر|نړیوال|جهانی|सार्वभौमिक|Phổ quát|Universāls|Visuotinis|Uniwersalny||Universal|Universal|Evrensel|عالمي|普遍的|Yleismaailmallinen|Універсальний|Universel|সার্বজনীন|普遍的な
+subtract||Изваждам|Вычитать|منفی کرنا|منفي کول|کم کردن|घटाना|Trừ|Atņemt|Atimti|Odejmować||Subtrair|A scădea|Çıkarmak|يطرح|减|Vähentää|Віднімати|Soustraire|বিয়োগ করা|引く
+multiply||Умножавам|Умножать|ضرب دینا|ضرب کول|ضرب کردن|गुणा करना|Nhân|Reizināt|Dauginti|Mnożyć||Multiplicar|A înmulți|Çarpmak|يضرب|乘|Kertoa|Множити|Multiplier|গুণ করা|掛ける
+divide||Деля|Делить|تقسیم کرنا|وېشل|تقسیم کردن|भाग देना|Chia|Dalīt|Dalyti|Dzielić||Dividir|A împărți|Bölmek|يقسم|除|Jakaa|Ділити|Diviser|ভাগ করা|割る
+loser||Губещ|Проигравший|ہارنے والا|بایلونکی|بازنده|हारने वाला|Người thua|Zaudētājs|Pralaimėtojas|Przegrany||Perdedor|Învins|Kaybeden|الخاسر|失败者|Häviäjä|Той, хто програв|Perdant|পরাজিত|敗者
+mess||Безпорядък|Беспорядок|بے ترتیبی|ګډوډي|بی‌نظمی|अव्यवस्था|Sự bừa bộn|Nekārtība|Netvarka|Bałagan||Desordem|Dezordine|Dağınıklık|فوضى|混乱|Sotku|Безлад|Désordre|বিশৃঙ্খলা|散らかり
