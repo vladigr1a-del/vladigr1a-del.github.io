@@ -45,7 +45,7 @@ wife (formal)||съпруга|супруга|بیگم|میرمن|همسر|धर
 husband (formal)||съпруг|супруг|شوہر|میړه|همسر (شوهر)|पति|phu quân|laulātais|sutuoktinis|małżonek||esposo|soț|eş|الزوج|丈夫|puoliso (mies)|чоловік|époux|স্বামী|夫
 boyfriend||приятел|парень|بوائے فرینڈ|ملګری|دوست پسر|बॉयफ्रेंड|bạn trai|puisis|vaikinas|chłopak||namorado|iubit|erkek arkadaş|الحبيب|男朋友|poikaystävä|хлопець|petit ami|প্রেমিক|彼氏
 girlfriend||приятелка|девушка|گرل فرینڈ|ملګرې|دوست دختر|गर्लफ्रेंड|bạn gái|draudzene|mergina|dziewczyna||namorada|iubită|kız arkadaş|الحبيبة|女朋友|tyttöystävä|дівчина|petite amie|প্রেমিকা|彼女
-father-in-law||свекър|свёкор|سسر|خسر|پدرزن|ससुर|bố chồng|vīratēvs|uošvis|teść||sogro|socru|kayınpeder|الحمو|岳父|appi|свекор|beau-père|শ্বশুর|義父
+father-in-law||свекър|свёкор|سسر|خسر|پدرزن|ससुर|bố chồng|vīratēvs|uošvis|teść||sogro|socru|kayınpeder|والد الزوج أو الزوجة|岳父|appi|свекор|beau-père|শ্বশুর|義父
 mother-in-law||свекърва|свекровь|ساس|خوش|مادرزن|सास|mẹ chồng|vīramāte|uošvė|teściowa||sogra|soacră|kayınvalide|الحماة|岳母|anoppi|свекруха|belle-mère|শাশুড়ি|義母
 brother-in-law||зет|шурин|بہنوئی|خونډ|برادرزن|जीजा|anh rể|svainis|svainis|szwagier||cunhado|cumnat|enişte|الصهر|姐夫|lanko|шурин|beau-frère|ভগ্নিপতি|義理の兄弟
 sister-in-law||етърва|невестка|بھابھی|ورندار|خواهرشوهر|भाभी|chị dâu|vedekla|svainė|szwagierka||cunhada|cumnată|yenge|الكنة|嫂子|käly|невістка|belle-sœur|ভাবি|義理の姉妹
