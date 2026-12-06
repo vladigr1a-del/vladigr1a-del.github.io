@@ -1,0 +1,776 @@
+j'ai mangé
+tu as vu
+il a fini
+elle a acheté
+nous avons parlé
+tu as choisi
+ils ont attendu
+ils ont dormi
+je n'ai pas compris
+as-tu déjà mangé
+hier soir
+la semaine dernière
+il y a deux jours
+je suis allé
+tu es venue
+il est parti
+elle est arrivée
+nous sommes restés
+tu es entré
+ils sont sortis
+ils sont tombés
+je suis né
+elle est morte
+il est devenu
+nous sommes rentrés
+elle est montée
+je me suis levé
+parlé
+fini
+vendu
+mangé
+choisi
+attendu
+travaillé
+vécu
+réussi
+répondu
+dansé
+regardé
+cherché
+eu
+été
+fait
+dit
+vu
+pris
+écrit
+bu
+pu
+voulu
+dû
+su
+elle est allée
+ils sont allés
+ils sont venus
+la lettre que j'ai écrite
+les fleurs qu'il a achetées
+je les ai vus
+il l'a mangée
+nous nous sommes parlé
+elle s'est lavée
+ils se sont levés
+ils se sont rencontrés
+la robe qu'elle a choisie
+les photos que j'ai prises
+elle s'est coupé la main
+j'étais
+tu avais
+il faisait
+nous vivions
+tu aimais
+ils parlaient
+ils finissaient
+je mangeais
+nous mangions
+il commençait
+autrefois
+quand j'étais petit
+chaque été
+à cette époque
+soudain
+ce jour-là
+il pleuvait quand je suis sorti
+je dormais quand il a appelé
+il faisait beau
+c'était
+elle lisait
+j'ai ouvert la porte
+je vais partir
+tu vas manger
+il va pleuvoir
+nous allons voyager
+tu vas voir
+ils vont acheter
+demain matin
+dans une heure
+dans deux jours
+l'année prochaine
+je parlerai
+tu finiras
+il vendra
+nous serons
+tu auras
+ils iront
+ils feront
+je verrai
+je pourrai
+je viendrai
+il faudra
+tu sauras
+nous voudrons
+ils enverront
+parlez
+parlons
+ne pars pas
+attends-moi
+donne-le-moi
+dis-moi
+attention
+vite
+doucement
+sors
+lève-toi
+ne bouge pas
+suis-moi
+asseyez-vous
+n'oublie pas
+plus grand que
+moins cher que
+aussi grand que
+meilleur que
+mieux que
+pire que
+plus de
+moins de
+autant de
+de plus en plus
+de moins en moins
+différent de
+semblable à
+le plus grand
+le plus beau
+le plus petit
+le moins cher
+le meilleur
+la meilleure
+le pire
+le mieux
+je le vois
+je la connais
+je les prends
+il m'aime
+elle nous invite
+tu l'as vu
+je ne le sais pas
+je lui parle
+elle leur écrit
+il me donne
+nous te téléphonons
+tu lui réponds
+je leur dis
+il m'a offert
+elle nous a montré
+donne-lui
+ne leur dis rien
+je le lui donne
+elle me l'a dit
+avec moi
+avec toi
+chez lui
+chez elle
+pour nous
+sans toi
+sans eux
+avec elles
+moi aussi
+soi-même
+c'est moi
+c'est lui
+tous les deux
+dont
+ce qui
+ce que
+ce dont
+l'homme qui parle
+le livre que je lis
+la ville où j'habite
+la femme dont je parle
+tout ce que
+celui qui
+tu peux
+il peut
+nous pouvons
+ils peuvent
+tu veux
+nous voulons
+ils veulent
+il doit
+nous devons
+ils doivent
+sentir
+servir
+mentir
+tenir
+je pars
+tu sors
+il dort
+surprendre
+reprendre
+je prends
+tu prends
+il prend
+nous prenons
+ils prennent
+permettre
+promettre
+je dis
+tu dis
+ils disent
+j'écris
+nous écrivons
+je lis
+nous lisons
+pourriez-vous
+pourrais-tu
+auriez-vous
+cela vous dérange-t-il
+si cela ne vous dérange pas
+puis-je
+je voudrais
+il vaudrait mieux
+je préférerais
+ce serait bien
+à ta place
+volontiers
+lentement
+malheureusement
+facilement
+difficilement
+probablement
+certainement
+simplement
+régulièrement
+dès que
+immédiatement
+tout le monde
+un tiers
+une paire de
+un paquet de
+aucun
+ni … ni
+qui est-ce
+pourquoi pas
+à quoi
+de quoi
+avec qui
+pour qui
+depuis quand
+jusqu'à quand
+poste
+horaires de travail
+stage
+dossier
+photocopie
+classeur
+courrier
+salle de réunion
+badge
+entretien d'embauche
+Pôle emploi
+chômeur
+embaucher
+licencier
+postuler
+fiche de paie
+contrat à durée indéterminée
+contrat à durée déterminée
+congés payés
+impôts
+cotisations
+heure supplémentaire
+travail au noir
+mal de dos
+nausée
+vertige
+fatigue
+frisson
+éternuer
+tousser
+saigner
+crème solaire
+sans ordonnance
+rendez-vous médical
+carte Vitale
+médecin traitant
+charges
+état des lieux
+louer
+déménager
+emménager
+appartement meublé
+studio
+deux-pièces
+agence immobilière
+facture d'eau
+interphone
+digicode
+gardien
+voisins
+tarif
+RIB
+retirer
+déposer
+virer
+frais de port
+en rupture de stock
+point relais
+mode
+rayon
+pointure
+trop serré
+trop large
+bouillir
+frire
+rôtir
+griller
+mélanger
+couper
+éplucher
+râper
+battre
+verser
+goûter
+assaisonner
+mijoter
+levure
+épices
+noix
+réserver
+plat du jour
+saignant
+bien cuit
+allergie alimentaire
+apéritif
+digestif
+l'addition s'il vous plaît
+service compris
+clé de la chambre
+auberge de jeunesse
+bagage à main
+consigne
+vol direct
+atterrissage
+décollage
+annuler
+gazole
+RER
+pass Navigo
+grève des transports
+composter un billet
+composter
+contrôleur
+passage piéton
+pharmacie de garde
+bureau de tabac
+kiosque à journaux
+café du coin
+préfecture
+ciel couvert
+éclaircies
+rosée
+saison des pluies
+champ de blé
+vignoble
+col de montagne
+sanglier
+chevreuil
+cigogne
+lézard
+belette
+marmotte
+bourdon
+potager
+pommier
+feuillage
+arroser
+planter
+joie
+colère
+honte
+ennui
+être de bonne humeur
+avoir le cafard
+fidèle
+PACS
+veuf
+se disputer
+se réconcilier
+naissance
+anniversaire de mariage
+faire-part
+invités
+fête de famille
+repas de famille
+licence
+master
+travaux dirigés
+inscription
+résidence universitaire
+restaurant universitaire
+réviser
+apprendre par cœur
+fiche de révision
+quiz
+redoubler
+échouer
+baccalauréat
+concours
+mention
+loisir
+philatélie
+théâtre amateur
+club
+association
+camping-car
+jeux de société
+mots croisés
+cerf-volant
+marquer un but
+Tour de France
+s'entraîner
+gagner
+perdre un match
+chanson française
+batterie
+accordéon
+saxophone
+opéra
+musique classique
+téléfilm
+journal télévisé
+rôle
+sous-titre
+film policier
+séance de cinéma
+prix Goncourt
+feuilleter
+traitement de texte
+imprimer
+supprimer
+copier
+coller
+page d'accueil
+forum
+se connecter
+se déconnecter
+compte utilisateur
+téléphone fixe
+forfait téléphonique
+répondeur
+composer
+décrocher
+raccrocher
+ne quittez pas
+ça sonne occupé
+nouvelle
+actualité
+réchauffement
+énergie solaire
+économie d'énergie
+protection
+tri des déchets
+covoiturage
+société
+député
+voter
+laïcité
+crêpe de la Chandeleur
+défilé du 14 juillet
+bal du 14 juillet
+marché de Noël
+bûche de Noël
+treize desserts
+mardi gras
+poisson d'avril
+marrons
+fête du village
+préfecture de police
+pièce d'identité
+état civil
+caisse d'allocations familiales
+caisse d'assurance maladie
+dossier complet
+école maternelle
+CP
+classe préparatoire
+récréation
+maîtresse
+conseil de classe
+sixième
+terminale
+proviseur
+colonie de vacances
+Alsace
+Normandie
+Savoie
+Côte d'Azur
+Auvergne
+Languedoc
+Bordeaux
+Toulouse
+Strasbourg
+Lille
+Nantes
+Mont-Saint-Michel
+produits du terroir
+appellation d'origine protégée
+fromage de chèvre
+roquefort
+foie gras
+saucisson sec
+choucroute
+flammekueche
+cassoulet
+macaron
+madeleine
+vin rouge
+il n'y a pas longtemps
+il y a longtemps
+actuellement
+avant-hier
+après-demain
+le lendemain
+la veille
+en même temps
+jamais de la vie
+une centaine
+un millier
+milliard
+la moitié de
+une dizaine
+une quinzaine
+un demi-litre
+un quart de litre
+cent grammes
+une tranche
+ressembler
+se ressembler
+différer
+contrairement à
+comme
+tel que
+de même
+au contraire
+d'un côté
+poilu
+rectangulaire
+triangulaire
+fleuri
+doré
+kaki
+je pense que
+je crois que
+à mon avis
+selon moi
+je ne suis pas d'accord
+tu as raison
+c'est vrai
+c'est faux
+c'est possible
+il me semble que
+je trouve que
+sans doute
+pratique
+moderne
+usé
+abîmé
+cassé
+précieux
+avancer
+reculer
+s'approcher
+s'éloigner
+bouger
+glisser
+grimper
+ramper
+se diriger
+lâcher
+pousser
+tirer
+jeter
+attraper
+poser
+serrer
+frapper
+toucher
+plier
+annoncer
+répondre
+suggérer
+refuser
+accepter
+avouer
+prévenir
+interrompre
+conseiller
+bavarder
+se demander
+deviner
+prévoir
+se rendre compte
+remarquer
+constater
+considérer
+estimer
+penser à
+hésiter
+soupçonner
+adorer
+détester
+craindre
+regretter
+se réjouir
+s'inquiéter
+s'énerver
+s'ennuyer
+s'amuser
+pleurer
+rire
+sourire
+soupirer
+consoler
+nettoyer
+balayer
+essuyer
+ranger
+repasser
+plier le linge
+étendre le linge
+serpillière
+clé à molette
+torchon en coton
+en dessous
+au fond de
+de l'autre côté de
+ailleurs
+continuez tout droit
+prenez la deuxième rue
+aux feux
+au rond-point
+c'est à cinq minutes
+c'est tout près
+c'est loin
+vous ne pouvez pas le rater
+traversez le pont
+suivez la rivière
+à pied
+en voiture
+valise perdue
+rater le train
+panne de voiture
+se perdre
+vol de portefeuille
+porter plainte
+bureau des objets trouvés
+prévenir la police
+ça fait mal
+où avez-vous mal
+respirez profondément
+ouvrez la bouche
+prenez ce médicament
+trois fois par jour
+avant le repas
+après le repas
+certificat médical
+Madame, Monsieur
+Cher Paul
+Chère Marie
+je vous écris pour
+suite à votre message
+veuillez agréer
+cordialement
+bien à vous
+meilleurs vœux
+bises
+ci-joint
+merci d'avance
+dans l'attente de votre réponse
+quoi de neuf
+ça fait longtemps
+vous travaillez toujours ici
+vous avez passé de bonnes vacances
+il fait chaud aujourd'hui
+quel sale temps
+quelle belle journée
+on se tutoie
+ça te dit
+pas de souci
+d'accord
+à la prochaine
+eh bien
+ben
+alors
+zut
+dommage
+ça alors
+tant mieux
+tant pis
+hein
+truc
+bouffe
+bosser
+un mec
+une nana
+se brosser les dents
+se peigner
+se maquiller
+se raser
+se coucher tôt
+faire la grasse matinée
+promener le chien
+préparer le repas
+mettre la table
+débarrasser la table
+faire la lessive
+faire les devoirs
+devenir
+changer
+vieillir
+augmenter
+diminuer
+s'améliorer
+empirer
+transformer
+évoluer
+apparaître
+disparaître
+naître
+mourir
+entendu
+compris
+pas question
+absolument pas
+je vous en prie
+s'il te plaît
+je vous prie de
+désolé de vous déranger
+pardon pour
+mille mercis
+je suis désolé
+tu es libre
+où se retrouve-t-on
+je suis occupé
+je ne peux pas
+pots
+sortir ensemble
+passer te prendre
+quinze août
+week-end prolongé
+trimestre
+année scolaire
+reporter
+annuler un rendez-vous
+fixer une date
+rue piétonne
+ruelle
+avenue
+boulevard
+impasse
+beffroi
+office de tourisme
+cathédrale gothique
+château de la Loire
+station de ski
+gîte

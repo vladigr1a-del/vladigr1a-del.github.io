@@ -1,0 +1,776 @@
+I ate, I have eaten
+you saw, you have seen
+he finished
+she bought
+we spoke
+you chose
+they waited
+they slept
+I did not understand
+have you already eaten
+last night
+last week
+two days ago
+I went
+you came (female)
+he left
+she arrived
+we stayed
+you came in
+they went out
+they fell
+I was born
+she died
+he became
+we came back home
+she went up
+I got up
+spoken
+finished
+sold
+eaten
+chosen
+waited
+worked
+lived
+succeeded
+answered
+danced
+watched
+looked for
+had
+been
+done
+said
+seen
+taken
+written
+drunk
+been able
+wanted
+had to
+known
+she went
+they went
+they came
+the letter that I wrote
+the flowers he bought
+I saw them
+he ate it (feminine)
+we spoke to each other
+she washed
+they got up
+they met
+the dress she chose
+the photos I took
+she cut her hand
+I was
+you had
+he was doing
+we lived
+you liked
+they spoke
+they finished
+I was eating
+we were eating
+he began
+in the past
+when I was small
+every summer
+at that time
+suddenly
+that day
+it was raining when I went out
+I was sleeping when he called
+the weather was nice
+it was
+she was reading
+I opened the door
+I am going to leave
+you are going to eat
+it is going to rain
+we are going to travel
+you are going to see
+they are going to buy
+tomorrow morning
+in an hour
+in two days
+next year
+I will speak
+you will finish
+he will sell
+we will be
+you will have
+they will go
+they will do
+I will see
+I will be able to
+I will come
+it will be necessary
+you will know
+we will want
+they will send
+speak (plural)
+let us speak
+do not leave
+wait for me
+give it to me
+tell me
+watch out
+quickly
+gently
+get out
+stand up
+do not move
+follow me
+take a seat
+do not forget
+bigger than
+cheaper than
+as big as
+better than
+better than (adverb)
+worse than
+more of
+less of
+as much of
+more and more
+less and less
+different from
+similar to
+the biggest
+the most beautiful
+the smallest
+the cheapest
+the best
+the best (female)
+the worst
+the best (adverb)
+I see him
+I know her
+I take them
+he loves me
+she invites us
+you saw him
+I do not know it
+I speak to him
+she writes to them
+he gives me
+we phone you
+you answer him
+I tell them
+he offered me
+she showed us
+give him
+tell them nothing
+I give it to him
+she told it to me
+with me
+with you
+at his place
+at her place
+for us
+without you
+without them
+with them (female)
+me too
+himself
+it is me
+it is him
+the two of them
+of which, whose
+what (subject)
+what (object)
+what (of which)
+the man who speaks
+the book that I read
+the town where I live
+the woman I am talking about
+everything that
+the one who
+you can
+he can
+we can
+they can
+you want
+we want
+they want
+he must
+we must
+they must
+to feel, to smell
+to serve
+to lie
+to hold
+I leave
+you go out
+he sleeps
+to surprise
+to take again
+I take
+you take
+he takes
+we take
+they take
+to allow
+to promise
+I say
+you say
+they say
+I write
+we write
+I read
+we read
+could you
+could you (informal)
+would you have
+does it bother you
+if you do not mind
+may I
+I would wish
+it would be better
+I would prefer
+it would be nice
+in your place
+gladly
+slowly
+unfortunately
+easily
+with difficulty
+probably
+certainly
+simply
+regularly
+as soon as
+immediately
+everybody
+a third
+a pair of
+a packet of
+not any
+neither … nor
+who is it
+why not
+to what
+of what
+with whom
+for whom
+since when
+until when
+position
+working hours
+internship
+file, folder
+photocopy
+binder
+mail
+meeting room
+badge
+job interview
+French job agency
+unemployed person
+to hire
+to dismiss
+to apply
+payslip
+permanent contract
+fixed-term contract
+paid leave
+taxes
+contributions
+overtime hour
+undeclared work
+back pain
+nausea
+dizziness
+tiredness
+chill
+to sneeze
+to cough
+to bleed
+sun cream
+without prescription
+medical appointment
+French health card
+family doctor
+service charges
+condition report
+to rent
+to move house
+to move in
+furnished flat
+studio flat
+two-room flat
+estate agency
+water bill
+intercom
+door code
+caretaker
+neighbours
+rate
+bank details
+to withdraw
+to deposit
+to transfer
+postage
+out of stock
+pick-up point
+fashion
+department
+shoe size
+too tight
+too loose
+to boil
+to fry
+to roast
+to grill
+to mix
+to cut
+to peel
+to grate
+to beat
+to pour
+to taste
+to season
+to simmer
+yeast
+spices
+nut
+to book
+dish of the day
+rare
+well done
+food allergy
+aperitif
+after-dinner drink
+the bill please
+service included
+room key
+youth hostel
+hand luggage
+left luggage
+direct flight
+landing
+take-off
+to cancel
+diesel
+suburban train
+Paris travel pass
+transport strike
+to validate a ticket
+to validate
+ticket inspector
+pedestrian crossing
+duty chemist
+tobacconist
+newsstand
+local café
+prefecture
+overcast sky
+sunny spell
+dew
+rainy season
+wheat field
+wine region
+mountain pass
+wild boar
+roe deer
+stork
+lizard
+weasel
+marmot
+bumblebee
+vegetable garden
+apple tree
+foliage
+to water
+to plant
+joy
+anger
+shame
+boredom
+to be in a good mood
+to feel down
+faithful
+civil partnership
+widowed
+to argue
+to make up
+birth
+wedding anniversary
+announcement
+guests
+family party
+family meal
+bachelor's degree
+master's degree
+tutorials
+enrolment
+student residence
+student canteen
+to revise
+to learn by heart
+revision card
+quiz
+to repeat a year
+to fail
+baccalaureate
+competitive exam
+distinction
+leisure activity
+stamp collecting
+amateur theatre
+club
+association
+camper van
+board games
+crosswords
+kite
+to score a goal
+Tour de France
+to train
+to win
+to lose a match
+French song
+drums
+accordion
+saxophone
+opera
+classical music
+TV film
+news bulletin
+role
+subtitle
+detective film
+cinema screening
+Goncourt prize
+to leaf through
+word processing
+to print
+to delete
+to copy
+to paste
+home page
+forum
+to log in
+to log out
+user account
+landline
+phone plan
+answering machine
+to dial
+to pick up
+to hang up
+hold the line
+it is engaged
+piece of news
+news item
+warming
+solar energy
+energy saving
+protection
+waste sorting
+car sharing
+society
+member of parliament
+to vote
+secularism
+Candlemas crepe
+Bastille Day parade
+Bastille Day dance
+Christmas market
+Yule log
+thirteen desserts
+Shrove Tuesday
+April Fools' Day
+chestnuts
+village fair
+police headquarters
+identity document
+civil status
+family allowance office
+health insurance fund
+complete file
+nursery school
+first year of primary
+preparatory class
+break
+female teacher
+class council
+first year of lower secondary
+final year
+head of upper secondary
+holiday camp
+Alsace
+Normandy
+Savoy
+French Riviera
+Auvergne
+Languedoc
+Bordeaux
+Toulouse
+Strasbourg
+Lille
+Nantes
+Mont-Saint-Michel
+local produce
+protected origin
+goat cheese
+Roquefort
+foie gras
+dry sausage
+sauerkraut dish
+flammekueche
+cassoulet
+macaron
+madeleine
+red wine
+not long ago
+long ago
+currently
+the day before yesterday
+the day after tomorrow
+the next day
+the day before
+at the same time
+never in my life
+about a hundred
+about a thousand
+billion
+half of
+about ten
+about fifteen
+half a litre
+a quarter litre
+a hundred grams
+a slice
+to resemble
+to look alike
+to differ
+unlike
+like, as
+such as
+likewise
+on the contrary
+on one hand
+hairy
+rectangular
+triangular
+flowery
+golden
+khaki
+I think that
+I believe that
+in my opinion
+according to me
+I disagree
+you are right
+it is true
+it is false
+it is possible
+it seems to me that
+I find that
+no doubt
+practical
+modern
+worn
+damaged
+broken
+precious
+to move forward
+to step back
+to get closer
+to move away
+to move
+to slip
+to climb
+to crawl
+to head
+to let go
+to push
+to pull
+to throw
+to catch
+to put down
+to squeeze
+to hit
+to touch
+to fold
+to announce
+to reply
+to suggest
+to refuse
+to accept
+to admit
+to warn
+to interrupt
+to advise
+to chat
+to wonder
+to guess
+to foresee
+to realise
+to notice
+to remark
+to consider
+to estimate
+to think of
+to hesitate
+to suspect
+to adore
+to detest
+to fear
+to regret
+to rejoice
+to worry
+to get annoyed
+to be bored
+to have fun
+to cry
+to laugh
+to smile
+to sigh
+to comfort
+to clean
+to sweep
+to wipe
+to tidy
+to iron
+to fold laundry
+to hang out washing
+floor cloth
+adjustable spanner
+cotton cloth
+underneath
+at the back of
+on the other side of
+elsewhere
+carry straight on
+take the second street
+at the lights
+at the roundabout
+it is five minutes away
+it is very near
+it is far
+you cannot miss it
+cross the bridge
+follow the river
+on foot
+by car
+lost suitcase
+to miss the train
+car breakdown
+to get lost
+theft of a wallet
+to file a complaint
+lost property office
+to inform the police
+it hurts
+where does it hurt
+breathe deeply
+open your mouth
+take this medicine
+three times a day
+before the meal
+after the meal
+medical certificate
+Dear Sir or Madam
+Dear Paul
+Dear Marie
+I am writing to you to
+following your message
+please accept
+kind regards
+yours
+best wishes
+kisses
+attached
+thank you in advance
+waiting for your reply
+what is new
+it has been a while
+do you still work here
+did you have a good holiday
+it is hot today
+what awful weather
+what a lovely day
+shall we use tu
+do you fancy it
+no worries
+okay
+until next time
+well
+meh
+well then
+darn
+what a pity
+well I never
+so much the better
+too bad
+eh
+thingummy
+grub
+to work hard
+a guy
+a girl
+to brush your teeth
+to comb your hair
+to put on make-up
+to shave
+to go to bed early
+to have a lie-in
+to walk the dog
+to prepare the meal
+to set the table
+to clear the table
+to do the laundry
+to do homework
+to become
+to change
+to age
+to increase
+to decrease
+to improve
+to get worse
+to transform
+to evolve
+to appear
+to disappear
+to be born
+to die
+agreed
+understood
+no way
+absolutely not
+you are welcome
+please (informal)
+I ask you to
+sorry to bother you
+sorry for
+a thousand thanks
+I am sorry
+are you free
+where shall we meet
+I am busy
+I cannot
+drinks
+to go out together
+to pick you up
+fifteenth of August
+long weekend
+term
+school year
+to postpone
+to cancel an appointment
+to set a date
+pedestrian street
+alley
+avenue
+boulevard
+dead end
+belfry
+tourist office
+Gothic cathedral
+Loire castle
+ski resort
+holiday cottage
