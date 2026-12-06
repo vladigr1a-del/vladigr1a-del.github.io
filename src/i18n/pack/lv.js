@@ -17,7 +17,7 @@ import { withExtras } from './util.js';
 const P = withExtras(lv, [a2_lv, a2b_lv, b_lv, a1x_lv, a2c_lv, b1c_lv, b2c_lv, tst_lv, m3_lv]);
 Object.assign(P.path, ext_lv.path); Object.assign(P.words, ext_lv.words);
 Object.assign(P.path, enc_lv.path); Object.assign(P.words, enc_lv.words); Object.assign(P.tests, enc_lv.s || {});
-Object.assign(P.path, bgc_lv.path); Object.assign(P.words, bgc_lv.words);
+Object.assign(P.path, bgc_lv.path); Object.assign(P.words, bgc_lv.words); Object.assign(P.tests, bgc_lv.s || {});
 Object.assign(P.path, jac_lv.path); Object.assign(P.words, jac_lv.words);
 Object.assign(P.path, esc_lv.path); Object.assign(P.words, esc_lv.words); Object.assign(P.tests, esc_lv.s || {});
 export default P;

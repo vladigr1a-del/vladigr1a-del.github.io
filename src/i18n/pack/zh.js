@@ -8,7 +8,7 @@ import { withExtras } from './util.js';
 const P = zh;
 Object.assign(P.path, ext_zh.path); Object.assign(P.words, ext_zh.words);
 Object.assign(P.path, enc_zh.path); Object.assign(P.words, enc_zh.words); Object.assign(P.tests, enc_zh.s || {});
-Object.assign(P.path, bgc_zh.path); Object.assign(P.words, bgc_zh.words);
+Object.assign(P.path, bgc_zh.path); Object.assign(P.words, bgc_zh.words); Object.assign(P.tests, bgc_zh.s || {});
 Object.assign(P.path, jac_zh.path); Object.assign(P.words, jac_zh.words);
 Object.assign(P.path, esc_zh.path); Object.assign(P.words, esc_zh.words); Object.assign(P.tests, esc_zh.s || {});
 export default P;

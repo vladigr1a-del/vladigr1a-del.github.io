@@ -20,7 +20,7 @@ for (const locale of ['ru-RU', 'en-US', 'fi-FI', 'ar-SA', 'zh-CN', 'bn-BD', 'bg-
   } else {
     await page.evaluate(() => { window.__app.E.setCourse('bg'); window.__app.home(); });
     const info = await page.evaluate(() => {
-      const items = [...document.querySelectorAll('#app .item')];
+      const items = [...document.querySelectorAll('#app .item:not([data-test])')];
       const { E } = window.__app;
       const ws = E.allWords();
       return { n: items.length, course: E.getCourse(), words: ws.length, paren: ws.filter((w) => /\(/.test(w.fi)).length, noTr: ws.filter((w) => !w.tr).length, first: items[0]?.innerText || '', h1: document.querySelector('#app h1')?.innerText };

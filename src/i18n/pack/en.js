@@ -15,7 +15,7 @@ import { jac as jac_en } from '../jac/en.js';
 import { withExtras } from './util.js';
 const P = withExtras(en, [a2_en, a2b_en, b_en, a1x_en, a2c_en, b1c_en, b2c_en, tst_en, m3_en]);
 Object.assign(P.path, ext_en.path); Object.assign(P.words, ext_en.words);
-Object.assign(P.path, bgc_en.path); Object.assign(P.words, bgc_en.words);
+Object.assign(P.path, bgc_en.path); Object.assign(P.words, bgc_en.words); Object.assign(P.tests, bgc_en.s || {});
 Object.assign(P.path, jac_en.path); Object.assign(P.words, jac_en.words);
 Object.assign(P.path, esc_en.path); Object.assign(P.words, esc_en.words); Object.assign(P.tests, esc_en.s || {});
 export default P;
