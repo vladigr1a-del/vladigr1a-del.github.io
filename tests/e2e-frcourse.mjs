@@ -53,6 +53,7 @@ for (const locale of LOCALES) {
   }
   const done = await page.locator('[data-test-score]').getAttribute('data-test-score');
   ok(`${locale}: тестът минава с верни отговори и преводи`, allOk && done === String(sentences.length), String(done));
+  ok(`${locale}: тестове в A2 (4 по 6 изречения)`, TESTS_FR.A2.length === 4 && TESTS_FR.A2.every((t) => t.sentences.length === 6 && t.sentences.every((x) => new Set(x.answer).size === x.answer.length)));
   ok(`${locale}: няма грешки`, errors.length === 0, errors.join(' | '));
   await ctx.close();
 }
