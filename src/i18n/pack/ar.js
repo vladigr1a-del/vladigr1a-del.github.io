@@ -9,6 +9,6 @@ const P = ar;
 Object.assign(P.path, ext_ar.path); Object.assign(P.words, ext_ar.words);
 Object.assign(P.path, enc_ar.path); Object.assign(P.words, enc_ar.words); Object.assign(P.tests, enc_ar.s || {});
 Object.assign(P.path, bgc_ar.path); Object.assign(P.words, bgc_ar.words); Object.assign(P.tests, bgc_ar.s || {});
-Object.assign(P.path, jac_ar.path); Object.assign(P.words, jac_ar.words);
+Object.assign(P.path, jac_ar.path); Object.assign(P.words, jac_ar.words); Object.assign(P.tests, jac_ar.s || {});
 Object.assign(P.path, esc_ar.path); Object.assign(P.words, esc_ar.words); Object.assign(P.tests, esc_ar.s || {});
 export default P;

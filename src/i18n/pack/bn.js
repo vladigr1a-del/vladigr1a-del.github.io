@@ -18,6 +18,6 @@ const P = withExtras(bn, [a2_bn, a2b_bn, b_bn, a1x_bn, a2c_bn, b1c_bn, b2c_bn, t
 Object.assign(P.path, ext_bn.path); Object.assign(P.words, ext_bn.words);
 Object.assign(P.path, enc_bn.path); Object.assign(P.words, enc_bn.words); Object.assign(P.tests, enc_bn.s || {});
 Object.assign(P.path, bgc_bn.path); Object.assign(P.words, bgc_bn.words); Object.assign(P.tests, bgc_bn.s || {});
-Object.assign(P.path, jac_bn.path); Object.assign(P.words, jac_bn.words);
+Object.assign(P.path, jac_bn.path); Object.assign(P.words, jac_bn.words); Object.assign(P.tests, jac_bn.s || {});
 Object.assign(P.path, esc_bn.path); Object.assign(P.words, esc_bn.words); Object.assign(P.tests, esc_bn.s || {});
 export default P;

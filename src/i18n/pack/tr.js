@@ -9,6 +9,6 @@ const P = tr;
 Object.assign(P.path, ext_tr.path); Object.assign(P.words, ext_tr.words);
 Object.assign(P.path, enc_tr.path); Object.assign(P.words, enc_tr.words); Object.assign(P.tests, enc_tr.s || {});
 Object.assign(P.path, bgc_tr.path); Object.assign(P.words, bgc_tr.words); Object.assign(P.tests, bgc_tr.s || {});
-Object.assign(P.path, jac_tr.path); Object.assign(P.words, jac_tr.words);
+Object.assign(P.path, jac_tr.path); Object.assign(P.words, jac_tr.words); Object.assign(P.tests, jac_tr.s || {});
 Object.assign(P.path, esc_tr.path); Object.assign(P.words, esc_tr.words); Object.assign(P.tests, esc_tr.s || {});
 export default P;

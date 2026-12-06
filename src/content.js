@@ -14,6 +14,7 @@ import { WORD_GROUPS_EXT, PATH_EXT } from './level-ext.js';
 import { WORD_GROUPS_EN, PATH_EN } from './level-en.js';
 import { TESTS_EN } from './level-en-tests.js';
 import { TESTS_BG } from './level-bg-tests.js';
+import { TESTS_JA } from './level-ja-tests.js';
 import { WORD_GROUPS_BG, PATH_BG } from './level-bgc.js';
 import { WORD_GROUPS_ES, PATH_ES, TESTS_ES } from './level-es.js';
 import { WORD_GROUPS_JA, PATH_JA } from './level-jac.js';
@@ -157,4 +158,4 @@ export function levelOfGroup(group) {
 }
 
 export { TESTS };
-export function testsOf(levelId, course = 'fi') { return course === 'fi' ? (TESTS[levelId] || []) : course === 'es' ? (TESTS_ES[levelId] || []) : course === 'en' ? (TESTS_EN[levelId] || []) : course === 'bg' ? (TESTS_BG[levelId] || []) : []; }
+export function testsOf(levelId, course = 'fi') { return course === 'fi' ? (TESTS[levelId] || []) : course === 'es' ? (TESTS_ES[levelId] || []) : course === 'en' ? (TESTS_EN[levelId] || []) : course === 'bg' ? (TESTS_BG[levelId] || []) : course === 'ja' ? (TESTS_JA[levelId] || []) : []; }

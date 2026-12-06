@@ -21,7 +21,7 @@ for (const locale of LOCALES) {
     const a = window.__app; const ws = a.E.allWords();
     const lvl = ws.map((w) => w.fi);
     return { course: a.E.getCourse(), n: ws.length, dup: lvl.length - new Set(lvl).size, noTr: ws.filter((w) => !w.tr).length,
-      noSay: ws.filter((w) => !w.say).length, items: document.querySelectorAll('#app .item').length, h1: document.querySelector('h1')?.innerText || '' };
+      noSay: ws.filter((w) => !w.say).length, items: document.querySelectorAll('#app .item:not([data-test])').length, h1: document.querySelector('h1')?.innerText || '' };
   });
   if (locale === 'ja-JP') continue;
   ok(`${locale}: курсът е японски`, info.course === 'ja');
@@ -31,7 +31,7 @@ for (const locale of LOCALES) {
   ok(`${locale}: всяка дума има четене`, info.noSay === 0);
   ok(`${locale}: 129 групи`, info.items === 129, String(info.items));
   // начало на урок и първо упражнение
-  await page.locator('#app .item').first().click();
+  await page.locator('#app .item:not([data-test])').first().click();
   await page.locator('#app button.primary').first().click();
   await page.waitForTimeout(200);
   const t = await page.locator('#app').innerText();
