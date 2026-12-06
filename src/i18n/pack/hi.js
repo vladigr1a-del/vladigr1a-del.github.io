@@ -12,6 +12,7 @@ import { ext as ext_hi } from '../ext/hi.js';
 import { enc as enc_hi } from '../enc/hi.js';
 import { bgc as bgc_hi } from '../bgc/hi.js';
 import { esc as esc_hi } from '../esc/hi.js';
+import { frc as frc_hi } from '../frc/hi.js';
 import { jac as jac_hi } from '../jac/hi.js';
 import { withExtras } from './util.js';
 const P = withExtras(hi, [a2_hi, a2b_hi, b_hi, a1x_hi, a2c_hi, b1c_hi, b2c_hi, tst_hi, m3_hi]);
@@ -20,4 +21,5 @@ Object.assign(P.path, enc_hi.path); Object.assign(P.words, enc_hi.words); Object
 Object.assign(P.path, bgc_hi.path); Object.assign(P.words, bgc_hi.words); Object.assign(P.tests, bgc_hi.s || {});
 Object.assign(P.path, jac_hi.path); Object.assign(P.words, jac_hi.words); Object.assign(P.tests, jac_hi.s || {});
 Object.assign(P.path, esc_hi.path); Object.assign(P.words, esc_hi.words); Object.assign(P.tests, esc_hi.s || {});
+Object.assign(P.path, frc_hi.path); Object.assign(P.words, frc_hi.words); Object.assign(P.tests, frc_hi.s || {});
 export default P;

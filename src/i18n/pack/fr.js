@@ -12,6 +12,7 @@ import { ext as ext_fr } from '../ext/fr.js';
 import { enc as enc_fr } from '../enc/fr.js';
 import { bgc as bgc_fr } from '../bgc/fr.js';
 import { esc as esc_fr } from '../esc/fr.js';
+import { frc as frc_fr } from '../frc/fr.js';
 import { jac as jac_fr } from '../jac/fr.js';
 import { withExtras } from './util.js';
 const P = withExtras(fr, [a2_fr, a2b_fr, b_fr, a1x_fr, a2c_fr, b1c_fr, b2c_fr, tst_fr, m3_fr]);
@@ -20,4 +21,5 @@ Object.assign(P.path, enc_fr.path); Object.assign(P.words, enc_fr.words); Object
 Object.assign(P.path, bgc_fr.path); Object.assign(P.words, bgc_fr.words); Object.assign(P.tests, bgc_fr.s || {});
 Object.assign(P.path, jac_fr.path); Object.assign(P.words, jac_fr.words); Object.assign(P.tests, jac_fr.s || {});
 Object.assign(P.path, esc_fr.path); Object.assign(P.words, esc_fr.words); Object.assign(P.tests, esc_fr.s || {});
+Object.assign(P.path, frc_fr.path); Object.assign(P.words, frc_fr.words); Object.assign(P.tests, frc_fr.s || {});
 export default P;

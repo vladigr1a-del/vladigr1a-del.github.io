@@ -12,6 +12,7 @@ import { ext as ext_prs } from '../ext/prs.js';
 import { enc as enc_prs } from '../enc/prs.js';
 import { bgc as bgc_prs } from '../bgc/prs.js';
 import { esc as esc_prs } from '../esc/prs.js';
+import { frc as frc_prs } from '../frc/prs.js';
 import { jac as jac_prs } from '../jac/prs.js';
 import { withExtras } from './util.js';
 const P = withExtras(prs, [a2_prs, a2b_prs, b_prs, a1x_prs, a2c_prs, b1c_prs, b2c_prs, tst_prs, m3_prs]);
@@ -20,4 +21,5 @@ Object.assign(P.path, enc_prs.path); Object.assign(P.words, enc_prs.words); Obje
 Object.assign(P.path, bgc_prs.path); Object.assign(P.words, bgc_prs.words); Object.assign(P.tests, bgc_prs.s || {});
 Object.assign(P.path, jac_prs.path); Object.assign(P.words, jac_prs.words); Object.assign(P.tests, jac_prs.s || {});
 Object.assign(P.path, esc_prs.path); Object.assign(P.words, esc_prs.words); Object.assign(P.tests, esc_prs.s || {});
+Object.assign(P.path, frc_prs.path); Object.assign(P.words, frc_prs.words); Object.assign(P.tests, frc_prs.s || {});
 export default P;

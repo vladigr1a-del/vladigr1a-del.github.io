@@ -1,0 +1,661 @@
+good evening|good evening|добър вечер||||||||||||||||||||
+see you soon|see you soon|до скоро||||||||||||||||||||
+see you tomorrow|see you tomorrow|до утре||||||||||||||||||||
+you're welcome|you're welcome|моля, няма защо||||||||||||||||||||
+pleased to meet you|pleased to meet you|приятно ми е||||||||||||||||||||
+how are you (formal)|how are you (formal)|как сте||||||||||||||||||||
+I am fine|I am fine|добре съм||||||||||||||||||||
+very well|very well|много добре||||||||||||||||||||
+not bad|not bad|не е зле||||||||||||||||||||
+so-so|so-so|горе-долу||||||||||||||||||||
+thank you very much|thank you very much|много благодаря||||||||||||||||||||
+have a good day|have a good day|приятен ден||||||||||||||||||||
+enjoy your meal|enjoy your meal|добър апетит||||||||||||||||||||
+have a good trip|have a good trip|приятно пътуване||||||||||||||||||||
+my name is|my name is|казвам се||||||||||||||||||||
+what is your name|what is your name|как се казваш||||||||||||||||||||
+where are you from|where are you from|откъде сте||||||||||||||||||||
+I come from|I come from|идвам от||||||||||||||||||||
+I live in|I live in|живея в||||||||||||||||||||
+I am twenty years old|I am twenty years old|на двадесет години съм||||||||||||||||||||
+how old are you|how old are you|на колко години сте||||||||||||||||||||
+first name|first name|собствено име||||||||||||||||||||
+you (informal)|you (informal)|ти||||||||||||||||||||
+we, one|we, one|ние, човек (безлично)||||||||||||||||||||
+you (formal or plural)|you (formal or plural)|Вие, вие||||||||||||||||||||
+they (masculine)|they (masculine)|те (мъжки род)||||||||||||||||||||
+they (feminine)|they (feminine)|те (женски род)||||||||||||||||||||
+you (stressed)|you (stressed)|теб (ударено)||||||||||||||||||||
+them (stressed)|them (stressed)|тях (ударено)||||||||||||||||||||
+it is|it is|това е||||||||||||||||||||
+using tu|using tu|обръщение на „ти“||||||||||||||||||||
+using vous|using vous|обръщение на „Вие“||||||||||||||||||||
+to say tu|to say tu|да говориш на „ти“||||||||||||||||||||
+to say vous|to say vous|да говориш на „Вие“||||||||||||||||||||
+Mrs, madam|Mrs, madam|госпожо||||||||||||||||||||
+Mr, sir|Mr, sir|господине||||||||||||||||||||
+a friend (male)|a friend (male)|приятел||||||||||||||||||||
+a friend (female)|a friend (female)|приятелка||||||||||||||||||||
+a colleague|a colleague|колега||||||||||||||||||||
+a neighbour|a neighbour|съсед||||||||||||||||||||
+a stranger|a stranger|непознат||||||||||||||||||||
+politeness|politeness|учтивост||||||||||||||||||||
+phrase|phrase|израз||||||||||||||||||||
+the (masculine)|the (masculine)|определителен член (мъжки род)||||||||||||||||||||
+the (feminine)|the (feminine)|определителен член (женски род)||||||||||||||||||||
+the (before a vowel)|the (before a vowel)|определителен член пред гласна||||||||||||||||||||
+the (plural)|the (plural)|определителен член (множествено число)||||||||||||||||||||
+the boy|the boy|момчето||||||||||||||||||||
+the girl|the girl|момичето||||||||||||||||||||
+the man|the man|мъжът||||||||||||||||||||
+the friend|the friend|приятелят||||||||||||||||||||
+the school|the school|училището||||||||||||||||||||
+the children|the children|децата||||||||||||||||||||
+the book|the book|книгата||||||||||||||||||||
+the table|the table|масата||||||||||||||||||||
+the pen|the pen|химикалката||||||||||||||||||||
+the key|the key|ключът||||||||||||||||||||
+a (masculine)|a (masculine)|неопределителен член (мъжки род)||||||||||||||||||||
+a (feminine)|a (feminine)|неопределителен член (женски род)||||||||||||||||||||
+some (plural)|some (plural)|неопределителен член (множествено число)||||||||||||||||||||
+a cat|a cat|една котка||||||||||||||||||||
+a chair|a chair|един стол||||||||||||||||||||
+a bag|a bag|една чанта||||||||||||||||||||
+a house|a house|една къща||||||||||||||||||||
+a pencil|a pencil|един молив||||||||||||||||||||
+a door|a door|една врата||||||||||||||||||||
+a notebook|a notebook|една тетрадка||||||||||||||||||||
+a window|a window|един прозорец||||||||||||||||||||
+books|books|книги||||||||||||||||||||
+friends|friends|приятели||||||||||||||||||||
+some (masculine)|some (masculine)|малко (мъжки род)||||||||||||||||||||
+some (feminine)|some (feminine)|малко (женски род)||||||||||||||||||||
+some (before a vowel)|some (before a vowel)|малко (пред гласна)||||||||||||||||||||
+some bread|some bread|малко хляб||||||||||||||||||||
+some meat|some meat|малко месо||||||||||||||||||||
+some water|some water|малко вода||||||||||||||||||||
+some milk|some milk|малко мляко||||||||||||||||||||
+some jam|some jam|малко сладко||||||||||||||||||||
+some cheese|some cheese|малко сирене||||||||||||||||||||
+some oil|some oil|малко олио||||||||||||||||||||
+some soup|some soup|малко супа||||||||||||||||||||
+some sugar|some sugar|малко захар||||||||||||||||||||
+some salt|some salt|малко сол||||||||||||||||||||
+some butter|some butter|малко масло||||||||||||||||||||
+a student (male)|a student (male)|студент||||||||||||||||||||
+a student (female)|a student (female)|студентка||||||||||||||||||||
+a singer (male)|a singer (male)|певец||||||||||||||||||||
+a singer (female)|a singer (female)|певица||||||||||||||||||||
+an actor|an actor|актьор||||||||||||||||||||
+an actress|an actress|актриса||||||||||||||||||||
+a dog|a dog|куче||||||||||||||||||||
+a female dog|a female dog|женско куче||||||||||||||||||||
+a female neighbour|a female neighbour|съседка||||||||||||||||||||
+a director (male)|a director (male)|директор||||||||||||||||||||
+a director (female)|a director (female)|директорка||||||||||||||||||||
+a king|a king|крал||||||||||||||||||||
+a queen|a queen|кралица||||||||||||||||||||
+a horse|a horse|кон||||||||||||||||||||
+horses|horses|коне||||||||||||||||||||
+a newspaper|a newspaper|вестник||||||||||||||||||||
+newspapers|newspapers|вестници||||||||||||||||||||
+an animal|an animal|животно||||||||||||||||||||
+animals|animals|животни||||||||||||||||||||
+a bird|a bird|птица||||||||||||||||||||
+birds|birds|птици||||||||||||||||||||
+a cake|a cake|торта||||||||||||||||||||
+cakes|cakes|торти||||||||||||||||||||
+a jewel|a jewel|бижу||||||||||||||||||||
+jewels|jewels|бижута||||||||||||||||||||
+an eye|an eye|око||||||||||||||||||||
+eyes|eyes|очи||||||||||||||||||||
+this (masculine)|this (masculine)|този||||||||||||||||||||
+this (masculine before a vowel)|this (masculine before a vowel)|този (пред гласна)||||||||||||||||||||
+this (feminine)|this (feminine)|тази||||||||||||||||||||
+these, those|these, those|тези, онези||||||||||||||||||||
+this book|this book|тази книга||||||||||||||||||||
+this man|this man|този мъж||||||||||||||||||||
+this woman|this woman|тази жена||||||||||||||||||||
+these children|these children|тези деца||||||||||||||||||||
+here is|here is|ето||||||||||||||||||||
+there is|there is|ето там||||||||||||||||||||
+that, it|that, it|това, го||||||||||||||||||||
+this one|this one|този тук||||||||||||||||||||
+I am|I am|аз съм||||||||||||||||||||
+you are|you are|ти си||||||||||||||||||||
+he is|he is|той е||||||||||||||||||||
+she is|she is|тя е||||||||||||||||||||
+we are|we are|ние сме||||||||||||||||||||
+you are (formal or plural)|you are (formal or plural)|Вие сте||||||||||||||||||||
+they are (masculine)|they are (masculine)|те са||||||||||||||||||||
+they are (feminine)|they are (feminine)|те са (женски род)||||||||||||||||||||
+to be|to be|съм, да бъда||||||||||||||||||||
+I am not|I am not|аз не съм||||||||||||||||||||
+it is not|it is not|това не е||||||||||||||||||||
+are you|are you|ти ли си||||||||||||||||||||
+he was|he was|той беше||||||||||||||||||||
+it will be|it will be|ще бъде||||||||||||||||||||
+I have|I have|имам||||||||||||||||||||
+you have|you have|имаш||||||||||||||||||||
+he has|he has|той има||||||||||||||||||||
+she has|she has|тя има||||||||||||||||||||
+we have|we have|имаме||||||||||||||||||||
+they have|they have|те имат||||||||||||||||||||
+they have (feminine)|they have (feminine)|те имат (женски род)||||||||||||||||||||
+to have|to have|да имам||||||||||||||||||||
+I do not have|I do not have|нямам||||||||||||||||||||
+to be hungry|to be hungry|да съм гладен||||||||||||||||||||
+to be thirsty|to be thirsty|да съм жаден||||||||||||||||||||
+to be afraid|to be afraid|да ме е страх||||||||||||||||||||
+to be right|to be right|да съм прав||||||||||||||||||||
+to be hot|to be hot|да ми е горещо||||||||||||||||||||
+to be cold|to be cold|да ми е студено||||||||||||||||||||
+to be sleepy|to be sleepy|да ми се спи||||||||||||||||||||
+to be wrong|to be wrong|да греша||||||||||||||||||||
+to need|to need|да имам нужда от||||||||||||||||||||
+to feel like|to feel like|да ми се иска||||||||||||||||||||
+to have a headache|to have a headache|да ме боли главата||||||||||||||||||||
+to be lucky|to be lucky|да ми върви||||||||||||||||||||
+to look, to seem|to look, to seem|да изглеждам||||||||||||||||||||
+to take place|to take place|да се провежда||||||||||||||||||||
+to have an appointment|to have an appointment|да имам среща||||||||||||||||||||
+to have time|to have time|да имам време||||||||||||||||||||
+to have a fever|to have a fever|да имам температура||||||||||||||||||||
+to have a stomach ache|to have a stomach ache|да ме боли коремът||||||||||||||||||||
+I go|I go|отивам||||||||||||||||||||
+you go|you go|отиваш||||||||||||||||||||
+he goes|he goes|той отива||||||||||||||||||||
+she goes|she goes|тя отива||||||||||||||||||||
+we go|we go|отиваме||||||||||||||||||||
+they go|they go|те отиват||||||||||||||||||||
+they go (feminine)|they go (feminine)|те отиват (женски род)||||||||||||||||||||
+to go|to go|да отида||||||||||||||||||||
+to go to|to go to|да отида на||||||||||||||||||||
+to go by, to go to|to go by, to go to|да пътувам с/до||||||||||||||||||||
+I am going to see|I am going to see|ще видя||||||||||||||||||||
+let us go|let us go|хайде да вървим||||||||||||||||||||
+I do, I make|I do, I make|правя||||||||||||||||||||
+you do|you do|правиш||||||||||||||||||||
+he does|he does|той прави||||||||||||||||||||
+she does|she does|тя прави||||||||||||||||||||
+we do|we do|правим||||||||||||||||||||
+they do|they do|те правят||||||||||||||||||||
+to do, to make|to do, to make|да правя||||||||||||||||||||
+to do sport|to do sport|да спортувам||||||||||||||||||||
+to cook|to cook|да готвя||||||||||||||||||||
+to do the shopping|to do the shopping|да пазарувам||||||||||||||||||||
+to do the housework|to do the housework|да чистя къщата||||||||||||||||||||
+to pay attention|to pay attention|да внимавам||||||||||||||||||||
+to queue|to queue|да чакам на опашка||||||||||||||||||||
+what (after a preposition)|what (after a preposition)|какво (след предлог)||||||||||||||||||||
+which (masculine)|which (masculine)|кой (мъжки род)||||||||||||||||||||
+which (feminine)|which (feminine)|коя (женски род)||||||||||||||||||||
+question marker|question marker|въпросителна частица||||||||||||||||||||
+there is, there are|there is, there are|има||||||||||||||||||||
+there is no|there is no|няма||||||||||||||||||||
+is there|is there|има ли||||||||||||||||||||
+there was|there was|имаше||||||||||||||||||||
+they are|they are|това са||||||||||||||||||||
+it is necessary|it is necessary|трябва||||||||||||||||||||
+there remains|there remains|остава||||||||||||||||||||
+is missing|is missing|липсва||||||||||||||||||||
+it is about|it is about|става дума за||||||||||||||||||||
+it seems|it seems|изглежда||||||||||||||||||||
+it is better|it is better|по-добре е||||||||||||||||||||
+no longer|no longer|вече не||||||||||||||||||||
+not yet|not yet|още не||||||||||||||||||||
+yes (to a negative question)|yes (to a negative question)|да (на отрицателен въпрос)||||||||||||||||||||
+me neither|me neither|и аз не||||||||||||||||||||
+acute accent|acute accent|остър ударителен знак||||||||||||||||||||
+grave accent|grave accent|тежък ударителен знак||||||||||||||||||||
+circumflex|circumflex|циркумфлекс||||||||||||||||||||
+diaeresis|diaeresis|тирема||||||||||||||||||||
+cedilla|cedilla|седил||||||||||||||||||||
+hyphen|hyphen|тире (дефис)||||||||||||||||||||
+apostrophe|apostrophe|апостроф||||||||||||||||||||
+capital letter|capital letter|главна буква||||||||||||||||||||
+small letter|small letter|малка буква||||||||||||||||||||
+to spell|to spell|да казвам буква по буква||||||||||||||||||||
+how do you spell it|how do you spell it|как се пише||||||||||||||||||||
+please repeat|please repeat|повторете, моля||||||||||||||||||||
+more slowly|more slowly|по-бавно||||||||||||||||||||
+I do not understand|I do not understand|не разбирам||||||||||||||||||||
+one hundred|one hundred|сто||||||||||||||||||||
+one thousand|one thousand|хиляда||||||||||||||||||||
+twenty-one|twenty-one|двадесет и едно||||||||||||||||||||
+thirty-one|thirty-one|тридесет и едно||||||||||||||||||||
+seventy-one|seventy-one|седемдесет и едно||||||||||||||||||||
+eighty-one|eighty-one|осемдесет и едно||||||||||||||||||||
+ninety-one|ninety-one|деветдесет и едно||||||||||||||||||||
+fourth|fourth|четвърти||||||||||||||||||||
+fifth|fifth|пети||||||||||||||||||||
+sixth|sixth|шести||||||||||||||||||||
+seventh|seventh|седми||||||||||||||||||||
+eighth|eighth|осми||||||||||||||||||||
+ninth|ninth|девети||||||||||||||||||||
+tenth|tenth|десети||||||||||||||||||||
+the first time|the first time|първия път||||||||||||||||||||
+on the first floor|on the first floor|на първия етаж||||||||||||||||||||
+the twentieth century|the twentieth century|двадесети век||||||||||||||||||||
+on Mondays|on Mondays|в понеделник (всеки)||||||||||||||||||||
+what is the date|what is the date|коя дата сме||||||||||||||||||||
+holiday, party|holiday, party|празник, купон||||||||||||||||||||
+the first of May|the first of May|първи май||||||||||||||||||||
+in summer|in summer|през лятото||||||||||||||||||||
+in spring|in spring|напролет||||||||||||||||||||
+the fourteenth of July|the fourteenth of July|четиринадесети юли||||||||||||||||||||
+daytime|daytime|денят (светлата част)||||||||||||||||||||
+the evening|the evening|вечерта||||||||||||||||||||
+tonight, last night|tonight, last night|тази нощ||||||||||||||||||||
+what time is it|what time is it|колко е часът||||||||||||||||||||
+it is one o'clock|it is one o'clock|един часът е||||||||||||||||||||
+it is two o'clock|it is two o'clock|два часът е||||||||||||||||||||
+quarter past|quarter past|и петнадесет||||||||||||||||||||
+half past|half past|и половина||||||||||||||||||||
+quarter to|quarter to|без петнадесет||||||||||||||||||||
+ten to|ten to|без десет||||||||||||||||||||
+alarm clock|alarm clock|будилник||||||||||||||||||||
+at what time|at what time|в колко часа||||||||||||||||||||
+sometimes, at times|sometimes, at times|понякога||||||||||||||||||||
+every week|every week|всяка седмица||||||||||||||||||||
+once a month|once a month|веднъж месечно||||||||||||||||||||
+twice a year|twice a year|два пъти годишно||||||||||||||||||||
+all the time|all the time|през цялото време||||||||||||||||||||
+still, again|still, again|още, пак||||||||||||||||||||
+finally|finally|накрая||||||||||||||||||||
+first of all|first of all|най-напред||||||||||||||||||||
+for a long time|for a long time|дълго||||||||||||||||||||
+light|light|светъл||||||||||||||||||||
+parents|parents|родители||||||||||||||||||||
+male cousin|male cousin|братовчед||||||||||||||||||||
+female cousin|female cousin|братовчедка||||||||||||||||||||
+wife, woman|wife, woman|съпруга, жена||||||||||||||||||||
+father-in-law|father-in-law|свекър, тъст||||||||||||||||||||
+mother-in-law|mother-in-law|свекърва, тъща||||||||||||||||||||
+brother-in-law|brother-in-law|зет, шурей||||||||||||||||||||
+sister-in-law|sister-in-law|снаха, балдъза||||||||||||||||||||
+grandparents|grandparents|баба и дядо||||||||||||||||||||
+friend, boyfriend|friend, boyfriend|приятел, гадже||||||||||||||||||||
+friend, girlfriend|friend, girlfriend|приятелка, гадже||||||||||||||||||||
+young person|young person|млад човек||||||||||||||||||||
+old man|old man|старец||||||||||||||||||||
+small, short|small, short|малък, нисък||||||||||||||||||||
+big, fat|big, fat|едър, дебел||||||||||||||||||||
+red-haired|red-haired|червенокос||||||||||||||||||||
+intelligent|intelligent|умен||||||||||||||||||||
+stomach, belly|stomach, belly|корем||||||||||||||||||||
+health|health|здраве||||||||||||||||||||
+in good shape|in good shape|във форма||||||||||||||||||||
+to recover|to recover|да оздравея||||||||||||||||||||
+to rest|to rest|да си почина||||||||||||||||||||
+alone|alone|сам||||||||||||||||||||
+in love|in love|влюбен||||||||||||||||||||
+moved|moved|трогнат||||||||||||||||||||
+reassured|reassured|успокоен||||||||||||||||||||
+piece of clothing|piece of clothing|дреха||||||||||||||||||||
+shorts|shorts|къси панталони||||||||||||||||||||
+underwear|underwear|бельо||||||||||||||||||||
+women's suit|women's suit|дамски костюм||||||||||||||||||||
+food|food|храна||||||||||||||||||||
+grapes|grapes|грозде||||||||||||||||||||
+watermelon|watermelon|диня||||||||||||||||||||
+lettuce, salad|lettuce, salad|маруля, салата||||||||||||||||||||
+green bean|green bean|зелен боб||||||||||||||||||||
+orange juice|orange juice|портокалов сок||||||||||||||||||||
+cider|cider|ябълково вино (сайдер)||||||||||||||||||||
+a glass|a glass|чаша||||||||||||||||||||
+a cup|a cup|чашка||||||||||||||||||||
+afternoon snack|afternoon snack|следобедна закуска||||||||||||||||||||
+slice of bread with spread|slice of bread with spread|филия с мазнина||||||||||||||||||||
+croissant|croissant|кроасан||||||||||||||||||||
+to book a table|to book a table|да резервирам маса||||||||||||||||||||
+pastry shop|pastry shop|сладкарница||||||||||||||||||||
+I would like|I would like|бих искал||||||||||||||||||||
+how much is it|how much is it|колко струва||||||||||||||||||||
+baguette|baguette|багета||||||||||||||||||||
+camembert|camembert|камамбер||||||||||||||||||||
+quiche|quiche|киш||||||||||||||||||||
+crepe|crepe|палачинка||||||||||||||||||||
+savoury pancake|savoury pancake|солена палачинка||||||||||||||||||||
+chocolate pastry|chocolate pastry|кифла с шоколад||||||||||||||||||||
+ratatouille|ratatouille|рататуй||||||||||||||||||||
+beef stew|beef stew|телешко яхния||||||||||||||||||||
+chicken in wine|chicken in wine|пиле с вино||||||||||||||||||||
+upside-down apple tart|upside-down apple tart|обърнат ябълков пай||||||||||||||||||||
+fondue|fondue|фондю||||||||||||||||||||
+fish stew|fish stew|рибена яхния||||||||||||||||||||
+chocolate mousse|chocolate mousse|шоколадов мус||||||||||||||||||||
+napkin|napkin|салфетка||||||||||||||||||||
+sink|sink|мивка||||||||||||||||||||
+coffee maker|coffee maker|кафеварка||||||||||||||||||||
+dining room|dining room|трапезария||||||||||||||||||||
+desk, office|desk, office|бюро, кабинет||||||||||||||||||||
+light bulb|light bulb|крушка||||||||||||||||||||
+town, city|town, city|град||||||||||||||||||||
+town centre|town centre|център на града||||||||||||||||||||
+suburbs|suburbs|предградия||||||||||||||||||||
+on the left|on the left|отляво||||||||||||||||||||
+on the right|on the right|отдясно||||||||||||||||||||
+straight ahead|straight ahead|направо||||||||||||||||||||
+at the corner|at the corner|на ъгъла||||||||||||||||||||
+far from|far from|далеч от||||||||||||||||||||
+to turn|to turn|да завия||||||||||||||||||||
+to cross|to cross|да пресека||||||||||||||||||||
+to continue|to continue|да продължа||||||||||||||||||||
+high-speed train|high-speed train|бърз влак||||||||||||||||||||
+foreign tourist|foreign tourist|чужд турист||||||||||||||||||||
+to leave|to leave|да тръгна||||||||||||||||||||
+to arrive|to arrive|да пристигна||||||||||||||||||||
+to travel|to travel|да пътувам||||||||||||||||||||
+to buy|to buy|да купя||||||||||||||||||||
+to sell|to sell|да продам||||||||||||||||||||
+to pay|to pay|да платя||||||||||||||||||||
+I am looking for|I am looking for|търся||||||||||||||||||||
+do you have|do you have|имате ли||||||||||||||||||||
+it is too expensive|it is too expensive|твърде скъпо е||||||||||||||||||||
+I will take it|I will take it|ще го взема||||||||||||||||||||
+anything else|anything else|нещо друго||||||||||||||||||||
+that will be all|that will be all|това е всичко||||||||||||||||||||
+to try on|to try on|да пробвам||||||||||||||||||||
+in cash|in cash|в брой||||||||||||||||||||
+by card|by card|с карта||||||||||||||||||||
+a kilo of|a kilo of|килограм от||||||||||||||||||||
+a bottle of|a bottle of|бутилка от||||||||||||||||||||
+a piece of|a piece of|парче от||||||||||||||||||||
+a dozen|a dozen|дузина||||||||||||||||||||
+nurse (male)|nurse (male)|медицински брат||||||||||||||||||||
+nurse (female)|nurse (female)|медицинска сестра||||||||||||||||||||
+baker|baker|хлебар||||||||||||||||||||
+to work|to work|да работя||||||||||||||||||||
+lower secondary school|lower secondary school|прогимназия||||||||||||||||||||
+upper secondary school|upper secondary school|гимназия||||||||||||||||||||
+primary teacher|primary teacher|учител в начално училище||||||||||||||||||||
+start of the school year|start of the school year|начало на учебната година||||||||||||||||||||
+holidays|holidays|ваканция||||||||||||||||||||
+to listen|to listen|да слушам||||||||||||||||||||
+to repeat|to repeat|да повторя||||||||||||||||||||
+to read|to read|да чета||||||||||||||||||||
+mathematics|mathematics|математика||||||||||||||||||||
+computer science|computer science|информатика||||||||||||||||||||
+physical education|physical education|физическо възпитание||||||||||||||||||||
+literature|literature|литература||||||||||||||||||||
+the weather is nice|the weather is nice|времето е хубаво||||||||||||||||||||
+the weather is bad|the weather is bad|времето е лошо||||||||||||||||||||
+it is raining|it is raining|вали дъжд||||||||||||||||||||
+it is snowing|it is snowing|вали сняг||||||||||||||||||||
+it is windy|it is windy|ветровито е||||||||||||||||||||
+it is sunny|it is sunny|слънчево е||||||||||||||||||||
+it is cloudy|it is cloudy|облачно е||||||||||||||||||||
+goldfish|goldfish|златна рибка||||||||||||||||||||
+giraffe|giraffe|жираф||||||||||||||||||||
+to speak|to speak|да говоря||||||||||||||||||||
+to eat|to eat|да ям||||||||||||||||||||
+to like, to love|to like, to love|да харесвам, да обичам||||||||||||||||||||
+to live|to live|да живея||||||||||||||||||||
+to sing|to sing|да пея||||||||||||||||||||
+to dance|to dance|да танцувам||||||||||||||||||||
+to watch|to watch|да гледам||||||||||||||||||||
+to look for|to look for|да търся||||||||||||||||||||
+to give|to give|да дам||||||||||||||||||||
+to wear, to carry|to wear, to carry|да нося||||||||||||||||||||
+to play|to play|да играя||||||||||||||||||||
+to walk|to walk|да вървя||||||||||||||||||||
+to stay|to stay|да остана||||||||||||||||||||
+to think|to think|да мисля||||||||||||||||||||
+I speak|I speak|говоря||||||||||||||||||||
+you speak|you speak|говориш||||||||||||||||||||
+he speaks|he speaks|той говори||||||||||||||||||||
+we speak|we speak|говорим||||||||||||||||||||
+you speak (plural)|you speak (plural)|говорите||||||||||||||||||||
+they speak|they speak|те говорят||||||||||||||||||||
+I eat|I eat|ям||||||||||||||||||||
+we eat|we eat|ядем||||||||||||||||||||
+I like|I like|харесвам||||||||||||||||||||
+I live|I live|живея||||||||||||||||||||
+I watch|I watch|гледам||||||||||||||||||||
+we begin|we begin|започваме||||||||||||||||||||
+he calls|he calls|той вика||||||||||||||||||||
+he buys|he buys|той купува||||||||||||||||||||
+to finish|to finish|да завърша||||||||||||||||||||
+to choose|to choose|да избера||||||||||||||||||||
+to succeed|to succeed|да успея||||||||||||||||||||
+to grow|to grow|да порасна||||||||||||||||||||
+to put on weight|to put on weight|да напълнея||||||||||||||||||||
+to lose weight|to lose weight|да отслабна||||||||||||||||||||
+to think over|to think over|да размисля||||||||||||||||||||
+to obey|to obey|да се подчинявам||||||||||||||||||||
+to blush|to blush|да се изчервя||||||||||||||||||||
+to fill|to fill|да напълня||||||||||||||||||||
+I finish|I finish|свършвам||||||||||||||||||||
+you choose|you choose|избираш||||||||||||||||||||
+we finish|we finish|свършваме||||||||||||||||||||
+they choose|they choose|те избират||||||||||||||||||||
+to wait|to wait|да чакам||||||||||||||||||||
+to answer|to answer|да отговоря||||||||||||||||||||
+to hear|to hear|да чуя||||||||||||||||||||
+to lose|to lose|да загубя||||||||||||||||||||
+to go down|to go down|да сляза||||||||||||||||||||
+to give back|to give back|да върна||||||||||||||||||||
+to defend|to defend|да защитавам||||||||||||||||||||
+I wait|I wait|чакам||||||||||||||||||||
+you answer|you answer|отговаряш||||||||||||||||||||
+he sells|he sells|той продава||||||||||||||||||||
+we lose|we lose|губим||||||||||||||||||||
+you hear|you hear|чувате||||||||||||||||||||
+they wait|they wait|те чакат||||||||||||||||||||
+to be able to|to be able to|мога||||||||||||||||||||
+to want|to want|искам||||||||||||||||||||
+to have to|to have to|трябва да||||||||||||||||||||
+to know (a fact)|to know (a fact)|зная (факт)||||||||||||||||||||
+to know (a person)|to know (a person)|познавам (човек)||||||||||||||||||||
+to come|to come|да дойда||||||||||||||||||||
+to take|to take|да взема||||||||||||||||||||
+to see|to see|да видя||||||||||||||||||||
+to say|to say|да кажа||||||||||||||||||||
+to put|to put|да сложа||||||||||||||||||||
+I can|I can|мога||||||||||||||||||||
+I want|I want|искам||||||||||||||||||||
+I must|I must|трябва да||||||||||||||||||||
+I know|I know|зная||||||||||||||||||||
+to get up|to get up|ставам||||||||||||||||||||
+to wash|to wash|да се измия||||||||||||||||||||
+to get dressed|to get dressed|да се облека||||||||||||||||||||
+to go to bed|to go to bed|да си легна||||||||||||||||||||
+to wake up|to wake up|да се събудя||||||||||||||||||||
+to brush|to brush|да се среша, да си измия||||||||||||||||||||
+to go for a walk|to go for a walk|да се разходя||||||||||||||||||||
+to sit down|to sit down|да седна||||||||||||||||||||
+to hurry|to hurry|да побързам||||||||||||||||||||
+to remember|to remember|да си спомня||||||||||||||||||||
+I get up|I get up|ставам||||||||||||||||||||
+you wash|you wash|миеш се||||||||||||||||||||
+he goes to bed|he goes to bed|той си ляга||||||||||||||||||||
+we get dressed|we get dressed|обличаме се||||||||||||||||||||
+to take a shower|to take a shower|да се изкъпя под душа||||||||||||||||||||
+to have breakfast|to have breakfast|да закусвам||||||||||||||||||||
+to go to work|to go to work|да отида на работа||||||||||||||||||||
+to go home|to go home|да се върна у дома||||||||||||||||||||
+to take a nap|to take a nap|да подремна||||||||||||||||||||
+to prepare dinner|to prepare dinner|да приготвя вечеря||||||||||||||||||||
+to watch television|to watch television|да гледам телевизия||||||||||||||||||||
+to vacuum|to vacuum|да изчистя с прахосмукачка||||||||||||||||||||
+to wash the dishes|to wash the dishes|да измия чиниите||||||||||||||||||||
+to take out the rubbish|to take out the rubbish|да изхвърля боклука||||||||||||||||||||
+to relax|to relax|да си почина, да се отпусна||||||||||||||||||||
+to read a book|to read a book|да чета книга||||||||||||||||||||
+to phone|to phone|да се обадя по телефона||||||||||||||||||||
+to sleep|to sleep|да спя||||||||||||||||||||
+I love|I love|обожавам||||||||||||||||||||
+I hate|I hate|мразя||||||||||||||||||||
+I prefer|I prefer|предпочитам||||||||||||||||||||
+I like it|I like it|харесва ми||||||||||||||||||||
+I do not like it|I do not like it|не ми харесва||||||||||||||||||||
+not at all|not at all|никак||||||||||||||||||||
+a lot|a lot|много||||||||||||||||||||
+a little|a little|малко||||||||||||||||||||
+quite, enough|quite, enough|доста, достатъчно||||||||||||||||||||
+as much|as much|толкова много||||||||||||||||||||
+to open|to open|да отворя||||||||||||||||||||
+to close|to close|да затворя||||||||||||||||||||
+to begin|to begin|да започна||||||||||||||||||||
+to learn|to learn|да уча, да науча||||||||||||||||||||
+to understand|to understand|да разбера||||||||||||||||||||
+to forget|to forget|да забравя||||||||||||||||||||
+to find|to find|да намеря||||||||||||||||||||
+to ask|to ask|да попитам||||||||||||||||||||
+to help|to help|да помогна||||||||||||||||||||
+to use|to use|да използвам||||||||||||||||||||
+to enter|to enter|да вляза||||||||||||||||||||
+to go out|to go out|да изляза||||||||||||||||||||
+to go up|to go up|да се кача||||||||||||||||||||
+to run|to run|да тичам||||||||||||||||||||
+to swim|to swim|да плувам||||||||||||||||||||
+to fall|to fall|да падна||||||||||||||||||||
+to come back|to come back|да се върна||||||||||||||||||||
+to return|to return|да се върна (назад)||||||||||||||||||||
+to pass|to pass|да мина||||||||||||||||||||
+to follow|to follow|да следвам||||||||||||||||||||
+to stop|to stop|да спра||||||||||||||||||||
+to drive|to drive|да карам||||||||||||||||||||
+to jump|to jump|да скоча||||||||||||||||||||
+to tell|to tell|да разкажа||||||||||||||||||||
+to explain|to explain|да обясня||||||||||||||||||||
+to call|to call|да се обадя, да извикам||||||||||||||||||||
+to write|to write|да пиша||||||||||||||||||||
+to discuss|to discuss|да обсъдя||||||||||||||||||||
+to shout|to shout|да извикам||||||||||||||||||||
+to whisper|to whisper|да прошепна||||||||||||||||||||
+to greet|to greet|да поздравя||||||||||||||||||||
+to thank|to thank|да благодаря||||||||||||||||||||
+to invite|to invite|да поканя||||||||||||||||||||
+to introduce|to introduce|да представя||||||||||||||||||||
+to believe|to believe|да вярвам||||||||||||||||||||
+to hope|to hope|да се надявам||||||||||||||||||||
+to imagine|to imagine|да си представя||||||||||||||||||||
+to dream|to dream|да мечтая||||||||||||||||||||
+to doubt|to doubt|да се съмнявам||||||||||||||||||||
+to decide|to decide|да реша||||||||||||||||||||
+to recall|to recall|да си припомня||||||||||||||||||||
+to suppose|to suppose|да предполагам||||||||||||||||||||
+to compare|to compare|да сравня||||||||||||||||||||
+to count|to count|да броя||||||||||||||||||||
+to not know|to not know|да не знам||||||||||||||||||||
+to recognise|to recognise|да разпозная||||||||||||||||||||
+to judge|to judge|да съдя||||||||||||||||||||
+to be interested in|to be interested in|да се интересувам от||||||||||||||||||||
+old, former|old, former|стар, бивш||||||||||||||||||||
+unhappy|unhappy|нещастен||||||||||||||||||||
+together|together|заедно||||||||||||||||||||
+distant|distant|далечен||||||||||||||||||||
+soft, gentle|soft, gentle|мек, нежен||||||||||||||||||||
+to, at|to, at|на, до||||||||||||||||||||
+of, from|of, from|от||||||||||||||||||||
+by, through|by, through|чрез, през||||||||||||||||||||
+at the home of|at the home of|у (при)||||||||||||||||||||
+over there|over there|ей там||||||||||||||||||||
+above, on top|above, on top|отгоре||||||||||||||||||||
+below, underneath|below, underneath|отдолу||||||||||||||||||||
+upstairs, at the top|upstairs, at the top|горе||||||||||||||||||||
+downstairs, at the bottom|downstairs, at the bottom|долу||||||||||||||||||||
+in the middle|in the middle|по средата||||||||||||||||||||
+indoors|indoors|вътре в сградата||||||||||||||||||||
+for, because|for, because|защото, понеже||||||||||||||||||||
+same, even|same, even|същият, дори||||||||||||||||||||
+my (masculine)|my (masculine)|мой (мъжки род)||||||||||||||||||||
+my (feminine)|my (feminine)|моя (женски род)||||||||||||||||||||
+my (plural)|my (plural)|мои (множествено число)||||||||||||||||||||
+your (masculine)|your (masculine)|твой (мъжки род)||||||||||||||||||||
+your (feminine)|your (feminine)|твоя (женски род)||||||||||||||||||||
+your (plural)|your (plural)|твои (множествено число)||||||||||||||||||||
+his, her (masculine)|his, her (masculine)|негов, неин (мъжки род)||||||||||||||||||||
+his, her (feminine)|his, her (feminine)|негова, неина (женски род)||||||||||||||||||||
+his, her (plural)|his, her (plural)|негови, нейни (множествено число)||||||||||||||||||||
+your (formal or plural)|your (formal or plural)|ваш||||||||||||||||||||
+my friend (female)|my friend (female)|моята приятелка||||||||||||||||||||
+your friend|your friend|твоят приятел||||||||||||||||||||
+there, to it|there, to it|там, натам||||||||||||||||||||
+of it, some|of it, some|от него, малко||||||||||||||||||||
+I am going there|I am going there|отивам там||||||||||||||||||||
+I want some|I want some|искам малко||||||||||||||||||||
+I have two of them|I have two of them|имам две от тях||||||||||||||||||||
+he thinks about it|he thinks about it|той мисли за това||||||||||||||||||||
+she speaks about it|she speaks about it|тя говори за това||||||||||||||||||||
+we need it|we need it|нуждаем се от това||||||||||||||||||||
+go ahead|go ahead|давайте||||||||||||||||||||
+go on|go on|давай||||||||||||||||||||
+do not go there|do not go there|не ходи там||||||||||||||||||||
+I am there|I am there|аз съм там||||||||||||||||||||
+that is it|that is it|готово е||||||||||||||||||||
+I am leaving|I am leaving|тръгвам си||||||||||||||||||||
+DIY|DIY|майсторене||||||||||||||||||||
+video games|video games|видеоигри||||||||||||||||||||
+French cooking|French cooking|френска кухня||||||||||||||||||||
+rugby|rugby|ръгби||||||||||||||||||||
+basketball|basketball|баскетбол||||||||||||||||||||
+running, race|running, race|бягане, състезание||||||||||||||||||||
+gymnastics|gymnastics|гимнастика||||||||||||||||||||
+pétanque|pétanque|петанк||||||||||||||||||||
+comic|comic|комикс||||||||||||||||||||
+Cannes festival|Cannes festival|фестивал в Кан||||||||||||||||||||
+computer mouse|computer mouse|компютърна мишка||||||||||||||||||||
+social network|social network|социална мрежа||||||||||||||||||||
+to download|to download|да изтегля||||||||||||||||||||
+New Year's Day|New Year's Day|Нова година||||||||||||||||||||
+national day|national day|национален празник||||||||||||||||||||
+All Saints' Day|All Saints' Day|Ден на всички светии||||||||||||||||||||
+Christmas Eve dinner|Christmas Eve dinner|коледна вечеря||||||||||||||||||||
+Christmas tree|Christmas tree|коледна елха||||||||||||||||||||
+wishes|wishes|пожелания||||||||||||||||||||
+merry Christmas|merry Christmas|весела Коледа||||||||||||||||||||
+happy new year|happy new year|честита нова година||||||||||||||||||||
+Candlemas|Candlemas|Сретение||||||||||||||||||||
+music day|music day|Ден на музиката||||||||||||||||||||
+Epiphany|Epiphany|Богоявление||||||||||||||||||||
+kings' cake|kings' cake|пирог на тримата крале||||||||||||||||||||
+lily of the valley|lily of the valley|момина сълза||||||||||||||||||||
+April fool|April fool|априлска шега||||||||||||||||||||
+Mother's Day|Mother's Day|Ден на майката||||||||||||||||||||
+Father's Day|Father's Day|Ден на бащата||||||||||||||||||||
+fair|fair|панаир||||||||||||||||||||
+funfair|funfair|увеселителен парк||||||||||||||||||||
+cent|cent|цент||||||||||||||||||||
+free of charge|free of charge|безплатно||||||||||||||||||||
+to save|to save|да спестя||||||||||||||||||||
+to spend|to spend|да похарча||||||||||||||||||||
+to borrow|to borrow|да взема назаем||||||||||||||||||||
+letter|letter|писмо||||||||||||||||||||
+hello (phone)|hello (phone)|ало||||||||||||||||||||
+to call back|to call back|да се обадя отново||||||||||||||||||||
+to leave a message|to leave a message|да оставя съобщение||||||||||||||||||||
+letterbox|letterbox|пощенска кутия||||||||||||||||||||
+to send|to send|да изпратя||||||||||||||||||||
+to receive|to receive|да получа||||||||||||||||||||
+Belgium|Belgium|Белгия||||||||||||||||||||
+Switzerland|Switzerland|Швейцария||||||||||||||||||||
+Morocco|Morocco|Мароко||||||||||||||||||||
+United States|United States|Съединените щати||||||||||||||||||||
+French as a foreign language|French as a foreign language|френски като чужд език||||||||||||||||||||
+Bulgarian|Bulgarian|български||||||||||||||||||||
+to speak fluently|to speak fluently|да говоря свободно||||||||||||||||||||
+translation|translation|превод||||||||||||||||||||
+a lot of|a lot of|много||||||||||||||||||||
+little, few|little, few|малко||||||||||||||||||||
+some, a few|some, a few|няколко||||||||||||||||||||
+all (masculine)|all (masculine)|всички (мъжки род)||||||||||||||||||||
+all (feminine)|all (feminine)|всички (женски род)||||||||||||||||||||
+a bit of|a bit of|малко от||||||||||||||||||||
+no, not any|no, not any|никакъв||||||||||||||||||||
+mainland France|mainland France|континентална Франция||||||||||||||||||||
+Paris|Paris|Париж||||||||||||||||||||
+Marseille|Marseille|Марсилия||||||||||||||||||||
+Lyon|Lyon|Лион||||||||||||||||||||
+Brittany|Brittany|Бретан||||||||||||||||||||
+Provence|Provence|Прованс||||||||||||||||||||
+Corsica|Corsica|Корсика||||||||||||||||||||
+Eiffel Tower|Eiffel Tower|Айфеловата кула||||||||||||||||||||
+the Seine|the Seine|Сена||||||||||||||||||||
+the Loire|the Loire|Лоара||||||||||||||||||||
+French-speaking world|French-speaking world|франкофонският свят||||||||||||||||||||
+French Academy|French Academy|Френската академия||||||||||||||||||||
+French anthem|French anthem|френският химн||||||||||||||||||||
+Liberty, Equality, Fraternity|Liberty, Equality, Fraternity|Свобода, равенство, братство||||||||||||||||||||

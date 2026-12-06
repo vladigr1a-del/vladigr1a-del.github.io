@@ -12,6 +12,7 @@ import { ext as ext_vi } from '../ext/vi.js';
 import { enc as enc_vi } from '../enc/vi.js';
 import { bgc as bgc_vi } from '../bgc/vi.js';
 import { esc as esc_vi } from '../esc/vi.js';
+import { frc as frc_vi } from '../frc/vi.js';
 import { jac as jac_vi } from '../jac/vi.js';
 import { withExtras } from './util.js';
 const P = withExtras(vi, [a2_vi, a2b_vi, b_vi, a1x_vi, a2c_vi, b1c_vi, b2c_vi, tst_vi, m3_vi]);
@@ -20,4 +21,5 @@ Object.assign(P.path, enc_vi.path); Object.assign(P.words, enc_vi.words); Object
 Object.assign(P.path, bgc_vi.path); Object.assign(P.words, bgc_vi.words); Object.assign(P.tests, bgc_vi.s || {});
 Object.assign(P.path, jac_vi.path); Object.assign(P.words, jac_vi.words); Object.assign(P.tests, jac_vi.s || {});
 Object.assign(P.path, esc_vi.path); Object.assign(P.words, esc_vi.words); Object.assign(P.tests, esc_vi.s || {});
+Object.assign(P.path, frc_vi.path); Object.assign(P.words, frc_vi.words); Object.assign(P.tests, frc_vi.s || {});
 export default P;

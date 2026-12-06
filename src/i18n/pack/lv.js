@@ -12,6 +12,7 @@ import { ext as ext_lv } from '../ext/lv.js';
 import { enc as enc_lv } from '../enc/lv.js';
 import { bgc as bgc_lv } from '../bgc/lv.js';
 import { esc as esc_lv } from '../esc/lv.js';
+import { frc as frc_lv } from '../frc/lv.js';
 import { jac as jac_lv } from '../jac/lv.js';
 import { withExtras } from './util.js';
 const P = withExtras(lv, [a2_lv, a2b_lv, b_lv, a1x_lv, a2c_lv, b1c_lv, b2c_lv, tst_lv, m3_lv]);
@@ -20,4 +21,5 @@ Object.assign(P.path, enc_lv.path); Object.assign(P.words, enc_lv.words); Object
 Object.assign(P.path, bgc_lv.path); Object.assign(P.words, bgc_lv.words); Object.assign(P.tests, bgc_lv.s || {});
 Object.assign(P.path, jac_lv.path); Object.assign(P.words, jac_lv.words); Object.assign(P.tests, jac_lv.s || {});
 Object.assign(P.path, esc_lv.path); Object.assign(P.words, esc_lv.words); Object.assign(P.tests, esc_lv.s || {});
+Object.assign(P.path, frc_lv.path); Object.assign(P.words, frc_lv.words); Object.assign(P.tests, frc_lv.s || {});
 export default P;

@@ -3,6 +3,7 @@ import { ext as ext_ro } from '../ext/ro.js';
 import { enc as enc_ro } from '../enc/ro.js';
 import { bgc as bgc_ro } from '../bgc/ro.js';
 import { esc as esc_ro } from '../esc/ro.js';
+import { frc as frc_ro } from '../frc/ro.js';
 import { jac as jac_ro } from '../jac/ro.js';
 import { withExtras } from './util.js';
 const P = ro;
@@ -11,4 +12,5 @@ Object.assign(P.path, enc_ro.path); Object.assign(P.words, enc_ro.words); Object
 Object.assign(P.path, bgc_ro.path); Object.assign(P.words, bgc_ro.words); Object.assign(P.tests, bgc_ro.s || {});
 Object.assign(P.path, jac_ro.path); Object.assign(P.words, jac_ro.words); Object.assign(P.tests, jac_ro.s || {});
 Object.assign(P.path, esc_ro.path); Object.assign(P.words, esc_ro.words); Object.assign(P.tests, esc_ro.s || {});
+Object.assign(P.path, frc_ro.path); Object.assign(P.words, frc_ro.words); Object.assign(P.tests, frc_ro.s || {});
 export default P;

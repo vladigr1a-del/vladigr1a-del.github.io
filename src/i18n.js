@@ -30,6 +30,7 @@ function applyUi(l) {
   if (BGUI[l]) Object.assign(P.ui, { qHowSayBg: BGUI[l].q, whoLearnsBg: BGUI[l].who, trialNoteBg: BGUI[l].note });
   if (JAUI[l]) Object.assign(P.ui, { qHowSayJa: JAUI[l].q, whoLearnsJa: JAUI[l].who, trialNoteJa: JAUI[l].note });
   if (ESUI[l]) Object.assign(P.ui, { qHowSayEs: ESUI[l].q, whoLearnsEs: ESUI[l].who, trialNoteEs: ESUI[l].note });
+  if (FRUI[l]) Object.assign(P.ui, { qHowSayFr: FRUI[l].q, whoLearnsFr: FRUI[l].who, trialNoteFr: FRUI[l].note });
 }
 export const SUPPORTED = ["bg","en","ru","ur","ps","prs","hi","vi","lv","lt","pl","es","pt","ro","tr","ar","zh","ja","uk","fr","bn","fi"];
 // Тексти за курса по японски във всички езици на интерфейса.
@@ -82,11 +83,36 @@ const ESUI = {
   fr: {"name": "Espagnol", "q": "Comment dit-on « {tr} » en espagnol ?", "who": "Qui va apprendre l’espagnol ? Vous pourrez le changer plus tard.", "note": "Ceci est une version d’essai. Les textes espagnols n’ont pas encore été vérifiés par un enseignant. La progression est enregistrée uniquement sur cet appareil."},
   bn: {"name": "স্প্যানিশ", "q": "“{tr}” স্প্যানিশ ভাষায় কীভাবে বলে?", "who": "কে স্প্যানিশ শিখবে? আপনি পরে এটি বদলাতে পারবেন।", "note": "এটি পরীক্ষামূলক সংস্করণ। স্প্যানিশ লেখাগুলো এখনও কোনো শিক্ষক যাচাই করেননি। অগ্রগতি শুধু এই ডিভাইসে সংরক্ষিত থাকে।"},
 };
+// Тексти за курса по френски във всички езици на интерфейса.
+const FRUI = {
+  ja: {"name": "フランス語", "q": "「{tr}」はフランス語で何と言いますか？", "who": "誰がフランス語を学びますか？あとで変更できます。", "note": "これは試用版です。フランス語の文章はまだ先生に確認されていません。進み具合はこの端末にのみ保存されます。"},
+  bg: {"name": "Френски", "q": "Как се казва „{tr}“ на френски?", "who": "Кой ще учи френски? Можеш да го смениш по-късно.", "note": "Това е пробна версия. Френските текстове още не са проверени от учител. Напредъкът се пази само на това устройство."},
+  en: {"name": "French", "q": "How do you say “{tr}” in French?", "who": "Who will be learning French? You can change this later.", "note": "This is a trial version. The French texts have not been checked by a teacher yet. Progress is kept only on this device."},
+  ru: {"name": "Французский", "q": "Как будет «{tr}» по-французски?", "who": "Кто будет учить французский? Это можно изменить позже.", "note": "Это пробная версия. Французские тексты ещё не проверены учителем. Прогресс хранится только на этом устройстве."},
+  uk: {"name": "Французька", "q": "Як буде «{tr}» французькою?", "who": "Хто вивчатиме французьку? Це можна змінити пізніше.", "note": "Це пробна версія. Французькі тексти ще не перевірені вчителем. Прогрес зберігається лише на цьому пристрої."},
+  fi: {"name": "Ranska", "q": "Miten sanotaan ”{tr}” ranskaksi?", "who": "Kuka opiskelee ranskaa? Voit vaihtaa tämän myöhemmin.", "note": "Tämä on kokeiluversio. Opettaja ei ole vielä tarkistanut ranskankielisiä tekstejä. Edistyminen tallentuu vain tälle laitteelle."},
+  ur: {"name": "فرانسیسی", "q": "«{tr}» کو فرانسیسی میں کیسے کہتے ہیں؟", "who": "فرانسیسی کون سیکھے گا؟ آپ اسے بعد میں بدل سکتے ہیں۔", "note": "یہ آزمائشی ورژن ہے۔ فرانسیسی متن کو ابھی کسی استاد نے نہیں جانچا۔ پیش رفت صرف اسی آلے پر محفوظ رہتی ہے۔"},
+  ps: {"name": "فرانسوي", "q": "«{tr}» په فرانسوي کې څنګه وايي؟", "who": "فرانسوي څوک زده کوي؟ تاسو کولی شئ وروسته یې بدل کړئ.", "note": "دا آزموینه نسخه ده. فرانسوي متنونه تر اوسه د ښوونکي له خوا نه دي کتل شوي. پرمختګ یوازې پر همدې وسیله ساتل کیږي."},
+  prs: {"name": "فرانسوی", "q": "«{tr}» به فرانسوی چه می‌شود؟", "who": "چه کسی فرانسوی یاد می‌گیرد؟ بعداً می‌توانید آن را تغییر دهید.", "note": "این نسخهٔ آزمایشی است. متن‌های فرانسوی هنوز توسط معلم بررسی نشده‌اند. پیشرفت فقط روی همین دستگاه ذخیره می‌شود."},
+  hi: {"name": "फ़्रेंच", "q": "«{tr}» को फ़्रेंच में कैसे कहते हैं?", "who": "फ़्रेंच कौन सीखेगा? आप इसे बाद में बदल सकते हैं।", "note": "यह परीक्षण संस्करण है। फ़्रेंच पाठ अभी किसी शिक्षक ने जाँचे नहीं हैं। प्रगति केवल इसी डिवाइस पर रहती है।"},
+  vi: {"name": "Tiếng Pháp", "q": "“{tr}” nói thế nào bằng tiếng Pháp?", "who": "Ai sẽ học tiếng Pháp? Bạn có thể đổi lại sau.", "note": "Đây là bản dùng thử. Các văn bản tiếng Pháp chưa được giáo viên kiểm tra. Tiến độ chỉ được lưu trên thiết bị này."},
+  lv: {"name": "Franču valoda", "q": "Kā franču valodā sakāms “{tr}”?", "who": "Kas mācīsies franču valodu? To var mainīt vēlāk.", "note": "Šī ir izmēģinājuma versija. Franču tekstus skolotājs vēl nav pārbaudījis. Progress tiek saglabāts tikai šajā ierīcē."},
+  lt: {"name": "Prancūzų kalba", "q": "Kaip prancūziškai pasakyti „{tr}“?", "who": "Kas mokysis prancūzų kalbos? Tai galima pakeisti vėliau.", "note": "Tai bandomoji versija. Prancūziškų tekstų mokytojas dar nepatikrino. Pažanga saugoma tik šiame įrenginyje."},
+  pl: {"name": "Francuski", "q": "Jak powiedzieć „{tr}” po francusku?", "who": "Kto będzie się uczyć francuskiego? Możesz to zmienić później.", "note": "To wersja próbna. Teksty francuskie nie zostały jeszcze sprawdzone przez nauczyciela. Postępy są zapisywane tylko na tym urządzeniu."},
+  es: {"name": "Francés", "q": "¿Cómo se dice «{tr}» en francés?", "who": "¿Quién va a aprender francés? Puedes cambiarlo más tarde.", "note": "Esta es una versión de prueba. Los textos en francés aún no los ha revisado un profesor. El progreso se guarda solo en este dispositivo."},
+  pt: {"name": "Francês", "q": "Como se diz «{tr}» em francês?", "who": "Quem vai aprender francês? Você pode mudar isso depois.", "note": "Esta é uma versão de teste. Os textos em francês ainda não foram revisados por um professor. O progresso é guardado apenas neste dispositivo."},
+  ro: {"name": "Franceză", "q": "Cum se spune „{tr}” în franceză?", "who": "Cine va învăța franceza? Poți schimba mai târziu.", "note": "Aceasta este o versiune de probă. Textele în franceză nu au fost încă verificate de un profesor. Progresul este păstrat doar pe acest dispozitiv."},
+  tr: {"name": "Fransızca", "q": "“{tr}” Fransızcada nasıl denir?", "who": "Fransızca’yı kim öğrenecek? Bunu sonra değiştirebilirsiniz.", "note": "Bu bir deneme sürümüdür. Fransızca metinler henüz bir öğretmen tarafından kontrol edilmedi. İlerleme yalnızca bu cihazda saklanır."},
+  ar: {"name": "الفرنسية", "q": "كيف تقول «{tr}» بالفرنسية؟", "who": "من سيتعلم الفرنسية؟ يمكنك تغيير ذلك لاحقًا.", "note": "هذه نسخة تجريبية. لم يراجع معلم النصوص الفرنسية بعد. يُحفظ التقدّم على هذا الجهاز فقط."},
+  zh: {"name": "法语", "q": "“{tr}”用法语怎么说？", "who": "谁来学法语？以后可以更改。", "note": "这是试用版。法语文本尚未经过老师检查。学习进度仅保存在此设备上。"},
+  fr: {"name": "Français", "q": "Comment dit-on « {tr} » en français ?", "who": "Qui va apprendre le français ? Vous pourrez le changer plus tard.", "note": "Ceci est une version d’essai. Les textes français n’ont pas encore été vérifiés par un enseignant. La progression est enregistrée uniquement sur cet appareil."},
+  bn: {"name": "ফরাসি", "q": "“{tr}” ফরাসি ভাষায় কীভাবে বলে?", "who": "কে ফরাসি শিখবে? আপনি পরে এটি বদলাতে পারবেন।", "note": "এটি পরীক্ষামূলক সংস্করণ। ফরাসি লেখাগুলো এখনও কোনো শিক্ষক যাচাই করেননি। অগ্রগতি শুধু এই ডিভাইসে সংরক্ষিত থাকে।"},
+};
 
 
 // Как се казва „английски“ на всеки език (за заглавието на курса).
 const EN_NAME = { bg: 'Английски', ru: 'Английский', ur: 'انگریزی', ps: 'انګلیسي', prs: 'انگلیسی', hi: 'अंग्रेज़ी', vi: 'Tiếng Anh', lv: 'Angļu valoda', lt: 'Anglų kalba', pl: 'Angielski', es: 'Inglés', pt: 'Inglês', ro: 'Engleză', tr: 'İngilizce', ar: 'الإنجليزية', zh: '英语', ja: '英語', en: 'English', uk: 'Англійська', fi: 'Englanti', fr: 'Anglais', bn: 'ইংরেজি' };
-export function courseTitle(course, level) { return (course === 'en' ? EN_NAME[current] || EN_NAME.en : course === 'bg' ? (BGUI[current] || BGUI.en).name : course === 'ja' ? (JAUI[current] || JAUI.en).name : course === 'es' ? (ESUI[current] || ESUI.en).name : '') + ', ' + level; }
+export function courseTitle(course, level) { return (course === 'en' ? EN_NAME[current] || EN_NAME.en : course === 'bg' ? (BGUI[current] || BGUI.en).name : course === 'ja' ? (JAUI[current] || JAUI.en).name : course === 'es' ? (ESUI[current] || ESUI.en).name : course === 'fr' ? (FRUI[current] || FRUI.en).name : '') + ', ' + level; }
 
 // Име на езика на самия език; посока на писане; код за html lang.
 // Латинско (английско) име – показва се до името на езика само за езиците, които не се пишат с латиница.

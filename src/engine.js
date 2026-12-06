@@ -58,8 +58,8 @@ export function resetAll() {
 
 export function setAge(age) { state.age = age; save(); }
 export function setLangPref(lang) { state.lang = lang; save(); }
-export function getCourse() { return ['en', 'bg', 'ja', 'es'].includes(state.course) ? state.course : 'fi'; }
-export function setCourse(c) { state.course = ['en', 'bg', 'ja', 'es'].includes(c) ? c : 'fi'; save(); }
+export function getCourse() { return ['en', 'bg', 'ja', 'es', 'fr'].includes(state.course) ? state.course : 'fi'; }
+export function setCourse(c) { state.course = ['en', 'bg', 'ja', 'es', 'fr'].includes(c) ? c : 'fi'; save(); }
 
 export function today() {
   const d = new Date();
@@ -121,6 +121,12 @@ function buildWords() {
         const [kj, kn0] = raw.split('|'); const kn = kn0 && kn0 !== kj ? kn0 : undefined;
         const rom = /^ja[12]_/.test(gid) ? ' · ' + toRomaji(kn || kj) : '';
         out.push({ id: gid + ':' + raw, group: gid, fi: (kn ? kj + '（' + kn + '）' : kj) + rom, say: kn || kj, alt: kn ? [kj, kn] : [kj], tr: wordMeaning(gid, idx) });
+        return;
+      }
+      if (course === 'fr') {
+        // френска дума: със или без член/предлог; микрофонът приема и двата вида
+        const bare = raw.replace(/^((le|la|les|un|une|des|du|de la)\s+|l'|de l')/i, '');
+        out.push({ id: gid + ':' + raw, group: gid, fi: raw, say: raw, alt: bare && bare !== raw ? [raw, bare] : [raw], tr: wordMeaning(gid, idx) });
         return;
       }
       if (course === 'es') {
