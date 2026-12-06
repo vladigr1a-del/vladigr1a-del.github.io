@@ -16,7 +16,7 @@ import { jac as jac_ru } from '../jac/ru.js';
 import { withExtras } from './util.js';
 const P = withExtras(ru, [a2_ru, a2b_ru, b_ru, a1x_ru, a2c_ru, b1c_ru, b2c_ru, tst_ru, m3_ru]);
 Object.assign(P.path, ext_ru.path); Object.assign(P.words, ext_ru.words);
-Object.assign(P.path, enc_ru.path); Object.assign(P.words, enc_ru.words);
+Object.assign(P.path, enc_ru.path); Object.assign(P.words, enc_ru.words); Object.assign(P.tests, enc_ru.s || {});
 Object.assign(P.path, bgc_ru.path); Object.assign(P.words, bgc_ru.words);
 Object.assign(P.path, jac_ru.path); Object.assign(P.words, jac_ru.words);
 Object.assign(P.path, esc_ru.path); Object.assign(P.words, esc_ru.words); Object.assign(P.tests, esc_ru.s || {});

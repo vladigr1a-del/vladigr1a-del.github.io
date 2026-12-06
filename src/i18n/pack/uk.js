@@ -16,7 +16,7 @@ import { jac as jac_uk } from '../jac/uk.js';
 import { withExtras } from './util.js';
 const P = withExtras(uk, [a2_uk, a2b_uk, b_uk, a1x_uk, a2c_uk, b1c_uk, b2c_uk, tst_uk, m3_uk]);
 Object.assign(P.path, ext_uk.path); Object.assign(P.words, ext_uk.words);
-Object.assign(P.path, enc_uk.path); Object.assign(P.words, enc_uk.words);
+Object.assign(P.path, enc_uk.path); Object.assign(P.words, enc_uk.words); Object.assign(P.tests, enc_uk.s || {});
 Object.assign(P.path, bgc_uk.path); Object.assign(P.words, bgc_uk.words);
 Object.assign(P.path, jac_uk.path); Object.assign(P.words, jac_uk.words);
 Object.assign(P.path, esc_uk.path); Object.assign(P.words, esc_uk.words); Object.assign(P.tests, esc_uk.s || {});

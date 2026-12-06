@@ -16,7 +16,7 @@ import { jac as jac_pl } from '../jac/pl.js';
 import { withExtras } from './util.js';
 const P = withExtras(pl, [a2_pl, a2b_pl, b_pl, a1x_pl, a2c_pl, b1c_pl, b2c_pl, tst_pl, m3_pl]);
 Object.assign(P.path, ext_pl.path); Object.assign(P.words, ext_pl.words);
-Object.assign(P.path, enc_pl.path); Object.assign(P.words, enc_pl.words);
+Object.assign(P.path, enc_pl.path); Object.assign(P.words, enc_pl.words); Object.assign(P.tests, enc_pl.s || {});
 Object.assign(P.path, bgc_pl.path); Object.assign(P.words, bgc_pl.words);
 Object.assign(P.path, jac_pl.path); Object.assign(P.words, jac_pl.words);
 Object.assign(P.path, esc_pl.path); Object.assign(P.words, esc_pl.words); Object.assign(P.tests, esc_pl.s || {});

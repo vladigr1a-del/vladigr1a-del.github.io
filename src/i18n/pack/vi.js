@@ -16,7 +16,7 @@ import { jac as jac_vi } from '../jac/vi.js';
 import { withExtras } from './util.js';
 const P = withExtras(vi, [a2_vi, a2b_vi, b_vi, a1x_vi, a2c_vi, b1c_vi, b2c_vi, tst_vi, m3_vi]);
 Object.assign(P.path, ext_vi.path); Object.assign(P.words, ext_vi.words);
-Object.assign(P.path, enc_vi.path); Object.assign(P.words, enc_vi.words);
+Object.assign(P.path, enc_vi.path); Object.assign(P.words, enc_vi.words); Object.assign(P.tests, enc_vi.s || {});
 Object.assign(P.path, bgc_vi.path); Object.assign(P.words, bgc_vi.words);
 Object.assign(P.path, jac_vi.path); Object.assign(P.words, jac_vi.words);
 Object.assign(P.path, esc_vi.path); Object.assign(P.words, esc_vi.words); Object.assign(P.tests, esc_vi.s || {});

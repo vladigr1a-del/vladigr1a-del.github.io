@@ -28,7 +28,7 @@ for (const locale of ['bg-BG', 'ru-RU', 'ar-SA', 'zh-CN', 'ps-AF', 'uk-UA', 'fr-
     ok(`${locale}: началният екран няма бутони за смяна на курс`, sw === 0);
     await page.evaluate(() => { window.__app.E.setCourse('en'); window.__app.home(); });
     const info = await page.evaluate(() => {
-      const items = [...document.querySelectorAll('#app .item')];
+      const items = [...document.querySelectorAll('#app .item:not([data-test])')];
       return { n: items.length, first: items[0]?.innerText || '', course: window.__app.E.getCourse(), lang: document.querySelector('#app [lang="en"]') ? 1 : 0 };
     });
     ok(`${locale}: курсът е английски`, info.course === 'en');

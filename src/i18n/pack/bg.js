@@ -15,7 +15,7 @@ import { jac as jac_bg } from '../jac/bg.js';
 import { withExtras } from './util.js';
 const P = withExtras(bg, [a2_bg, a2b_bg, b_bg, a1x_bg, a2c_bg, b1c_bg, b2c_bg, tst_bg, m3_bg]);
 Object.assign(P.path, ext_bg.path); Object.assign(P.words, ext_bg.words);
-Object.assign(P.path, enc_bg.path); Object.assign(P.words, enc_bg.words);
+Object.assign(P.path, enc_bg.path); Object.assign(P.words, enc_bg.words); Object.assign(P.tests, enc_bg.s || {});
 Object.assign(P.path, jac_bg.path); Object.assign(P.words, jac_bg.words);
 Object.assign(P.path, esc_bg.path); Object.assign(P.words, esc_bg.words); Object.assign(P.tests, esc_bg.s || {});
 export default P;
