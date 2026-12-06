@@ -1,0 +1,90 @@
+ductility||пластичност|пластичность|لچک|لچکداري|چکش‌خواری|तन्यता|Tính dẻo|Plastiskums|Plastiškumas|Ciągliwość||Ductilidade|Ductilitate|Süneklik|ليونة|延展性|Taipuisuus|Пластичність|Ductilité|নমনীয়তা|延性
+malleability||ковкост|ковкость|قابلیت طرق|د کوټلو وړتیا|چکش‌پذیری|आघातवर्ध्यता|Tính dễ uốn|Kaldināmība|Kalumas|Kowalność||Maleabilidade|Maleabilitate|Dövülebilirlik|قابلية الطرق|可锻性|Muokattavuus|Ковкість|Malléabilité|ঘাতসহতা|展性
+laxity||отпуснатост|вялость, слабость|ڈھیلاپن|سستي|سستی|ढिलाई|Sự lỏng lẻo|Vājums|Laisvumas|Rozluźnienie||Frouxidão|Laxitate|Gevşeklik|رخاوة|松弛|Veltostuminen|Млявість|Laxité|শিথিলতা|緩み
+robustness||здравина|крепость|مضبوطی|پیاوړتیا|استحکام|मज़बूती|Sự vững chắc|Izturība|Tvirtumas|Wytrzymałość||Robustez|Robustețe|Sağlamlık|متانة|坚固|Vahvuus|Міцність|Robustesse|দৃঢ়তা|頑丈さ
+lax||отпуснат|вялый|ڈھیلا|سست|شل|ढीला|Lỏng lẻo|Vaļīgs|Laisvas|Zwiotczały||Laxo|Lax|Gevşek|رخو|松弛的|Veltto|Млявий|Lâche|শিথিল|緩んだ
+firm (tight)||стегнат|упругий|کسا ہوا|ټینګ|سفت|कसा हुआ|Săn chắc|Stingrs|Standus|Jędrny||Firme|Ferm|Sıkı|مشدود|紧实的|Kiinteä|Пружний|Ferme|টানটান|引き締まった
+openwork||ажурен|ажурный|جالی دار|جالۍ دول|توری‌دار|जालीदार|Thêu ren|Caurspīdīgs izšuvums|Ažūrinis|Ażurowy||Rendilhado|Dantelat|Dantel işi|مخرّم|镂空的|Reikäkuvioinen|Ажурний|Ajouré|জালিকাটা|透かし編みの
+soft and weak||мек и слаб|мягкий и вялый|نرم اور کمزور|نرم او کمزوری|نرم و سست|कोमल और कमज़ोर|Mềm yếu|Mīksts un vārgs|Minkštas ir silpnas|Miękki i słaby||Mole|Moale și slab|Yumuşak ve zayıf|ليّن وضعيف|软弱的|Pehmeä ja heikko|М'який і слабкий|Mollasson|নরম ও দুর্বল|柔くて弱い
+stony||каменен|каменный|پتھریلا|ډبرین|سنگی|पथरीला|Như đá|Akmeņains|Akmeninis|Kamienny||Pétreo|Pietros|Taş gibi|حجري|石质的|Kivinen|Кам'яний|Pierreux|পাথুরে|石のような
+iron-like||железен|железный|لوہے جیسا|اوسپنیز|آهنین|लौह जैसा|Như sắt|Dzelzs|Geležinis|Żelazny||Férreo|De fier|Demir gibi|حديدي|铁一般的|Rautainen|Залізний|De fer|লোহার মতো|鉄のような
+to liquefy||втечнявам се|разжижаться|پگھلنا|مایع کېدل|مایع شدن|द्रवित होना|Hóa lỏng|Sašķidrināties|Skystėti|Skraplać się||Liquefazer-se|A se lichefia|Sıvılaşmak|يتسيّل|液化|Nesteytyä|Розріджуватися|Se liquéfier|তরল হওয়া|液化する
+to solidify||втвърдявам се|затвердевать|ٹھوس بننا|کلک کېدل|جامد شدن|ठोस बनना|Đông đặc|Sacietēt|Kietėti|Zestalać się||Solidificar-se|A se solidifica|Katılaşmak|يتصلّب|凝固|Jähmettyä|Тверднути|Se solidifier|কঠিন হওয়া|固まる
+to snap||трошавам се, чупя се|ломаться|ٹوٹنا|ماتېدل|شکستن|टूट जाना|Gãy|Salūzt|Lūžti|Pękać||Quebrar-se|A se rupe|Kırılmak|ينكسر|折断|Katketa|Ламатися|Se briser|ভেঙে যাওয়া|折れる
+viscosity||вискозитет|вязкость|لزوجت|چسپناکي|گرانروی|श्यानता|Độ nhớt|Viskozitāte|Klampumas|Lepkość||Viscosidade|Vâscozitate|Viskozite|لزوجة|黏度|Viskositeetti|В'язкість|Viscosité|সান্দ্রতা|粘度
+adherence||сцепление|сцепление|چپکنا|نښلېدل|چسبندگی|आसंजन|Độ bám dính|Saķere|Sukibimas|Przyczepność||Aderência|Aderență|Yapışma|التصاق|附着力|Tarttuvuus|Зчеплення|Adhérence|আসঞ্জন|付着
+limp (straight hair)||прави и отпуснати (коса)|прямые вялые (о волосах)|سیدھے بے جان (بال)|سیده سست (ویښتان)|صاف و بی‌حالت (مو)|सीधे और बेजान (बाल)|Thẳng và rũ (tóc)|Gludi un nekupli (mati)|Tiesūs, nevaizdūs (plaukai)|Proste i oklapnięte (włosy)||Liso (cabelo)|Moale și drept (păr)|Düz ve cansız (saç)|أملس مترهّل (شعر)|直而软的(头发)|Suora ja velton (hiukset)|Прямий і млявий (волосся)|Raides et plats (cheveux)|সোজা ও নিস্তেজ (চুল)|まっすぐで張りのない(髪)
+frizzy||къдрав|курчавый|گھنگھریالا|ګونډ|فرفری|घुंघराला|Xoăn tít|Cirtains|Garbanotas|Kręcony||Crespo|Creț|Kıvırcık|مجعّد|卷曲的|Kähäräinen|Кучерявий|Crépu|কোঁকড়ানো|縮れた
+bristling||настръхнал|вставший дыбом|کھڑا ہوا|ولاړ|سیخ‌شده|खड़ा हुआ|Dựng đứng|Sazelts|Atsistojęs|Nastroszony||Eriçado|Zbârlit|Diken diken|منتصب|竖起的|Pörrössä oleva|Наїжачений|Hérissé|খাড়া হয়ে ওঠা|逆立った
+grooved||набразден|рифлёный|دھاری دار|کرښه لرونکی|شیاردار|खांचेदार|Có rãnh|Rievots|Grioveliuotas|Żłobkowany||Estriado|Striat|Oluklu|مخدّد|有槽的|Uurrettu|Рифлений|Strié|খাঁজকাটা|溝のある
+withered||прегоряла, повехнала|увядший|مرجھایا ہوا|وچ|پژمرده|मुरझाया हुआ|Héo úa|Novītis|Nuvytęs|Zwiędły||Murcho|Ofilit|Solmuş|ذابل|枯萎的|Nuutunut|Зів'ялий|Fané|শুকনো|しおれた
+granulated||на зърна|зернистый|دانے دار|دانه ډولي|دانه‌دار|दानेदार|Dạng hạt|Granulēts|Granuliuotas|Granulowany||Granulado|Granulat|Granül|محبّب|颗粒状的|Rakeinen|Зернистий|Granulé|দানাদার|粒状の
+viscous||вискозен|вязкий|لیس دار|چسپناک|چسبناک|चिपचिपा|Nhớt|Viskozs|Klampus|Lepki||Viscoso|Vâscos|Viskoz|لزج|黏稠的|Viskoosi|В'язкий|Visqueux|সান্দ্র|粘性のある
+to feel by touch||опипвам|ощупывать|ٹٹولنا|لمس کول|لمس کردن|टटोलना|Sờ nắn|Aptaustīt|Čiupinėti|Obmacywać||Palpar|A pipăi|Yoklamak|يتحسّس|触摸|Tunnustella|Обмацувати|Palper|হাতড়ানো|触って確かめる
+coating||покритие|покрытие|پرت|پوښ|پوشش|परत|Lớp phủ|Pārklājums|Danga|Powłoka||Revestimento|Acoperire|Kaplama|طلاء|涂层|Pinnoite|Покриття|Revêtement|প্রলেপ|コーティング
+wrapper||опаковка|обёртка|لپیٹنے والا کاغذ|پوښ|بسته‌بندی|आवरण|Giấy gói|Iesaiņojums|Įvyniojimas|Opakowanie||Embrulho|Ambalaj|Sargı|غلاف|包装纸|Kääre|Обгортка|Emballage|মোড়ক|包み紙
+inlay||инкрустация|инкрустация|جڑاؤ کام|جوړ پوښ|منبت‌کاری|जड़ाई|Khảm|Inkrustācija|Inkrustacija|Inkrustacja||Incrustação|Încrustație|Kakma|تطعيم|镶嵌|Upotus|Інкрустація|Incrustation|খোদাই-জড়াই|象嵌
+nickel-plated||никелиран|никелированный|نکل چڑھا|نکل پوښلی|نیکل‌اندود|निकल चढ़ा|Mạ niken|Niķelēts|Nikeliuotas|Niklowany||Niquelado|Nichelat|Nikel kaplı|مطلي بالنيكل|镀镍的|Nikkelöity|Нікельований|Nickelé|নিকেল-করা|ニッケルメッキの
+lacquered||лакиран|лакированный|وارنش شدہ|لاک شوی|لاک‌خورده|लाख चढ़ा|Sơn mài|Lakots|Lakuotas|Lakierowany||Lacado|Lăcuit|Cilalı|مطلي بالورنيش|上漆的|Lakattu|Лакований|Laqué|বার্নিশ করা|漆塗りの
+to pack||пакетирам|упаковывать|پیک کرنا|بسته کول|بسته‌بندی کردن|पैक करना|Đóng gói|Iesaiņot|Pakuoti|Pakować||Embalar|A ambala|Paketlemek|يغلّف|包装|Pakata|Пакувати|Emballer|মোড়কে ভরা|梱包する
+vapour||пара|пар|بھاپ|بخار|بخار|भाप|Hơi nước|Tvaiks|Garai|Para||Vapor|Abur|Buhar|بخار|蒸汽|Höyry|Пара|Vapeur|বাষ্প|蒸気
+aridity||сухота|засушливость|بنجر پن|وچوالی|خشکی|शुष्कता|Sự khô cằn|Sausums|Sausringumas|Suchość||Aridez|Ariditate|Kuraklık|جفاف|干旱|Kuivuus|Посушливість|Aridité|শুষ্কতা|乾燥
+dryness||сухота|сухость|خشکی|وچوالی|خشکی|सूखापन|Sự khô|Sausums|Sausumas|Suchość||Secura|Uscăciune|Kuruluk|جفاف|干燥|Kuivuus|Сухість|Sécheresse|শুকনোভাব|乾燥
+dripping||капене|капанье|ٹپکنا|څڅېدل|چکه‌چکه|टपकना|Sự nhỏ giọt|Pilēšana|Lašėjimas|Kapanie||Gotejamento|Picurare|Damlama|تنقيط|滴水|Tippuminen|Крапання|Goutte-à-goutte|ফোঁটা পড়া|滴り
+splash (drops)||пръски|брызги|چھینٹے|څاڅکي|پاشیدن قطره|छींटे|Vết bắn tóe|Šļakatas|Purslai|Bryzgi||Respingo|Stropi|Sıçrama|رذاذ|飞溅|Roiske|Бризки|Éclaboussure|ছিটা|はね
+drain (outlet)||отходна тръба|водосток|نکاس|د اوبو وتنه|زهکش|निकासी|Cống thoát|Notekcaurule|Nuotekų vamzdis|Odpływ||Escoadouro|Scurgere|Gider|مصرف|排水口|Viemäri|Стік|Évacuation|নিকাশ|排水口
+watery||воднист|водянистый|پانی دار|اوبلن|آبکی|पानीदार|Có nước|Ūdeņains|Vandeningas|Wodnisty||Aquoso|Apos|Sulu|مائي|含水的|Vetinen|Водянистий|Aqueux|জলীয়|水っぽい
+flooded||наводнен|затопленный|زیر آب|اوبو لاندې|غرق‌شده|जलमग्न|Ngập nước|Appludināts|Užlietas|Zalany||Alagado|Inundat|Su altında kalmış|مغمور|被淹的|Tulvinut|Затоплений|Inondé|প্লাবিত|冠水した
+irrigated||напоен|орошаемый|سیراب|خړوب شوی|آبیاری‌شده|सिंचित|Được tưới|Apūdeņots|Drėkinamas|Nawadniany||Irrigado|Irigat|Sulanan|مروي|灌溉的|Kasteltu|Зрошуваний|Irrigué|সেচযুক্ত|灌漑された
+to spray||напръсквам|опрыскивать|چھڑکنا|پاشل|پاشیدن|छिड़कना|Phun|Apsmidzināt|Purkšti|Spryskiwać||Borrifar|A stropi|Püskürtmek|يرشّ|喷洒|Suihkuttaa|Обприскувати|Asperger|ছিটানো|吹きかける
+to spray finely||пулверизирам|распылять|پھوار کرنا|ورو پاشل|ذرات‌پاشی کردن|फुहार करना|Phun sương|Izsmidzināt|Purkšti smulkiai|Rozpylać||Pulverizar|A pulveriza|Pulverize etmek|يرذّ|雾化|Sumuttaa|Розпилювати|Pulvériser|কুয়াশার মতো ছিটানো|霧状に噴射する
+to drain||отводнявам|осушать, дренировать|نکاس کرنا|اوبه وېستل|زهکشی کردن|जल निकासी करना|Thoát nước|Drenēt|Nusausinti|Drenować||Drenar|A drena|Drene etmek|يصرّف|排水|Valuttaa|Дренувати|Drainer|জল নিষ্কাশন করা|排水する
+to bail out||изгребвам вода|вычерпывать воду|پانی نکالنا|اوبه ایستل|آب خالی کردن|पानी उलीचना|Tát nước|Izsmelt ūdeni|Išgrėbti vandenį|Wylewać wodę||Esgotar|A scoate apa|Su boşaltmak|ينزح الماء|舀水|Ammentaa|Вичерпувати воду|Écoper|জল সেঁচা|水をかき出す
+to dry out||изсушавам|высушивать|خشک کرنا|وچول|خشک کردن|सुखाना|Làm khô|Izžāvēt|Išdžiovinti|Wysuszać||Dessecar|A usca|Kurutmak|يجفّف|晾干|Kuivattaa|Висушувати|Dessécher|শুকিয়ে ফেলা|干上がらせる
+to impregnate||напоявам, импрегнирам|пропитывать|بھگو دینا|لندول|آغشته کردن|सोखाना|Thấm đẫm|Piesūcināt|Impregnuoti|Nasączać||Impregnar|A impregna|Emdirmek|يشبّع|浸透|Kyllästää|Просочувати|Imprégner|ভিজিয়ে দেওয়া|染み込ませる
+to splash about||плискам се|плескаться|چھینٹے اڑانا|چپوپل|شالاپ شلوپ کردن|छप-छप करना|Vùng vẫy nước|Plunčāties|Taškytis|Chlapać się||Chapinhar|A se bălăci|Çalkalanmak|يخوض في الماء|扑腾|Molskia|Плюскатися|Barboter|ছপছপ করা|水しぶきを上げる
+to irrigate||напоявам, поливам|орошать|سیراب کرنا|خړوبول|آبیاری کردن|सींचना|Tưới tiêu|Apūdeņot|Drėkinti|Nawadniać||Irrigar|A iriga|Sulamak|يروي|灌溉|Kastella|Зрошувати|Irriguer|সেচ দেওয়া|灌漑する
+dry-farmed||неполивен|богарный|بارانی (کاشت)|ورښتي کرنه|دیم|वर्षा-आधारित|Canh tác nhờ mưa|Sausā lauksaimniecībā|Nelaistomas|Nienawadniany||De sequeiro|Neirigat|Kuru tarım|بعلي|旱作的|Kuivaviljelty|Богарний|Cultivé en sec|বৃষ্টিনির্ভর|天水農業の
+in streams||на струи|струями|دھاروں میں|په جریانونو کې|به‌صورت جریان|धाराओं में|Thành dòng|Strūklās|Srovėmis|Strumieniami||A jorros|Șuvoaie|Çağlayarak|بغزارة|成股地|Virtoina|Струменями|À flots|ধারায়|滝のように
+in spurts||на тласъци|толчками|جھٹکوں میں|په ټکانونو|پرپر|झटकों में|Từng đợt|Šļācienos|Šuoliais|Rzutami||Aos borbotões|În șuvoaie|Fışkırarak|بتدفق متقطّع|汩汩地|Purskeina|Поштовхами|Par saccades|ঝলকে ঝলকে|どくどくと
+plush||плюш|плюш|مخمل|مخمل|مخمل|मखमली कपड़ा|Vải nhung|Plīšs|Pliušas|Plusz||Pelúcia|Pluș|Peluş|قطيفة|长毛绒|Pehmo|Плюш|Peluche|প্লাশ কাপড়|プラッシュ
+satin fabric||сатен|атлас|ساٹن|ساټن|ساتن|साटन|Vải sa tanh|Satīns|Atlasas|Atłas||Cetim|Satin|Saten kumaş|ستان|缎子|Satiini|Атлас|Satin|সাটিন|サテン生地
+raffia||рафия|рафия|رافیا|رافیا|رافیا|रैफिया|Sợi cọ raffia|Rafija|Rafija|Rafia||Ráfia|Rafie|Rafya|الرافية|酒椰纤维|Raffia|Рафія|Raphia|রাফিয়া|ラフィア
+metal sheet||ламарина|металлический лист|دھات کی چادر|فلزي پاڼه|ورقه فلزی|धातु की चादर|Tấm kim loại|Metāla loksne|Metalo lakštas|Blacha||Chapa|Tablă|Metal levha|صفيحة معدنية|金属板|Metallilevy|Металевий лист|Tôle|ধাতব পাত|金属板
+mirage||мираж|мираж|سراب|سراب|سراب|मृगतृष्णा|Ảo ảnh|Fata morgana|Miražas|Miraż||Miragem|Miraj|Serap|سراب|海市蜃楼|Kangastus|Міраж|Mirage|মরীচিকা|蜃気楼
+myopia||късогледство|близорукость|قریب کی نظر کی کمزوری|لنډ لید|نزدیک‌بینی|निकट-दृष्टि दोष|Cận thị|Tuvredzība|Trumparegystė|Krótkowzroczność||Miopia|Miopie|Miyopi|قصر النظر|近视|Likinäköisyys|Короткозорість|Myopie|হ্রস্বদৃষ্টি|近視
+astigmatism||астигматизъм|астигматизм|اسٹگمیٹزم|اسټیګماتیزم|آستیگماتیسم|दृष्टिवैषम्य|Loạn thị|Astigmātisms|Astigmatizmas|Astygmatyzm||Astigmatismo|Astigmatism|Astigmatizm|اللابؤرية|散光|Astigmatismi|Астигматизм|Astigmatisme|অ্যাস্টিগম্যাটিজম|乱視
+farsightedness||далекогледство|дальнозоркость|دور کی نظر|لیرې لید|دوربینی|दूर-दृष्टि दोष|Viễn thị|Tālredzība|Toliaregystė|Dalekowzroczność||Hipermetropia|Hipermetropie|Hipermetropi|طول النظر|远视|Kaukonäköisyys|Далекозорість|Hypermétropie|দূরদৃষ্টি|遠視
+translucent||полупрозрачен|полупрозрачный|نیم شفاف|نیمګړی روڼ|نیمه‌شفاف|पारभासी|Mờ trong|Caurspīdīgs|Pusiau permatomas|Półprzezroczysty||Translúcido|Translucid|Yarı saydam|شبه شفاف|半透明的|Läpikuultava|Напівпрозорий|Translucide|অর্ধস্বচ্ছ|半透明の
+cloudy (murky)||мътен|мутный|گدلا|خړ|کدر|गंदला|Đục|Duļķains|Drumstas|Mętny||Turvo|Tulbure|Bulanık|عكر|浑浊的|Samea|Каламутний|Trouble|ঘোলা|濁った
+misted||запотен|запотевший|دھندلایا ہوا|لوند شوی|بخار گرفته|धुंधला|Mờ hơi nước|Aizsvīdis|Aprasojęs|Zaparowany||Embaciado|Aburit|Buğulu|مغبّش|起雾的|Huurussa|Запітнілий|Embué|বাষ্পাচ্ছন্ন|曇った
+short-sighted||късоглед|близорукий|کم نظر|لنډ لید|کم‌بین|कमज़ोर नज़र वाला|Cận thị|Tuvredzīgs|Trumparegis|Krótkowzroczny||Míope|Miop|Miyop|ضعيف البصر|近视的|Likinäköinen|Короткозорий|Myope|ক্ষীণদৃষ্টি|近眼の
+to blind||заслепявам|ослеплять|اندھا کرنا|ړوند کول|کور کردن|अंधा करना|Làm mù|Apžilbināt|Apakinti|Oślepiać||Cegar|A orbi|Kör etmek|يُعمي|使失明|Sokaista|Засліплювати|Aveugler|অন্ধ করা|盲目にする
+to snoop||любопитствам|любопытствовать, совать нос|جھانکنا|لټول|فضولی کردن|ताक-झांक करना|Tò mò dòm ngó|Ziņkārīgi vērot|Šnipinėti|Wtykać nos||Bisbilhotar|A cotrobăi|Merakla bakmak|يتطفّل|窥探|Urkkia|Підглядати|Fouiner|উঁকিঝুঁকি দেওয়া|詮索する
+to witness||присъствам, свидетелствам|быть очевидцем|مشاہدہ کرنا|شاهدي کول|شاهد بودن|साक्षी होना|Chứng kiến|Būt lieciniekam|Būti liudininku|Być świadkiem||Presenciar|A fi martor|Tanık olmak|يشهد|目睹|Todistaa|Бути свідком|Être témoin de|সাক্ষী হওয়া|目撃する
+to scan the horizon||оглеждам хоризонта|обозревать горизонт|افق کو دیکھنا|افق ته کتل|افق را نگریستن|क्षितिज निहारना|Quan sát đường chân trời|Pārlūkot apvārsni|Žvelgti į horizontą|Wypatrywać na horyzoncie||Perscrutar|A cerceta orizontul|Ufku taramak|يمسح الأفق|眺望|Tähyillä|Оглядати горизонт|Scruter l'horizon|দিগন্ত নিরীক্ষণ করা|見渡す
+out of the corner of the eye||с крайчеца на окото|краем глаза|آنکھ کے کنارے سے|د سترګې له کنجه|از گوشه چشم|आँख के कोने से|Liếc nhìn|Ar acs kaktiņu|Akies krašteliu|Kątem oka||De esguelha|Cu coada ochiului|Göz ucuyla|بطرف العين|用眼角|Silmäkulmasta|Краєм ока|Du coin de l'œil|চোখের কোণ দিয়ে|横目で
+to take a look||поглеждам|присмотреть|نظر ڈالنا|کتل|نگاهی انداختن|नज़र डालना|Xem qua|Apskatīt|Pažvelgti|Rzucić okiem||Dar uma olhadela|A arunca o privire|Göz atmak|يلقي نظرة|看一看|Vilkaista|Приглянути|Jeter un œil|এক নজর দেখা|ちょっと見る
+at a glance||на пръв поглед|с первого взгляда|ایک نظر میں|په یوه کتنه کې|با یک نگاه|एक नज़र में|Nhìn thoáng qua|Ar pirmo acu uzmetienu|Iš pirmo žvilgsnio|Na pierwszy rzut oka||De relance|Dintr-o privire|Bir bakışta|بنظرة سريعة|一眼|Yhdellä silmäyksellä|З першого погляду|D'un coup d'œil|এক নজরে|一目で
+whistle (sound)||свирене|свист|سیٹی|سیتی|سوت|सीटी|Tiếng còi|Svilpiens|Švilpimas|Gwizd||Apito|Fluierat|Islik sesi|صفير|哨声|Vihellys|Свист|Sifflement|শিস|笛の音
+creak (sound)||скърцане|скрип|چرچراہٹ|ټکټکی|قیژقیژ|चरमराहट|Tiếng cọt kẹt|Čīkstoņa|Girgždesys|Skrzypienie||Rangido|Scârțâit|Gıcırtı|صرير|吱嘎声|Narina|Скрип|Craquement|কাঁচকাঁচ শব্দ|きしむ音
+click (sound)||щракане|щелчок|کھٹکا|کلیک غږ|تق|चटक की आवाज़|Tiếng tách|Klikšķis|Spragtelėjimas|Trzask||Estalido|Clic|Tıkırtı|طقطقة|咔嗒声|Napsahdus|Клацання|Claquement|খট শব্দ|カチッという音
+howl (cry)||вик|вопль|چیخ|چیغه|فریاد|चीत्कार|Tiếng thét|Kliedziens|Riksmas|Wrzask||Grito|Urlet|Çığlık|عويل|嚎叫|Huuto|Волання|Hurlement|চিৎকার|叫び声
+howl of an animal||вой|вой животного|جانور کی چیخ|د حیوان ژړا|زوزه حیوان|जानवर की चीख|Tiếng tru|Dzīvnieka gaudošana|Gyvūno staugimas|Wycie||Uivo|Urlet de animal|Uluma|عواء|兽嚎|Eläimen ulina|Виття|Hurlement d'animal|পশুর ডাক|遠吠え
+stealth||потайност|скрытность|خاموشی|پټوالی|پنهان‌کاری|चुपके से|Sự lén lút|Slepenība|Slaptumas|Ukradkowość||Sigilo|Discreție|Gizlilik|تخفٍّ|隐秘|Salakavaluus|Скритність|Furtivité|গোপনীয়তা|ひそかさ
+detonation||детонация|детонация|دھماکہ|چاودنه|انفجار|विस्फोट|Tiếng nổ|Detonācija|Detonacija|Detonacja||Detonação|Detonare|Patlama|تفجير|爆炸|Räjähdys|Детонація|Détonation|বিস্ফোরণ|爆発
+bark (of a dog)||лай|лай|بھونکنا|غپا|پارس|भौंकना|Tiếng sủa|Riešana|Lojimas|Szczekanie||Latido|Lătrat|Havlama|نباح|犬吠|Haukunta|Гавкіт|Aboiement|ঘেউ ঘেউ|犬の鳴き声
+miaow||мяукане|мяуканье|میاؤں|میاو|میو|म्याऊँ|Tiếng mèo kêu|Ņaudiens|Miaukimas|Miauczenie||Miado|Mieunat|Miyavlama|مواء|喵叫|Naukuminen|Нявкання|Miaulement|মিউ মিউ|猫の鳴き声
+buzz (sound)||бръмчене|жужжание|بھنبھناہٹ|ګنګس|وزوز|भिनभिनाहट|Tiếng vo ve|Dūkšana|Zvimbimas|Brzęczenie||Zumbido|Bâzâit|Vızıltı|طنين|嗡嗡声|Surina|Дзижчання|Bourdonnement|গুঞ্জন|ブンブンという音
+outcry||вик на възмущение|возмущённый крик|شور و غوغا|لوی غږ|فریاد اعتراض|हो-हल्ला|Tiếng la ó|Sašutuma kliedziens|Šauksmas|Wrzawa||Clamor|Strigăt|Haykırış|صرخة احتجاج|喧嚷|Huuto|Вигук обурення|Clameur|চিৎকার-চেঁচামেচি|大声の抗議
+drone (monotonous sound)||монотонно бръмчене|монотонное гудение|یکساں گونج|یو ډول غږ|زمزمه یکنواخت|नीरस गुंजन|Tiếng ù đều|Vienmuļa dūkšana|Monotoniškas ūžesys|Monotonny szum||Zumbido monótono|Sunet monoton|Monoton uğultu|طنين رتيب|单调的嗡嗡声|Yksitoikkoinen hurina|Монотонне гудіння|Bourdonnement monotone|একঘেয়ে গুঞ্জন|単調な音
+monotonous tune||монотонна мелодия|заунывный мотив|یکسانیت بھری دھن|ستړی کوونکی لحن|آهنگ یکنواخت|नीरस धुन|Điệu nhạc đơn điệu|Vienmuļa melodija|Monotoniška melodija|Monotonna melodia||Cantiga monótona|Melodie monotonă|Monoton ezgi|لحن رتيب|单调的曲调|Yksitoikkoinen sävel|Монотонний мотив|Air monotone|একঘেয়ে সুর|単調な節
+sarcastic tone||иронична интонация|насмешливый тон|طنزیہ لہجہ|ټکنده لهجه|لحن کنایه‌آمیز|व्यंग्यभरा लहजा|Giọng mỉa mai|Ironisks tonis|Sarkastiškas tonas|Ironiczny ton||Tom sarcástico|Ton sarcastic|Alaycı ton|نبرة ساخرة|讥讽的语气|Sarkastinen sävy|Глузливий тон|Ton sarcastique|ব্যঙ্গাত্মক সুর|皮肉な口調
+cadence||кадане, ритъм|каденция, ритм|لے|ریتم|آهنگ، ریتم|लय|Nhịp điệu|Kadence|Kadencija|Kadencja||Cadência|Cadență|Ritim|إيقاع|节奏|Kadenssi|Каденція|Cadence|ছন্দ|抑揚
+tacit||мълчалив, подразбиращ се|молчаливый|خاموش، ضمنی|ضمني|ضمنی|अनकहा|Ngầm|Klusi nepateikts|Tylus|Milczący||Tácito|Tacit|Zımni|ضمني|默认的|Hiljainen|Мовчазний|Tacite|অনুক্ত|暗黙の
+to boom||гърмя|гремет|گونجنا|ګنګس کول|طنین انداختن|गूँजना|Vang dội|Dārdēt|Griaudėti|Dudnić||Retumbar|A bubui|Gümbürdemek|يدوّي|轰鸣|Jyrähtää|Гриміти|Retentir|গমগম করা|轟く
+to creak||скърцам|скрипеть|چرچرانا|ټکټکول|قیژ قیژ کردن|चरमराना|Cọt kẹt|Čīkstēt|Girgždėti|Skrzypieć||Ranger|A scârțâi|Gıcırdamak|يصرّ|吱嘎作响|Narista|Скрипіти|Craquer|কাঁচকাঁচ করা|きしむ
+to screech||скърцам пронизително|визжать|کر کرانا|چیغې وهل|جیغ کشیدن|चीं-चीं करना|Rít lên|Griezt|Spigti|Zgrzytać||Chiar|A scrâșni|Acı acı ötmek|يصرّ بحدّة|发出尖厉声|Kirskua|Верещати|Crisser|কর্কশ শব্দ করা|キーッと鳴る
+to grate||стържа, скърцам|скрежетать|رگڑنا|زور غږ کول|خراشیدن|किरकिराना|Nghiến|Griezt|Girgždėti|Zgrzytać||Ranger (os dentes)|A scrâșni|Gıcırdatmak|يحتكّ|摩擦作响|Kirskua|Скреготіти|Grincer|ঘষটানো|軋む
+to muffle||заглушавам|приглушать|دبانا (آواز)|ټیټول|خفه کردن|धीमा करना|Làm giảm âm|Slāpēt|Slopinti|Tłumić||Amortecer|A estompa|Bastırmak|يخفّف الصوت|减弱|Vaimentaa|Приглушувати|Atténuer|মৃদু করা|和らげる
+to amplify||усилвам|усиливать|بڑھانا|زیاتول|تقویت کردن|बढ़ाना|Khuếch đại|Pastiprināt|Stiprinti|Wzmacniać||Amplificar|A amplifica|Yükseltmek|يضخّم|放大|Vahvistaa|Підсилювати|Amplifier|বর্ধিত করা|増幅する
