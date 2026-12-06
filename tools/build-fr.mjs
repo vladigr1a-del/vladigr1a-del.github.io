@@ -39,7 +39,7 @@ for (const f of files) {
   }
 }
 // Тестове за напредък (подреждане на думи): tools/fr/tests.txt = ниво|номер|изречение|21 превода (en,bg,ru,ur,ps,prs,hi,vi,lv,lt,pl,pt,ro,tr,ar,zh,fi,uk,fr,bn,ja)
-const TL = ['en','bg','ru','ur','ps','prs','hi','vi','lv','lt','pl','pt','ro','tr','ar','zh','fi','uk','fr','bn','ja'];
+const TL = ['en','bg','ru','ur','ps','prs','hi','vi','lv','lt','pl','es','pt','ro','tr','ar','zh','fi','uk','bn','ja'];
 function scramble(answer) {
   const n = answer.length;
   let out = answer.map((_, i) => answer[(i * 3 + 2) % n]);
