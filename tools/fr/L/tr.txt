@@ -1,0 +1,661 @@
+iyi akşamlar
+yakında görüşürüz
+yarın görüşürüz
+rica ederim
+tanıştığımıza memnun oldum
+nasılsınız
+iyiyim
+çok iyi
+fena değil
+şöyle böyle
+çok teşekkürler
+iyi günler
+afiyet olsun
+iyi yolculuklar
+benim adım
+adın ne
+nerelisiniz
+… geliyorum (yer)
+… yaşıyorum (yer)
+yirmi yaşındayım
+kaç yaşındasınız
+ad
+sen
+biz, insan (genel)
+siz (saygılı veya çoğul)
+onlar (eril)
+onlar (dişil)
+sana (vurgulu biçim)
+onlara (vurgulu biçim)
+bu
+«sen» diye hitap etmek
+«siz» diye hitap etmek
+sen demek
+siz demek
+hanımefendi
+bay, efendim
+arkadaş
+kız arkadaş
+iş arkadaşı
+komşu
+yabancı
+nezaket
+ifade
+belirli tanım edatı (eril)
+belirli tanım edatı (dişil)
+belirli tanım edatı (ünlüden önce)
+belirli tanım edatı (çoğul)
+oğlan
+kız
+adam
+arkadaş
+okul
+çocuklar
+kitap
+masa
+kalem
+anahtar
+belirsiz tanım edatı (eril)
+belirsiz tanım edatı (dişil)
+belirsiz tanım edatı (çoğul)
+bir kedi
+bir sandalye
+bir çanta
+bir ev
+bir kurşun kalem
+bir kapı
+bir defter
+bir pencere
+kitaplar
+arkadaşlar
+biraz (eril)
+biraz (dişil)
+biraz (ünlüden önce)
+biraz ekmek
+biraz et
+biraz su
+biraz süt
+biraz reçel
+biraz peynir
+biraz yağ
+biraz çorba
+biraz şeker
+biraz tuz
+biraz tereyağı
+öğrenci (erkek)
+öğrenci (kız)
+şarkıcı (erkek)
+şarkıcı (kadın)
+aktör
+aktris
+köpek
+dişi köpek
+komşu (kadın)
+müdür
+müdire
+kral
+kraliçe
+at
+atlar
+gazete
+gazeteler
+hayvan
+hayvanlar
+kuş
+kuşlar
+pasta
+pastalar
+mücevher
+mücevherler
+göz
+gözler
+bu (eril)
+bu (eril, ünlüden önce)
+bu (dişil)
+bunlar, şunlar
+bu kitap
+bu adam
+bu kadın
+bu çocuklar
+işte burada
+işte orada
+şu, onu
+bu olan
+(ben) …im
+(sen) …sin
+(o) …dir (erkek)
+(o) …dir (kadın)
+(biz) …iz
+(siz) …siniz
+(onlar) …dir (eril)
+(onlar) …dir (dişil)
+olmak
+ben değilim
+bu değil
+sen misin
+o idi
+olacak
+bende var
+sende var
+onda var (erkek)
+onda var (kadın)
+bizde var
+onlarda var
+onlarda var (dişil)
+sahip olmak
+bende yok
+aç olmak
+susamak
+korkmak
+haklı olmak
+sıcak hissetmek
+üşümek
+uykusu gelmek
+haksız olmak
+ihtiyacı olmak
+canı istemek
+başı ağrımak
+şanslı olmak
+görünmek
+gerçekleşmek
+randevusu olmak
+zamanı olmak
+ateşi olmak
+karnı ağrımak
+gidiyorum
+gidiyorsun
+o gidiyor (erkek)
+o gidiyor (kadın)
+gidiyoruz
+gidiyorlar
+gidiyorlar (dişil)
+gitmek
+… gitmek
+… ile gitmek
+göreceğim
+hadi gidelim
+yapıyorum
+yapıyorsun
+o yapıyor (erkek)
+o yapıyor (kadın)
+yapıyoruz
+yapıyorlar
+yapmak
+spor yapmak
+yemek yapmak
+alışveriş yapmak
+ev işi yapmak
+dikkat etmek
+kuyrukta beklemek
+ne (edat sonrası)
+hangi (eril)
+hangi (dişil)
+soru ekleme sözcüğü
+var
+yok
+var mı
+vardı
+bunlar
+gerekir
+kalıyor
+eksik
+söz konusu
+görünüyor
+daha iyi
+artık … değil
+henüz değil
+evet (olumsuz soruya)
+ben de değil
+akut aksan
+gravis aksan
+düzeltme işareti
+trema
+sediy
+tire
+kesme işareti
+büyük harf
+küçük harf
+harf harf söylemek
+nasıl yazılır
+lütfen tekrar edin
+daha yavaş
+anlamıyorum
+yüz
+bin
+yirmi bir
+otuz bir
+yetmiş bir
+seksen bir
+doksan bir
+dördüncü
+beşinci
+altıncı
+yedinci
+sekizinci
+dokuzuncu
+onuncu
+ilk kez
+birinci katta
+yirminci yüzyıl
+pazartesi günleri
+bugün ayın kaçı
+bayram, parti
+bir mayıs
+yazın
+ilkbaharda
+on dört temmuz
+gündüz
+akşam
+bu gece
+saat kaç
+saat bir
+saat iki
+çeyrek geçe
+buçuk
+çeyrek var
+ona on var
+çalar saat
+saat kaçta
+bazen
+her hafta
+ayda bir
+yılda iki kez
+her zaman
+hâlâ, tekrar
+sonunda
+önce
+uzun süre
+açık (renk)
+anne baba
+kuzen (erkek)
+kuzen (kız)
+eş, kadın
+kayınpeder
+kayınvalide
+kayınbirader, enişte
+elti, yenge
+büyükanne ve büyükbaba
+arkadaş, sevgili (erkek)
+arkadaş, sevgili (kız)
+genç
+yaşlı adam
+küçük, kısa boylu
+iri, şişman
+kızıl saçlı
+zeki
+karın
+sağlık
+formda
+iyileşmek
+dinlenmek
+yalnız
+âşık
+duygulanmış
+rahatlamış
+giysi
+şort
+iç çamaşırı
+bayan takım elbise
+yiyecek
+üzüm
+karpuz
+marul, salata
+taze fasulye
+portakal suyu
+elma şarabı
+bardak
+fincan
+ikindi atıştırmalığı
+sürülebilir dilim ekmek
+kruvasan
+masa ayırtmak
+pastane
+… istiyorum
+ne kadar
+baget
+kamember
+kiş
+krep
+tuzlu krep
+çikolatalı çörek
+ratatuy
+dana güveç
+şarapta tavuk
+ters çevrilmiş elmalı tart
+fondü
+balık güveci
+çikolatalı mus
+peçete
+evye
+kahve makinesi
+yemek odası
+masa, ofis
+ampul
+şehir
+şehir merkezi
+banliyö
+solda
+sağda
+dosdoğru
+köşede
+… uzakta
+dönmek
+karşıdan karşıya geçmek
+devam etmek
+yüksek hızlı tren
+yabancı turist
+ayrılmak
+varmak
+seyahat etmek
+satın almak
+satmak
+ödemek
+arıyorum
+sizde var mı
+çok pahalı
+bunu alıyorum
+başka bir şey
+hepsi bu kadar
+denemek
+nakit
+kartla
+bir kilo
+bir şişe
+bir parça
+bir düzine
+hemşire (erkek)
+hemşire (kadın)
+fırıncı
+çalışmak
+ortaokul
+lise
+sınıf öğretmeni
+okul yılının başlangıcı
+tatil
+dinlemek
+tekrar etmek
+okumak
+matematik
+bilişim
+beden eğitimi
+edebiyat
+hava güzel
+hava kötü
+yağmur yağıyor
+kar yağıyor
+rüzgârlı
+güneşli
+bulutlu
+japon balığı
+zürafa
+konuşmak
+yemek
+sevmek
+yaşamak
+şarkı söylemek
+dans etmek
+izlemek
+aramak
+vermek
+giymek, taşımak
+oynamak
+yürümek
+kalmak
+düşünmek
+konuşuyorum
+konuşuyorsun
+o konuşuyor
+konuşuyoruz
+konuşuyorsunuz
+konuşuyorlar
+yiyorum
+yiyoruz
+seviyorum
+yaşıyorum
+izliyorum
+başlıyoruz
+o çağırıyor
+o satın alıyor
+bitirmek
+seçmek
+başarmak
+büyümek
+kilo almak
+kilo vermek
+düşünüp taşınmak
+itaat etmek
+kızarmak
+doldurmak
+bitiriyorum
+seçiyorsun
+bitiriyoruz
+onlar seçiyor
+beklemek
+cevap vermek
+duymak
+kaybetmek
+inmek
+geri vermek
+savunmak
+bekliyorum
+cevap veriyorsun
+o satıyor
+kaybediyoruz
+duyuyorsunuz
+onlar bekliyor
+-ebilmek
+istemek
+zorunda olmak
+bilmek (bilgi)
+tanımak (kişi)
+gelmek
+almak
+görmek
+söylemek
+koymak
+yapabilirim
+istiyorum
+zorundayım
+biliyorum
+kalkmak
+yıkanmak
+giyinmek
+yatmak
+uyanmak
+fırçalamak
+yürüyüşe çıkmak
+oturmak
+acele etmek
+hatırlamak
+kalkıyorum
+yıkanıyorsun
+o yatıyor
+giyiniyoruz
+duş almak
+kahvaltı yapmak
+işe gitmek
+eve dönmek
+şekerleme yapmak
+akşam yemeği hazırlamak
+televizyon izlemek
+elektrikli süpürge çekmek
+bulaşık yıkamak
+çöpü çıkarmak
+dinlenmek
+kitap okumak
+telefon etmek
+uyumak
+bayılıyorum
+nefret ediyorum
+tercih ediyorum
+hoşuma gidiyor
+hoşuma gitmiyor
+hiç
+çok
+biraz
+oldukça
+o kadar
+açmak
+kapatmak
+başlamak
+öğrenmek
+anlamak
+unutmak
+bulmak
+sormak
+yardım etmek
+kullanmak
+girmek
+çıkmak
+yukarı çıkmak
+koşmak
+yüzmek
+düşmek
+geri gelmek
+geri dönmek
+geçmek
+takip etmek
+durmak
+araba kullanmak
+atlamak
+anlatmak
+açıklamak
+çağırmak
+yazmak
+tartışmak
+bağırmak
+fısıldamak
+selamlamak
+teşekkür etmek
+davet etmek
+tanıtmak
+inanmak
+ummak
+hayal etmek
+rüya görmek
+şüphe etmek
+karar vermek
+hatırlamak
+varsaymak
+karşılaştırmak
+saymak
+bilmemek
+tanımak
+yargılamak
+ilgilenmek
+eski
+mutsuz
+birlikte
+uzak
+yumuşak, nazik
+-e, -de
+-den, -in
+yoluyla, boyunca
+… evinde
+şurada uzakta
+üstünde
+altında
+yukarıda
+aşağıda
+ortada
+içeride
+çünkü
+aynı, bile
+benim (eril)
+benim (dişil)
+benim (çoğul)
+senin (eril)
+senin (dişil)
+senin (çoğul)
+onun (eril)
+onun (dişil)
+onun (çoğul)
+sizin
+kız arkadaşım
+arkadaşın
+oraya, ona
+ondan, biraz
+oraya gidiyorum
+biraz istiyorum
+ondan iki tane var
+o bunu düşünüyor
+o bunun hakkında konuşuyor
+buna ihtiyacımız var
+buyurun
+hadi
+oraya gitme
+oradayım
+tamam
+gidiyorum
+kendin yap
+video oyunları
+Fransız mutfağı
+ragbi
+basketbol
+koşu, yarış
+jimnastik
+petank
+çizgi roman
+Cannes festivali
+bilgisayar faresi
+sosyal ağ
+indirmek
+Yılbaşı
+ulusal bayram
+Azizler Günü
+Noel yemeği
+Noel ağacı
+dilekler
+Noeliniz kutlu olsun
+yeni yılınız kutlu olsun
+Şamdan Bayramı
+Müzik Günü
+Epifani
+kralların pastası
+müge çiçeği
+1 Nisan şakası
+Anneler Günü
+Babalar Günü
+panayır
+lunapark
+sent
+ücretsiz
+biriktirmek
+harcamak
+ödünç almak
+mektup
+alo
+geri aramak
+mesaj bırakmak
+posta kutusu
+göndermek
+almak
+Belçika
+İsviçre
+Fas
+Amerika Birleşik Devletleri
+yabancı dil olarak Fransızca
+Bulgarca
+akıcı konuşmak
+çeviri
+çok
+az
+birkaç
+hepsi (eril)
+hepsi (dişil)
+biraz (bir şeyden)
+hiçbir
+anakara Fransa
+Paris
+Marsilya
+Lyon
+Bretanya
+Provence
+Korsika
+Eyfel Kulesi
+Seine
+Loire
+Fransızca konuşulan dünya
+Fransız Akademisi
+Fransız marşı
+Özgürlük, Eşitlik, Kardeşlik

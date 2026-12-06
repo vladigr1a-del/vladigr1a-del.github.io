@@ -1,0 +1,661 @@
+dobry wieczór
+do zobaczenia wkrótce
+do jutra
+proszę (w odpowiedzi na „dziękuję”)
+miło mi poznać
+jak się pan/pani miewa
+mam się dobrze
+bardzo dobrze
+nieźle
+tak sobie
+bardzo dziękuję
+miłego dnia
+smacznego
+szczęśliwej podróży
+nazywam się
+jak masz na imię
+skąd pan/pani jest
+pochodzę z
+mieszkam w
+mam dwadzieścia lat
+ile ma pan/pani lat
+imię
+ty (nieformalnie)
+my, ktoś (bezosobowo)
+pan/pani/państwo (grzecznościowo lub liczba mnoga)
+oni (rodzaj męski)
+one (rodzaj żeński)
+ciebie (forma akcentowana)
+ich (forma akcentowana)
+to jest
+zwracanie się na „ty”
+zwracanie się na „pan/pani”
+mówić na „ty”
+mówić na „pan/pani”
+pani
+pan
+przyjaciel
+przyjaciółka
+kolega z pracy
+sąsiad
+nieznajomy
+uprzejmość
+wyrażenie
+rodzajnik określony (rodzaj męski)
+rodzajnik określony (rodzaj żeński)
+rodzajnik określony przed samogłoską
+rodzajnik określony (liczba mnoga)
+chłopiec
+dziewczynka
+mężczyzna
+przyjaciel
+szkoła
+dzieci
+książka
+stół
+długopis
+klucz
+rodzajnik nieokreślony (rodzaj męski)
+rodzajnik nieokreślony (rodzaj żeński)
+rodzajnik nieokreślony (liczba mnoga)
+kot
+krzesło
+torba
+dom
+ołówek
+drzwi
+zeszyt
+okno
+książki
+przyjaciele
+trochę (rodzaj męski)
+trochę (rodzaj żeński)
+trochę (przed samogłoską)
+trochę chleba
+trochę mięsa
+trochę wody
+trochę mleka
+trochę dżemu
+trochę sera
+trochę oleju
+trochę zupy
+trochę cukru
+trochę soli
+trochę masła
+student
+studentka
+śpiewak
+śpiewaczka
+aktor
+aktorka
+pies
+suka
+sąsiadka
+dyrektor
+dyrektorka
+król
+królowa
+koń
+konie
+gazeta
+gazety
+zwierzę
+zwierzęta
+ptak
+ptaki
+tort
+torty
+biżuteria
+biżuteria (mn.)
+oko
+oczy
+ten (rodzaj męski)
+ten (rodzaj męski przed samogłoską)
+ta
+te, tamte
+ta książka
+ten mężczyzna
+ta kobieta
+te dzieci
+oto
+tam jest
+to
+ten tutaj
+jestem
+jesteś
+on jest
+ona jest
+jesteśmy
+jesteście
+oni są
+one są
+być
+nie jestem
+to nie jest
+czy jesteś
+on był
+to będzie
+mam
+masz
+on ma
+ona ma
+mamy
+mają
+one mają
+mieć
+nie mam
+być głodnym
+być spragnionym
+bać się
+mieć rację
+być gorąco
+być zimno
+chcieć spać
+mylić się
+potrzebować
+mieć ochotę na
+boli mnie głowa
+mieć szczęście
+wyglądać
+odbywać się
+mieć spotkanie
+mieć czas
+mieć gorączkę
+boli mnie brzuch
+idę
+idziesz
+on idzie
+ona idzie
+idziemy
+idą
+one idą
+iść
+iść do
+jechać (czymś) do
+zobaczę
+chodźmy
+robię
+robisz
+on robi
+ona robi
+robimy
+robią
+robić
+uprawiać sport
+gotować
+robić zakupy
+sprzątać dom
+uważać
+stać w kolejce
+co (po przyimku)
+który (rodzaj męski)
+która (rodzaj żeński)
+partykuła pytająca
+jest, są
+nie ma
+czy jest
+było
+to są
+trzeba
+pozostaje
+brakuje
+chodzi o
+wydaje się
+lepiej
+już nie
+jeszcze nie
+tak (w odpowiedzi na pytanie przeczące)
+ja też nie
+akcent ostry
+akcent słaby (grawis)
+akcent okalający (cyrkumfleks)
+dierezja
+cedylla
+łącznik
+apostrof
+wielka litera
+mała litera
+literować
+jak to się pisze
+proszę powtórzyć
+wolniej
+nie rozumiem
+sto
+tysiąc
+dwadzieścia jeden
+trzydzieści jeden
+siedemdziesiąt jeden
+osiemdziesiąt jeden
+dziewięćdziesiąt jeden
+czwarty
+piąty
+szósty
+siódmy
+ósmy
+dziewiąty
+dziesiąty
+pierwszy raz
+na pierwszym piętrze
+dwudziesty wiek
+w poniedziałki
+którego dziś mamy
+święto, impreza
+pierwszy maja
+latem
+wiosną
+czternasty lipca
+dzień (pora jasna)
+wieczór
+tej nocy
+która godzina
+pierwsza godzina
+druga godzina
+kwadrans po
+wpół do
+za kwadrans
+za dziesięć
+budzik
+o której godzinie
+czasami
+co tydzień
+raz w miesiącu
+dwa razy w roku
+cały czas
+jeszcze, znowu
+w końcu
+przede wszystkim
+długo
+jasny
+rodzice
+kuzyn
+kuzynka
+żona, kobieta
+teść
+teściowa
+szwagier
+szwagierka, bratowa
+dziadkowie
+przyjaciel, chłopak
+przyjaciółka, dziewczyna
+młody człowiek
+staruszek
+mały, niski
+duży, gruby
+rudy
+inteligentny
+brzuch
+zdrowie
+w dobrej formie
+wyzdrowieć
+odpocząć
+sam
+zakochany
+wzruszony
+uspokojony
+część garderoby
+szorty
+bielizna
+kostium damski
+jedzenie
+winogrona
+arbuz
+sałata
+fasolka szparagowa
+sok pomarańczowy
+cydr
+szklanka
+filiżanka
+podwieczorek
+kromka chleba z dodatkiem
+rogalik
+zarezerwować stolik
+cukiernia
+chciałbym
+ile to kosztuje
+bagietka
+camembert
+quiche
+naleśnik
+wytrawny naleśnik
+bułka z czekoladą
+ratatouille
+gulasz wołowy
+kurczak w winie
+odwrócona tarta jabłkowa
+fondue
+zupa rybna
+mus czekoladowy
+serwetka
+zlewozmywak
+ekspres do kawy
+jadalnia
+biurko, gabinet
+żarówka
+miasto
+centrum miasta
+przedmieścia
+po lewej
+po prawej
+prosto
+na rogu
+daleko od
+skręcić
+przejść
+kontynuować
+pociąg dużych prędkości
+turysta zagraniczny
+wyjeżdżać
+przyjeżdżać
+podróżować
+kupować
+sprzedawać
+płacić
+szukam
+czy macie
+to za drogo
+wezmę to
+coś jeszcze
+to wszystko
+przymierzyć
+gotówką
+kartą
+kilogram
+butelka
+kawałek
+tuzin
+pielęgniarz
+pielęgniarka
+piekarz
+pracować
+gimnazjum
+liceum
+nauczyciel szkoły podstawowej
+początek roku szkolnego
+wakacje
+słuchać
+powtarzać
+czytać
+matematyka
+informatyka
+wychowanie fizyczne
+literatura
+pogoda jest ładna
+pogoda jest zła
+pada deszcz
+pada śnieg
+wieje wiatr
+jest słonecznie
+jest pochmurno
+złota rybka
+żyrafa
+mówić
+jeść
+lubić, kochać
+mieszkać
+śpiewać
+tańczyć
+oglądać
+szukać
+dawać
+nosić
+grać
+chodzić
+zostawać
+myśleć
+mówię
+mówisz
+on mówi
+mówimy
+mówicie
+oni mówią
+jem
+jemy
+lubię
+mieszkam
+oglądam
+zaczynamy
+on woła
+on kupuje
+kończyć
+wybierać
+odnosić sukces
+rosnąć
+przytyć
+schudnąć
+rozważyć
+słuchać się
+rumienić się
+napełniać
+kończę
+wybierasz
+kończymy
+oni wybierają
+czekać
+odpowiadać
+słyszeć
+tracić
+schodzić
+oddawać
+bronić
+czekam
+odpowiadasz
+on sprzedaje
+tracimy
+słyszycie
+oni czekają
+móc
+chcieć
+musieć
+wiedzieć (fakt)
+znać (osobę)
+przychodzić
+brać
+widzieć
+mówić, powiedzieć
+kłaść
+mogę
+chcę
+muszę
+wiem
+wstawać
+myć się
+ubierać się
+kłaść się spać
+budzić się
+szczotkować, czesać się
+iść na spacer
+siadać
+spieszyć się
+pamiętać
+wstaję
+myjesz się
+on kładzie się spać
+ubieramy się
+brać prysznic
+jeść śniadanie
+iść do pracy
+wracać do domu
+uciąć drzemkę
+przygotować kolację
+oglądać telewizję
+odkurzać
+zmywać naczynia
+wynosić śmieci
+odpoczywać
+czytać książkę
+dzwonić
+spać
+uwielbiam
+nienawidzę
+wolę
+podoba mi się to
+nie podoba mi się to
+wcale nie
+dużo
+trochę
+dość
+tyle samo
+otwierać
+zamykać
+zaczynać
+uczyć się
+rozumieć
+zapominać
+znajdować
+pytać
+pomagać
+używać
+wchodzić
+wychodzić
+wchodzić na górę
+biegać
+pływać
+upadać
+wracać
+zawracać
+mijać
+iść za
+zatrzymywać
+prowadzić
+skakać
+opowiadać
+wyjaśniać
+dzwonić, wołać
+pisać
+omawiać
+krzyczeć
+szeptać
+witać
+dziękować
+zapraszać
+przedstawiać
+wierzyć
+mieć nadzieję
+wyobrażać sobie
+marzyć
+wątpić
+decydować
+przypominać sobie
+przypuszczać
+porównywać
+liczyć
+nie wiedzieć
+rozpoznawać
+sądzić
+interesować się
+stary, dawny
+nieszczęśliwy
+razem
+daleki
+miękki, łagodny
+do, w
+z, od
+przez
+u (w domu)
+tam daleko
+na górze (na wierzchu)
+pod spodem
+na górze (piętro)
+na dole
+pośrodku
+w budynku
+ponieważ
+ten sam, nawet
+mój (rodzaj męski)
+moja (rodzaj żeński)
+moje (liczba mnoga)
+twój (rodzaj męski)
+twoja (rodzaj żeński)
+twoje (liczba mnoga)
+jego, jej (rodzaj męski)
+jego, jej (rodzaj żeński)
+jego, jej (liczba mnoga)
+wasz
+moja przyjaciółka
+twój przyjaciel
+tam, tam (do tego)
+z tego, trochę
+idę tam
+chcę trochę
+mam dwa takie
+on o tym myśli
+ona o tym mówi
+potrzebujemy tego
+śmiało
+dalej
+nie idź tam
+jestem tam
+gotowe
+wychodzę
+majsterkowanie
+gry wideo
+kuchnia francuska
+rugby
+koszykówka
+bieganie, wyścig
+gimnastyka
+petanque
+komiks
+festiwal w Cannes
+mysz komputerowa
+portal społecznościowy
+pobierać
+Nowy Rok
+święto narodowe
+Wszystkich Świętych
+wigilijna kolacja
+choinka
+życzenia
+wesołych Świąt
+szczęśliwego Nowego Roku
+Święto Ofiarowania Pańskiego
+Dzień Muzyki
+Objawienie Pańskie
+ciasto króla
+konwalia
+prima aprilis
+Dzień Matki
+Dzień Ojca
+jarmark
+wesołe miasteczko
+cent
+za darmo
+oszczędzać
+wydawać
+pożyczać
+list
+halo
+oddzwonić
+zostawić wiadomość
+skrzynka pocztowa
+wysłać
+otrzymać
+Belgia
+Szwajcaria
+Maroko
+Stany Zjednoczone
+francuski jako język obcy
+bułgarski
+mówić płynnie
+tłumaczenie
+dużo
+mało
+kilka
+wszyscy (rodzaj męski)
+wszystkie (rodzaj żeński)
+odrobina
+żaden
+Francja kontynentalna
+Paryż
+Marsylia
+Lyon
+Bretania
+Prowansja
+Korsyka
+wieża Eiffla
+Sekwana
+Loara
+świat frankofoński
+Akademia Francuska
+hymn Francji
+Wolność, Równość, Braterstwo

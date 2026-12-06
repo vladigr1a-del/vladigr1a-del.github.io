@@ -1,0 +1,661 @@
+hyvää iltaa
+nähdään pian
+nähdään huomenna
+ole hyvä (vastaus kiitokseen)
+hauska tutustua
+mitä kuuluu (kohtelias)
+minulla on hyvä olo
+oikein hyvin
+ei hassumpaa
+miten kuten
+kiitos paljon
+hyvää päivänjatkoa
+hyvää ruokahalua
+hyvää matkaa
+minun nimeni on
+mikä sinun nimesi on
+mistä olette kotoisin
+olen kotoisin
+asun paikassa
+olen kaksikymmentä vuotta vanha
+kuinka vanha olette
+etunimi
+sinä (tuttavallinen)
+me, yleinen subjekti
+te (kohtelias tai monikko)
+he (maskuliini)
+he (feminiini)
+sinä (korostettu muoto)
+heidät (korostettu muoto)
+se on
+sinuttelu
+teitittely
+sinutella
+teititellä
+rouva
+herra
+ystävä
+naisystävä
+työkaveri
+naapuri
+tuntematon
+kohteliaisuus
+ilmaus
+määräinen artikkeli (maskuliini)
+määräinen artikkeli (feminiini)
+määräinen artikkeli vokaalin edessä
+määräinen artikkeli (monikko)
+poika
+tyttö
+mies
+ystävä
+koulu
+lapset
+kirja
+pöytä
+kynä
+avain
+epämääräinen artikkeli (maskuliini)
+epämääräinen artikkeli (feminiini)
+epämääräinen artikkeli (monikko)
+kissa
+tuoli
+laukku
+talo
+lyijykynä
+ovi
+vihko
+ikkuna
+kirjat
+ystävät
+vähän (maskuliini)
+vähän (feminiini)
+vähän (vokaalin edessä)
+vähän leipää
+vähän lihaa
+vähän vettä
+vähän maitoa
+vähän hilloa
+vähän juustoa
+vähän öljyä
+vähän keittoa
+vähän sokeria
+vähän suolaa
+vähän voita
+opiskelija (mies)
+opiskelija (nainen)
+laulaja (mies)
+laulaja (nainen)
+näyttelijä
+näyttelijätär
+koira
+narttukoira
+naapuri (nainen)
+johtaja
+johtaja (nainen)
+kuningas
+kuningatar
+hevonen
+hevoset
+sanomalehti
+sanomalehdet
+eläin
+eläimet
+lintu
+linnut
+kakku
+kakut
+korukivi
+korut
+silmä
+silmät
+tämä (maskuliini)
+tämä (maskuliini vokaalin edessä)
+tämä (feminiini)
+nämä, nuo
+tämä kirja
+tämä mies
+tämä nainen
+nämä lapset
+tässä on
+tuolla on
+tuo, se
+tämä tässä
+minä olen
+sinä olet
+hän on
+hän on (nainen)
+me olemme
+te olette
+he ovat
+he ovat (feminiini)
+olla
+minä en ole
+se ei ole
+oletko sinä
+hän oli
+se tulee olemaan
+minulla on
+sinulla on
+hänellä on
+hänellä on (nainen)
+meillä on
+heillä on
+heillä on (feminiini)
+omistaa
+minulla ei ole
+olla nälkä
+olla jano
+pelätä
+olla oikeassa
+olla kuuma
+olla kylmä
+olla uninen
+olla väärässä
+tarvita
+tehdä mieli
+päätä särkee
+olla onnekas
+näyttää
+tapahtua
+olla tapaaminen
+olla aikaa
+olla kuumetta
+vatsaa särkee
+minä menen
+sinä menet
+hän menee
+hän menee (nainen)
+me menemme
+he menevät
+he menevät (feminiini)
+mennä
+mennä paikkaan
+mennä jollakin kulkuvälineellä
+aion nähdä
+mennään
+minä teen
+sinä teet
+hän tekee
+hän tekee (nainen)
+me teemme
+he tekevät
+tehdä
+harrastaa urheilua
+laittaa ruokaa
+käydä ostoksilla
+siivota
+olla tarkkaavainen
+jonottaa
+mitä (prepositiolauseessa)
+mikä (maskuliini)
+mikä (feminiini)
+kysymyspartikkeli
+on, ovat (olemassaolo)
+ei ole
+onko
+oli
+nämä ovat
+täytyy
+jää jäljelle
+puuttuu
+kyse on
+vaikuttaa
+on parempi
+ei enää
+ei vielä
+kyllä (kielteiseen kysymykseen)
+en minäkään
+akuutti aksentti
+gravis-aksentti
+sirkumfleksi
+treema
+sedilji
+yhdysmerkki
+heittomerkki
+iso kirjain
+pieni kirjain
+tavata kirjain kirjaimelta
+miten se kirjoitetaan
+toistakaa, olkaa hyvä
+hitaammin
+en ymmärrä
+sata
+tuhat
+kaksikymmentäyksi
+kolmekymmentäyksi
+seitsemänkymmentäyksi
+kahdeksankymmentäyksi
+yhdeksänkymmentäyksi
+neljäs
+viides
+kuudes
+seitsemäs
+kahdeksas
+yhdeksäs
+kymmenes
+ensimmäinen kerta
+ensimmäisessä kerroksessa
+kahdeskymmenes vuosisata
+maanantaisin
+mikä päivämäärä on
+juhla, bileet
+ensimmäinen toukokuuta
+kesällä
+keväällä
+neljästoista heinäkuuta
+päiväaika
+ilta
+tänä yönä
+paljonko kello on
+kello on yksi
+kello on kaksi
+varttia yli
+puoli
+varttia vaille
+kymmentä vaille
+herätyskello
+mihin aikaan
+joskus
+joka viikko
+kerran kuussa
+kaksi kertaa vuodessa
+koko ajan
+vielä, taas
+vihdoin
+ensin
+pitkään
+vaalea
+vanhemmat
+serkku (mies)
+serkku (nainen)
+vaimo, nainen
+appi
+anoppi
+lanko
+käly
+isovanhemmat
+ystävä, poikaystävä
+ystävä, tyttöystävä
+nuori ihminen
+vanha mies
+pieni, lyhyt
+iso, lihava
+punatukkainen
+älykäs
+vatsa
+terveys
+hyvässä kunnossa
+parantua
+levätä
+yksin
+rakastunut
+liikuttunut
+rauhoittunut
+vaatekappale
+shortsit
+alusvaatteet
+naisten puku
+ruoka
+viinirypäleet
+vesimeloni
+salaatti
+vihreä papu
+appelsiinimehu
+siideri
+lasi
+kuppi
+välipala
+voideltu leipäviipale
+voisarvi
+varata pöytä
+leipomo-konditoria
+haluaisin
+paljonko se maksaa
+patonki
+camembert
+kiisseli (quiche)
+ohukainen (crêpe)
+suolainen ohukainen
+suklaasarvi
+ratatouille
+häränlihapata
+kana viinissä
+ylösalaisin käännetty omenapiirakka
+fondue
+kalakeitto
+suklaavaahto
+lautasliina
+tiskiallas
+kahvinkeitin
+ruokailuhuone
+työpöytä, toimisto
+hehkulamppu
+kaupunki
+kaupungin keskusta
+esikaupunki
+vasemmalla
+oikealla
+suoraan eteenpäin
+kulmassa
+kaukana jostakin
+kääntyä
+ylittää
+jatkaa
+suurnopeusjuna
+ulkomaalainen turisti
+lähteä
+saapua
+matkustaa
+ostaa
+myydä
+maksaa
+etsin
+onko teillä
+se on liian kallis
+otan tämän
+jotain muuta
+se on kaikki
+sovittaa
+käteisellä
+kortilla
+kilo jotakin
+pullo jotakin
+pala jotakin
+tusina
+sairaanhoitaja (mies)
+sairaanhoitaja (nainen)
+leipuri
+työskennellä
+yläkoulu
+lukio
+alakoulun opettaja
+lukuvuoden alku
+loma
+kuunnella
+toistaa
+lukea
+matematiikka
+tietotekniikka
+liikunta
+kirjallisuus
+sää on hyvä
+sää on huono
+sataa vettä
+sataa lunta
+tuulee
+paistaa aurinko
+on pilvistä
+kultakala
+kirahvi
+puhua
+syödä
+pitää, rakastaa
+asua
+laulaa
+tanssia
+katsoa
+etsiä
+antaa
+pitää yllä, kantaa
+pelata, soittaa
+kävellä
+jäädä
+ajatella
+minä puhun
+sinä puhut
+hän puhuu
+me puhumme
+te puhutte
+he puhuvat
+minä syön
+me syömme
+pidän
+minä asun
+katson
+me aloitamme
+hän huutaa
+hän ostaa
+lopettaa
+valita
+onnistua
+kasvaa
+lihoa
+laihtua
+pohtia
+totella
+punastua
+täyttää
+minä lopetan
+sinä valitset
+me lopetamme
+he valitsevat
+odottaa
+vastata
+kuulla
+kadottaa
+mennä alas
+palauttaa
+puolustaa
+minä odotan
+sinä vastaat
+hän myy
+me hukkaamme
+te kuulette
+he odottavat
+voida
+haluta
+täytyä
+tietää (tosiasia)
+tuntea (henkilö)
+tulla
+ottaa
+nähdä
+sanoa
+laittaa
+minä voin
+minä haluan
+minun täytyy
+minä tiedän
+nousta ylös
+pestä itsensä
+pukeutua
+mennä nukkumaan
+herätä
+harjata
+käydä kävelyllä
+istuutua
+kiirehtiä
+muistaa
+minä nousen
+sinä peset itsesi
+hän menee nukkumaan
+me pukeudumme
+käydä suihkussa
+syödä aamiaista
+mennä töihin
+mennä kotiin
+ottaa päiväunet
+valmistaa illallista
+katsoa televisiota
+imuroida
+tiskata
+viedä roskat
+rentoutua
+lukea kirjaa
+soittaa puhelimella
+nukkua
+rakastan kovasti
+vihaan
+pidän enemmän
+pidän siitä
+en pidä siitä
+ei lainkaan
+paljon
+vähän
+melko
+yhtä paljon
+avata
+sulkea
+aloittaa
+oppia
+ymmärtää
+unohtaa
+löytää
+kysyä
+auttaa
+käyttää
+mennä sisään
+mennä ulos
+nousta ylös
+juosta
+uida
+kaatua
+tulla takaisin
+palata
+ohittaa
+seurata
+pysäyttää
+ajaa
+hypätä
+kertoa
+selittää
+soittaa, kutsua
+kirjoittaa
+keskustella
+huutaa
+kuiskata
+tervehtiä
+kiittää
+kutsua
+esitellä
+uskoa
+toivoa
+kuvitella
+unelmoida
+epäillä
+päättää
+muistella
+olettaa
+verrata
+laskea
+olla tietämättä
+tunnistaa
+tuomita
+olla kiinnostunut
+vanha, entinen
+onneton
+yhdessä
+kaukainen
+pehmeä, lempeä
+-lle, -ssa
+-sta, -n
+kautta
+jonkun luona
+tuolla kaukana
+päällä
+alla
+ylhäällä
+alhaalla
+keskellä
+sisätiloissa
+koska
+sama, jopa
+minun (maskuliini)
+minun (feminiini)
+minun (monikko)
+sinun (maskuliini)
+sinun (feminiini)
+sinun (monikko)
+hänen (maskuliini)
+hänen (feminiini)
+hänen (monikko)
+teidän
+ystäväni (nainen)
+ystäväsi
+sinne, siihen
+siitä, vähän
+menen sinne
+haluan vähän
+minulla on niitä kaksi
+hän ajattelee sitä
+hän puhuu siitä
+tarvitsemme sitä
+tehkää niin
+mene vain
+älä mene sinne
+olen siellä
+se on tässä
+lähden
+tee itse
+videopelit
+ranskalainen keittiö
+rugby
+koripallo
+juoksu, kilpa
+voimistelu
+pétanque
+sarjakuva
+Cannesin elokuvajuhlat
+tietokoneen hiiri
+sosiaalinen media
+ladata
+uudenvuodenpäivä
+kansallispäivä
+pyhäinpäivä
+jouluillallinen
+joulukuusi
+toivotukset
+hyvää joulua
+hyvää uutta vuotta
+kynttilänpäivä
+musiikin päivä
+loppiainen
+kuninkaiden kakku
+kielo
+aprillipila
+äitienpäivä
+isänpäivä
+markkinat
+huvipuisto
+sentti
+ilmainen
+säästää
+kuluttaa
+lainata
+kirje
+haloo
+soittaa takaisin
+jättää viesti
+postilaatikko
+lähettää
+vastaanottaa
+Belgia
+Sveitsi
+Marokko
+Yhdysvallat
+ranska vieraana kielenä
+bulgaria
+puhua sujuvasti
+käännös
+paljon
+vähän
+muutama
+kaikki (maskuliini)
+kaikki (feminiini)
+hiukan jotakin
+ei yhtään
+Manner-Ranska
+Pariisi
+Marseille
+Lyon
+Bretagne
+Provence
+Korsika
+Eiffel-torni
+Seine
+Loire
+ranskankielinen maailma
+Ranskan akatemia
+Ranskan kansallislaulu
+Vapaus, veljeys, tasa-arvo

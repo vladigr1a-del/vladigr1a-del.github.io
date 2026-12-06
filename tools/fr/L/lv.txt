@@ -1,0 +1,661 @@
+labvakar
+uz drīzu tikšanos
+uz tikšanos rīt
+lūdzu (atbildot uz „paldies”)
+prieks iepazīties
+kā jums klājas
+man klājas labi
+ļoti labi
+nav slikti
+tā un tā
+liels paldies
+jauku dienu
+labu apetīti
+laimīgu ceļu
+mani sauc
+kā tevi sauc
+no kurienes jūs esat
+es esmu no
+es dzīvoju
+man ir divdesmit gadu
+cik jums ir gadu
+vārds
+tu (neformāli)
+mēs, cilvēks (nenoteikti)
+jūs (pieklājīgi vai daudzskaitlī)
+viņi
+viņas
+tevi (uzsvērtā forma)
+viņus (uzsvērtā forma)
+tas ir
+uzrunāt ar „tu”
+uzrunāt ar „jūs”
+runāt uz „tu”
+runāt uz „jūs”
+kundze
+kungs
+draugs
+draudzene
+kolēģis
+kaimiņš
+nepazīstamais
+pieklājība
+izteiciens
+noteiktais artikuls (vīriešu dzimte)
+noteiktais artikuls (sieviešu dzimte)
+noteiktais artikuls patskaņa priekšā
+noteiktais artikuls (daudzskaitlis)
+zēns
+meitene
+vīrietis
+draugs
+skola
+bērni
+grāmata
+galds
+pildspalva
+atslēga
+nenoteiktais artikuls (vīriešu dzimte)
+nenoteiktais artikuls (sieviešu dzimte)
+nenoteiktais artikuls (daudzskaitlis)
+kaķis
+krēsls
+soma
+māja
+zīmulis
+durvis
+burtnīca
+logs
+grāmatas
+draugi
+nedaudz (vīriešu dzimte)
+nedaudz (sieviešu dzimte)
+nedaudz (patskaņa priekšā)
+nedaudz maizes
+nedaudz gaļas
+nedaudz ūdens
+nedaudz piena
+nedaudz ievārījuma
+nedaudz siera
+nedaudz eļļas
+nedaudz zupas
+nedaudz cukura
+nedaudz sāls
+nedaudz sviesta
+students
+studente
+dziedātājs
+dziedātāja
+aktieris
+aktrise
+suns
+kuce
+kaimiņiene
+direktors
+direktore
+karalis
+karaliene
+zirgs
+zirgi
+avīze
+avīzes
+dzīvnieks
+dzīvnieki
+putns
+putni
+kūka
+kūkas
+rotaslieta
+rotaslietas
+acs
+acis
+šis (vīriešu dzimte)
+šis (vīriešu dzimte patskaņa priekšā)
+šī
+šie, tie
+šī grāmata
+šis vīrietis
+šī sieviete
+šie bērni
+lūk
+lūk, tur
+tas
+šis šeit
+es esmu
+tu esi
+viņš ir
+viņa ir
+mēs esam
+jūs esat
+viņi ir
+viņas ir
+būt
+es neesmu
+tas nav
+vai tu esi
+viņš bija
+tas būs
+man ir
+tev ir
+viņam ir
+viņai ir
+mums ir
+viņiem ir
+viņām ir
+būt (piederēt)
+man nav
+būt izsalkušam
+būt izslāpušam
+baidīties
+būt taisnībai
+būt karstam
+būt aukstam
+gribēt gulēt
+kļūdīties
+vajadzēt
+gribēties
+sāp galva
+paveicas
+izskatīties
+notikt
+būt tikšanās
+būt laiks
+būt drudzis
+sāp vēders
+es eju
+tu ej
+viņš iet
+viņa iet
+mēs ejam
+viņi iet
+viņas iet
+iet
+iet uz
+braukt ar, braukt uz
+es redzēšu
+iesim
+es daru
+tu dari
+viņš dara
+viņa dara
+mēs darām
+viņi dara
+darīt
+nodarboties ar sportu
+gatavot ēdienu
+iet iepirkties
+uzkopt māju
+būt uzmanīgam
+stāvēt rindā
+ko (aiz prievārda)
+kurš (vīriešu dzimte)
+kura (sieviešu dzimte)
+jautājuma partikula
+ir
+nav
+vai ir
+bija
+tie ir
+vajag
+paliek
+trūkst
+runa ir par
+šķiet
+labāk ir
+vairs ne
+vēl ne
+jā (uz noliegtu jautājumu)
+es arī ne
+akūta uzsvara zīme
+gravis
+cirkumfleks
+trēma
+sedilja
+defise
+apostrofs
+lielais burts
+mazais burts
+izrunāt pa burtiem
+kā tas tiek rakstīts
+atkārtojiet, lūdzu
+lēnāk
+es nesaprotu
+simts
+tūkstotis
+divdesmit viens
+trīsdesmit viens
+septiņdesmit viens
+astoņdesmit viens
+deviņdesmit viens
+ceturtais
+piektais
+sestais
+septītais
+astotais
+devītais
+desmitais
+pirmoreiz
+pirmajā stāvā
+divdesmitais gadsimts
+pirmdienās
+kāds šodien datums
+svētki, ballīte
+pirmais maijs
+vasarā
+pavasarī
+četrpadsmitais jūlijs
+diena (gaišais laiks)
+vakars
+šonakt
+cik pulkstenis
+pulkstenis ir viens
+pulkstenis ir divi
+ceturksnis pāri
+puse
+bez ceturkšņa
+bez desmit
+modinātājs
+cikos
+dažreiz
+katru nedēļu
+reizi mēnesī
+divreiz gadā
+visu laiku
+vēl, atkal
+beidzot
+vispirms
+ilgi
+gaišs
+vecāki
+brālēns
+māsīca
+sieva, sieviete
+sievastēvs, vīratēvs
+sievasmāte, vīramāte
+svainis
+vedekla, svaine
+vecvecāki
+draugs, puisis
+draudzene, meitene
+jauns cilvēks
+vecs vīrs
+mazs, īss
+liels, resns
+sarkanmatains
+inteliģents
+vēders
+veselība
+labā formā
+atveseļoties
+atpūsties
+viens
+iemīlējies
+aizkustināts
+nomierināts
+apģērba gabals
+šorti
+apakšveļa
+sieviešu uzvalks
+ēdiens
+vīnogas
+arbūzs
+salāti
+zaļās pupiņas
+apelsīnu sula
+sidrs
+glāze
+tase
+launags
+maizes šķēle ar smēri
+kruasāns
+rezervēt galdiņu
+konditoreja
+es vēlētos
+cik tas maksā
+bagete
+kamamberts
+kiša
+plānā pankūka
+sāļā pankūka
+šokolādes maizīte
+ratatuijs
+liellopa gaļas sautējums
+vista vīnā
+apgriezta ābolu kūka
+fondī
+zivju sautējums
+šokolādes mūss
+salvete
+izlietne
+kafijas automāts
+ēdamistaba
+rakstāmgalds, birojs
+spuldze
+pilsēta
+pilsētas centrs
+piepilsēta
+pa kreisi
+pa labi
+taisni uz priekšu
+stūrī
+tālu no
+pagriezties
+šķērsot
+turpināt
+ātrvilciens
+ārzemju tūrists
+aizbraukt
+ierasties
+ceļot
+pirkt
+pārdot
+maksāt
+es meklēju
+vai jums ir
+tas ir pārāk dārgi
+es to ņemšu
+vēl kaut ko
+tas ir viss
+pielaikot
+skaidrā naudā
+ar karti
+kilograms
+pudele
+gabals
+ducis
+medicīnas brālis
+medicīnas māsa
+maiznieks
+strādāt
+pamatskolas vecākās klases
+vidusskola
+sākumskolas skolotājs
+mācību gada sākums
+brīvlaiks
+klausīties
+atkārtot
+lasīt
+matemātika
+informātika
+sports (mācību priekšmets)
+literatūra
+laiks ir jauks
+laiks ir slikts
+līst lietus
+sniegs
+vējains
+saulains
+mākoņains
+zelta zivtiņa
+žirafe
+runāt
+ēst
+mīlēt, patikt
+dzīvot
+dziedāt
+dejot
+skatīties
+meklēt
+dot
+valkāt, nest
+spēlēt
+iet kājām
+palikt
+domāt
+es runāju
+tu runā
+viņš runā
+mēs runājam
+jūs runājat
+viņi runā
+es ēdu
+mēs ēdam
+man patīk
+es dzīvoju
+es skatos
+mēs sākam
+viņš sauc
+viņš pērk
+pabeigt
+izvēlēties
+gūt panākumus
+augt
+uzbaroties
+novājēt
+pārdomāt
+paklausīt
+nosarkt
+piepildīt
+es beidzu
+tu izvēlies
+mēs beidzam
+viņi izvēlas
+gaidīt
+atbildēt
+dzirdēt
+zaudēt
+nokāpt
+atdot
+aizstāvēt
+es gaidu
+tu atbildi
+viņš pārdod
+mēs zaudējam
+jūs dzirdat
+viņi gaida
+varēt
+gribēt
+būt jāveic
+zināt (faktu)
+pazīt (cilvēku)
+nākt
+ņemt
+redzēt
+teikt
+likt
+es varu
+es gribu
+man jāveic
+es zinu
+celties
+mazgāties
+ģērbties
+iet gulēt
+mosties
+sukāt
+iet pastaigāties
+apsēsties
+steigties
+atcerēties
+es ceļos
+tu mazgājies
+viņš iet gulēt
+mēs ģērbjamies
+mazgāties dušā
+brokastot
+iet uz darbu
+atgriezties mājās
+nosnausties
+gatavot vakariņas
+skatīties televizoru
+putekļsūcēt
+mazgāt traukus
+iznest atkritumus
+atpūsties
+lasīt grāmatu
+zvanīt pa tālruni
+gulēt
+es dievinu
+es ienīstu
+es dodu priekšroku
+man tas patīk
+man tas nepatīk
+nemaz
+daudz
+nedaudz
+diezgan
+tikpat
+atvērt
+aizvērt
+sākt
+mācīties
+saprast
+aizmirst
+atrast
+jautāt
+palīdzēt
+izmantot
+ieiet
+iziet
+uzkāpt
+skriet
+peldēt
+nokrist
+atgriezties
+atgriezties (atpakaļ)
+paiet garām
+sekot
+apturēt
+vadīt
+lēkt
+stāstīt
+paskaidrot
+saukt, zvanīt
+rakstīt
+apspriest
+kliegt
+čukstēt
+sveikt
+pateikties
+uzaicināt
+iepazīstināt
+ticēt
+cerēt
+iedomāties
+sapņot
+šaubīties
+izlemt
+atsaukt atmiņā
+pieņemt
+salīdzināt
+skaitīt
+nezināt
+atpazīt
+spriest
+interesēties
+vecs, bijušais
+nelaimīgs
+kopā
+tāls
+mīksts, maigs
+uz, pie
+no, ap
+caur
+pie (kāda mājās)
+tur tālumā
+virsū
+apakšā
+augšā
+lejā
+vidū
+iekšā (ēkā)
+jo
+tas pats, pat
+mans (vīriešu dzimte)
+mana (sieviešu dzimte)
+mani (daudzskaitlis)
+tavs (vīriešu dzimte)
+tava (sieviešu dzimte)
+tavi (daudzskaitlis)
+viņa, viņas (vīriešu dzimte)
+viņa, viņas (sieviešu dzimte)
+viņa, viņas (daudzskaitlis)
+jūsu
+mana draudzene
+tavs draugs
+tur, uz to
+no tā, nedaudz
+es eju turp
+es gribu nedaudz
+man ir divi no tiem
+viņš par to domā
+viņa par to runā
+mums to vajag
+dariet to
+ej tikai
+neej turp
+es esmu tur
+viss gatavs
+es aizeju
+pats meistaro
+videospēles
+franču virtuve
+regbijs
+basketbols
+skriešana, sacīkste
+vingrošana
+petanks
+komikss
+Kannu festivāls
+datora pele
+sociālais tīkls
+lejupielādēt
+Jaunais gads
+valsts svētki
+Visu svēto diena
+Ziemassvētku vakariņas
+Ziemassvētku eglīte
+vēlējumi
+priecīgus Ziemassvētkus
+laimīgu Jauno gadu
+Sveču diena
+Mūzikas diena
+Zvaigznes diena
+ķēniņu kūka
+maijpuķīte
+Pirmā aprīļa joks
+Mātes diena
+Tēva diena
+gadatirgus
+atrakciju parks
+cents
+bez maksas
+ietaupīt
+tērēt
+aizņemties
+vēstule
+halo
+atzvanīt
+atstāt ziņojumu
+pastkaste
+nosūtīt
+saņemt
+Beļģija
+Šveice
+Maroka
+Amerikas Savienotās Valstis
+franču valoda kā svešvaloda
+bulgāru valoda
+runāt plūstoši
+tulkojums
+daudz
+maz
+daži
+visi
+visas
+mazliet no
+neviens
+kontinentālā Francija
+Parīze
+Marseļa
+Liona
+Bretaņa
+Provansa
+Korsika
+Eifeļa tornis
+Sēna
+Luāra
+franču valodas pasaule
+Franču akadēmija
+Francijas himna
+Brīvība, vienlīdzība, brālība

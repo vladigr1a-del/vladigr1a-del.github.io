@@ -1,0 +1,661 @@
+buenas tardes
+hasta pronto
+hasta mañana
+de nada
+encantado de conocerte
+cómo está usted
+estoy bien
+muy bien
+no está mal
+así así
+muchas gracias
+que tengas un buen día
+buen provecho
+buen viaje
+me llamo
+cómo te llamas
+de dónde es usted
+vengo de
+vivo en
+tengo veinte años
+cuántos años tiene
+nombre de pila
+tú
+nosotros, uno (impersonal)
+usted, ustedes
+ellos
+ellas
+a ti (forma tónica)
+a ellos (forma tónica)
+es
+tutear
+tratar de usted
+decir «tú»
+decir «usted»
+señora
+señor
+amigo
+amiga
+colega
+vecino
+desconocido
+cortesía
+expresión
+artículo definido (masculino)
+artículo definido (femenino)
+artículo definido ante vocal
+artículo definido (plural)
+el chico
+la chica
+el hombre
+el amigo
+la escuela
+los niños
+el libro
+la mesa
+el bolígrafo
+la llave
+artículo indefinido (masculino)
+artículo indefinido (femenino)
+artículo indefinido (plural)
+un gato
+una silla
+una bolsa
+una casa
+un lápiz
+una puerta
+un cuaderno
+una ventana
+libros
+amigos
+algo de (masculino)
+algo de (femenino)
+algo de (ante vocal)
+algo de pan
+algo de carne
+algo de agua
+algo de leche
+algo de mermelada
+algo de queso
+algo de aceite
+algo de sopa
+algo de azúcar
+algo de sal
+algo de mantequilla
+estudiante (chico)
+estudiante (chica)
+cantante (hombre)
+cantante (mujer)
+actor
+actriz
+perro
+perra
+vecina
+director
+directora
+rey
+reina
+caballo
+caballos
+periódico
+periódicos
+animal
+animales
+pájaro
+pájaros
+pastel
+pasteles
+joya
+joyas
+ojo
+ojos
+este (masculino)
+este (masculino ante vocal)
+esta
+estos, aquellos
+este libro
+este hombre
+esta mujer
+estos niños
+aquí está
+allí está
+eso, lo
+este de aquí
+soy
+eres
+él es
+ella es
+somos
+son (ustedes)
+ellos son
+ellas son
+ser
+no soy
+no es
+eres tú
+él era
+será
+tengo
+tienes
+él tiene
+ella tiene
+tenemos
+tienen
+ellas tienen
+tener
+no tengo
+tener hambre
+tener sed
+tener miedo
+tener razón
+tener calor
+tener frío
+tener sueño
+equivocarse
+necesitar
+tener ganas de
+tener dolor de cabeza
+tener suerte
+parecer
+tener lugar
+tener una cita
+tener tiempo
+tener fiebre
+tener dolor de estómago
+voy
+vas
+él va
+ella va
+vamos
+van
+ellas van
+ir
+ir a
+ir en, ir a
+voy a ver
+vamos
+hago
+haces
+él hace
+ella hace
+hacemos
+hacen
+hacer
+hacer deporte
+cocinar
+hacer la compra
+hacer las tareas del hogar
+prestar atención
+hacer cola
+qué (tras preposición)
+cuál (masculino)
+cuál (femenino)
+partícula interrogativa
+hay
+no hay
+hay (pregunta)
+había
+son
+es necesario
+queda
+falta
+se trata de
+parece
+es mejor
+ya no
+todavía no
+sí (a una pregunta negativa)
+yo tampoco
+acento agudo
+acento grave
+acento circunflejo
+diéresis
+cedilla
+guion
+apóstrofo
+letra mayúscula
+letra minúscula
+deletrear
+cómo se escribe
+repita, por favor
+más despacio
+no entiendo
+cien
+mil
+veintiuno
+treinta y uno
+setenta y uno
+ochenta y uno
+noventa y uno
+cuarto
+quinto
+sexto
+séptimo
+octavo
+noveno
+décimo
+la primera vez
+en la primera planta
+el siglo veinte
+los lunes
+qué fecha es
+fiesta
+el primero de mayo
+en verano
+en primavera
+el catorce de julio
+el día (parte con luz)
+la tarde-noche
+esta noche
+qué hora es
+es la una
+son las dos
+y cuarto
+y media
+menos cuarto
+menos diez
+despertador
+a qué hora
+a veces
+cada semana
+una vez al mes
+dos veces al año
+todo el tiempo
+todavía, otra vez
+por fin
+ante todo
+mucho tiempo
+claro
+padres
+primo
+prima
+esposa, mujer
+suegro
+suegra
+cuñado
+cuñada
+abuelos
+amigo, novio
+amiga, novia
+joven
+anciano
+pequeño, bajo
+grande, gordo
+pelirrojo
+inteligente
+vientre
+salud
+en forma
+recuperarse
+descansar
+solo
+enamorado
+conmovido
+tranquilizado
+prenda de vestir
+pantalones cortos
+ropa interior
+traje de chaqueta (mujer)
+comida
+uvas
+sandía
+lechuga, ensalada
+judía verde
+zumo de naranja
+sidra
+vaso
+taza
+merienda
+rebanada de pan con untable
+cruasán
+reservar una mesa
+pastelería
+quisiera
+cuánto cuesta
+baguette
+camembert
+quiche
+crepe
+crepe salada
+bollo de chocolate
+ratatouille
+estofado de ternera
+pollo al vino
+tarta de manzana invertida
+fondue
+guiso de pescado
+mousse de chocolate
+servilleta
+fregadero
+cafetera
+comedor
+escritorio, despacho
+bombilla
+ciudad
+centro de la ciudad
+afueras
+a la izquierda
+a la derecha
+todo recto
+en la esquina
+lejos de
+girar
+cruzar
+continuar
+tren de alta velocidad
+turista extranjero
+salir
+llegar
+viajar
+comprar
+vender
+pagar
+busco
+tienen
+es demasiado caro
+me lo llevo
+algo más
+eso es todo
+probarse
+en efectivo
+con tarjeta
+un kilo de
+una botella de
+un trozo de
+una docena
+enfermero
+enfermera
+panadero
+trabajar
+primer ciclo de secundaria
+bachillerato
+maestro de primaria
+comienzo del curso escolar
+vacaciones
+escuchar
+repetir
+leer
+matemáticas
+informática
+educación física
+literatura
+hace buen tiempo
+hace mal tiempo
+llueve
+nieva
+hace viento
+hace sol
+está nublado
+pez dorado
+jirafa
+hablar
+comer
+gustar, amar
+vivir
+cantar
+bailar
+mirar
+buscar
+dar
+llevar
+jugar
+caminar
+quedarse
+pensar
+hablo
+hablas
+él habla
+hablamos
+habláis
+ellos hablan
+como
+comemos
+me gusta
+vivo
+miro
+empezamos
+él llama
+él compra
+terminar
+elegir
+tener éxito
+crecer
+engordar
+adelgazar
+reflexionar
+obedecer
+ruborizarse
+llenar
+termino
+eliges
+terminamos
+ellos eligen
+esperar
+responder
+oír
+perder
+bajar
+devolver
+defender
+espero
+respondes
+él vende
+perdemos
+oís
+ellos esperan
+poder
+querer
+deber
+saber (un hecho)
+conocer (a una persona)
+venir
+tomar
+ver
+decir
+poner
+puedo
+quiero
+debo
+sé
+levantarse
+lavarse
+vestirse
+acostarse
+despertarse
+cepillarse
+dar un paseo
+sentarse
+darse prisa
+acordarse
+me levanto
+te lavas
+él se acuesta
+nos vestimos
+ducharse
+desayunar
+ir al trabajo
+volver a casa
+echar la siesta
+preparar la cena
+ver la televisión
+pasar la aspiradora
+fregar los platos
+sacar la basura
+relajarse
+leer un libro
+llamar por teléfono
+dormir
+adoro
+odio
+prefiero
+me gusta eso
+no me gusta eso
+en absoluto
+mucho
+un poco
+bastante
+tanto
+abrir
+cerrar
+empezar
+aprender
+entender
+olvidar
+encontrar
+preguntar
+ayudar
+usar
+entrar
+salir (de un sitio)
+subir
+correr
+nadar
+caer
+volver
+regresar
+pasar
+seguir
+parar
+conducir
+saltar
+contar
+explicar
+llamar
+escribir
+discutir
+gritar
+susurrar
+saludar
+agradecer
+invitar
+presentar
+creer
+esperar (tener esperanza)
+imaginar
+soñar
+dudar
+decidir
+recordar
+suponer
+comparar
+contar (números)
+no saber
+reconocer
+juzgar
+interesarse por
+viejo, antiguo
+infeliz
+juntos
+lejano
+suave, tierno
+a, en
+de, desde
+por, a través de
+en casa de
+allá
+encima
+debajo
+arriba
+abajo
+en medio
+dentro (del edificio)
+porque
+mismo, incluso
+mi (masculino)
+mi (femenino)
+mis (plural)
+tu (masculino)
+tu (femenino)
+tus (plural)
+su (masculino)
+su (femenino)
+sus (plural)
+vuestro
+mi amiga
+tu amigo
+allí, a ello
+de ello, algo
+voy allí
+quiero un poco
+tengo dos de ellos
+él piensa en ello
+ella habla de ello
+lo necesitamos
+adelante
+venga
+no vayas allí
+estoy allí
+ya está
+me voy
+bricolaje
+videojuegos
+cocina francesa
+rugby
+baloncesto
+correr, carrera
+gimnasia
+petanca
+cómic
+Festival de Cannes
+ratón de ordenador
+red social
+descargar
+Año Nuevo
+fiesta nacional
+Día de Todos los Santos
+cena de Nochebuena
+árbol de Navidad
+deseos
+feliz Navidad
+feliz año nuevo
+Candelaria
+Día de la Música
+Epifanía
+roscón de reyes
+muguete
+inocentada de abril
+Día de la Madre
+Día del Padre
+feria
+parque de atracciones
+céntimo
+gratis
+ahorrar
+gastar
+pedir prestado
+carta
+diga (al teléfono)
+volver a llamar
+dejar un mensaje
+buzón
+enviar
+recibir
+Bélgica
+Suiza
+Marruecos
+Estados Unidos
+francés como lengua extranjera
+búlgaro
+hablar con fluidez
+traducción
+mucho
+poco
+algunos
+todos
+todas
+un poco de
+ningún
+Francia continental
+París
+Marsella
+Lyon
+Bretaña
+Provenza
+Córcega
+Torre Eiffel
+el Sena
+el Loira
+mundo francófono
+Academia Francesa
+himno francés
+Libertad, Igualdad, Fraternidad

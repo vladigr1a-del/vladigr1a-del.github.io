@@ -1,0 +1,661 @@
+labas vakaras
+iki greito
+iki rytojaus
+prašom (atsakymas į „ačiū“)
+malonu susipažinti
+kaip jums sekasi
+man sekasi gerai
+labai gerai
+neblogai
+šiaip sau
+labai ačiū
+geros dienos
+skanaus
+laimingos kelionės
+mano vardas
+koks tavo vardas
+iš kur jūs
+aš esu iš
+gyvenu
+man dvidešimt metų
+kiek jums metų
+vardas
+tu (neformaliai)
+mes, žmogus (neapibrėžtai)
+jūs (mandagiai arba daugiskaita)
+jie
+jos
+tave (kirčiuota forma)
+juos (kirčiuota forma)
+tai yra
+kreiptis „tu“
+kreiptis „jūs“
+sakyti „tu“
+sakyti „jūs“
+ponia
+ponas
+draugas
+draugė
+kolega
+kaimynas
+nepažįstamasis
+mandagumas
+posakis
+apibrėžtasis artikelis (vyriškoji giminė)
+apibrėžtasis artikelis (moteriškoji giminė)
+apibrėžtasis artikelis prieš balsę
+apibrėžtasis artikelis (daugiskaita)
+berniukas
+mergaitė
+vyras
+draugas
+mokykla
+vaikai
+knyga
+stalas
+rašiklis
+raktas
+neapibrėžtasis artikelis (vyriškoji giminė)
+neapibrėžtasis artikelis (moteriškoji giminė)
+neapibrėžtasis artikelis (daugiskaita)
+katė
+kėdė
+krepšys
+namas
+pieštukas
+durys
+sąsiuvinis
+langas
+knygos
+draugai
+šiek tiek (vyriškoji giminė)
+šiek tiek (moteriškoji giminė)
+šiek tiek (prieš balsę)
+šiek tiek duonos
+šiek tiek mėsos
+šiek tiek vandens
+šiek tiek pieno
+šiek tiek uogienės
+šiek tiek sūrio
+šiek tiek aliejaus
+šiek tiek sriubos
+šiek tiek cukraus
+šiek tiek druskos
+šiek tiek sviesto
+studentas
+studentė
+dainininkas
+dainininkė
+aktorius
+aktorė
+šuo
+kalė
+kaimynė
+direktorius
+direktorė
+karalius
+karalienė
+arklys
+arkliai
+laikraštis
+laikraščiai
+gyvūnas
+gyvūnai
+paukštis
+paukščiai
+tortas
+tortai
+brangenybė
+brangenybės
+akis
+akys
+šis (vyriškoji giminė)
+šis (vyriškoji giminė prieš balsę)
+ši
+šie, anie
+ši knyga
+šis vyras
+ši moteris
+šie vaikai
+štai
+štai ten
+tai
+šitas čia
+aš esu
+tu esi
+jis yra
+ji yra
+mes esame
+jūs esate
+jie yra
+jos yra
+būti
+aš nesu
+tai nėra
+ar tu esi
+jis buvo
+tai bus
+aš turiu
+tu turi
+jis turi
+ji turi
+mes turime
+jie turi
+jos turi
+turėti
+aš neturiu
+būti alkanam
+būti ištroškusiam
+bijoti
+būti teisiam
+būti karšta
+būti šalta
+norėti miego
+klysti
+reikėti
+norėtis
+skauda galvą
+sekasi
+atrodyti
+vykti
+turėti susitikimą
+turėti laiko
+turėti karščiavimą
+skauda pilvą
+aš einu
+tu eini
+jis eina
+ji eina
+mes einame
+jie eina
+jos eina
+eiti
+eiti į
+važiuoti su, važiuoti į
+pamatysiu
+eime
+aš darau
+tu darai
+jis daro
+ji daro
+mes darome
+jie daro
+daryti
+sportuoti
+gaminti maistą
+eiti apsipirkti
+tvarkyti namus
+būti dėmesingam
+stovėti eilėje
+ką (po prielinksnio)
+kuris (vyriškoji giminė)
+kuri (moteriškoji giminė)
+klausiamoji dalelė
+yra
+nėra
+ar yra
+buvo
+tai yra (jie)
+reikia
+lieka
+trūksta
+kalbama apie
+atrodo
+geriau
+nebe
+dar ne
+taip (atsakymas į neigiamą klausimą)
+aš irgi ne
+ūmusis kirtis
+gravis
+cirkumfleksas
+trema
+sedilė
+brūkšnelis
+apostrofas
+didžioji raidė
+mažoji raidė
+tarti raidėmis
+kaip tai rašoma
+pakartokite, prašom
+lėčiau
+nesuprantu
+šimtas
+tūkstantis
+dvidešimt vienas
+trisdešimt vienas
+septyniasdešimt vienas
+aštuoniasdešimt vienas
+devyniasdešimt vienas
+ketvirtas
+penktas
+šeštas
+septintas
+aštuntas
+devintas
+dešimtas
+pirmą kartą
+pirmame aukšte
+dvidešimtas amžius
+pirmadieniais
+kokia šiandien data
+šventė, vakarėlis
+gegužės pirmoji
+vasarą
+pavasarį
+liepos keturioliktoji
+diena (šviesioji paros dalis)
+vakaras
+šįnakt
+kiek valandų
+pirma valanda
+antra valanda
+penkiolika po
+pusė
+be penkiolikos
+be dešimties
+žadintuvas
+kelintą valandą
+kartais
+kas savaitę
+kartą per mėnesį
+du kartus per metus
+visą laiką
+dar, vėl
+pagaliau
+visų pirma
+ilgai
+šviesus
+tėvai
+pusbrolis
+pusseserė
+žmona, moteris
+uošvis, anytos vyras
+uošvė, anyta
+svainis
+svainė, žmonos sesuo
+seneliai
+draugas, vaikinas
+draugė, mergina
+jaunas žmogus
+senis
+mažas, žemas
+didelis, storas
+rudaplaukis
+protingas
+pilvas
+sveikata
+geros formos
+pasveikti
+pailsėti
+vienas
+įsimylėjęs
+sujaudintas
+nuraminti
+drabužis
+šortai
+apatiniai drabužiai
+moteriškas kostiumas
+maistas
+vynuogės
+arbūzas
+salotos
+žalios pupelės
+apelsinų sultys
+sidras
+stiklinė
+puodelis
+pavakarys
+duonos riekė su užtepu
+croissant
+rezervuoti staliuką
+konditerija
+norėčiau
+kiek tai kainuoja
+batonas
+kamambaras
+kišas
+blynas
+sūrus blynas
+šokoladinė bandelė
+ratatuilis
+jautienos troškinys
+višta vyne
+apverstas obuolių pyragas
+fondiu
+žuvies troškinys
+šokoladinis kremas
+servetėlė
+kriauklė
+kavos aparatas
+valgomasis
+rašomasis stalas, kabinetas
+lemputė
+miestas
+miesto centras
+priemiestis
+į kairę
+į dešinę
+tiesiai
+kampe
+toli nuo
+pasukti
+pereiti
+tęsti
+greitasis traukinys
+užsienio turistas
+išvykti
+atvykti
+keliauti
+pirkti
+parduoti
+mokėti
+ieškau
+ar turite
+per brangu
+paimsiu tai
+dar kas nors
+tai viskas
+išmatuoti
+grynaisiais
+kortele
+kilogramas
+butelis
+gabalas
+tuzinas
+slaugytojas
+slaugytoja
+kepėjas
+dirbti
+progimnazija
+gimnazija
+pradinių klasių mokytojas
+mokslo metų pradžia
+atostogos
+klausyti
+kartoti
+skaityti
+matematika
+informatika
+kūno kultūra
+literatūra
+oras gražus
+oras blogas
+lyja
+sninga
+vėjuota
+saulėta
+debesuota
+auksinė žuvytė
+žirafa
+kalbėti
+valgyti
+mėgti, mylėti
+gyventi
+dainuoti
+šokti
+žiūrėti
+ieškoti
+duoti
+dėvėti, nešti
+žaisti
+vaikščioti
+pasilikti
+galvoti
+aš kalbu
+tu kalbi
+jis kalba
+mes kalbame
+jūs kalbate
+jie kalba
+aš valgau
+mes valgome
+man patinka
+aš gyvenu
+aš žiūriu
+mes pradedame
+jis šaukia
+jis perka
+baigti
+rinktis
+sėkmingai pasiekti
+augti
+priaugti svorio
+numesti svorio
+pagalvoti
+klausyti (paklusti)
+paraudonuoti
+pripildyti
+aš baigiu
+tu renkiesi
+mes baigiame
+jie renkasi
+laukti
+atsakyti
+girdėti
+prarasti
+nusileisti
+grąžinti
+ginti
+aš laukiu
+tu atsakai
+jis parduoda
+mes prarandame
+jūs girdite
+jie laukia
+galėti
+norėti
+turėti (privalėti)
+žinoti (faktą)
+pažinti (asmenį)
+ateiti
+imti
+matyti
+sakyti
+dėti
+aš galiu
+aš noriu
+aš turiu
+aš žinau
+keltis
+praustis
+rengtis
+eiti miegoti
+busti
+šukuotis
+eiti pasivaikščioti
+atsisėsti
+skubėti
+prisiminti
+aš keliuosi
+tu prausiesi
+jis eina miegoti
+mes rengiamės
+nusiprausti po dušu
+pusryčiauti
+eiti į darbą
+grįžti namo
+numigti
+ruošti vakarienę
+žiūrėti televizorių
+siurbti dulkes
+plauti indus
+išnešti šiukšles
+atsipalaiduoti
+skaityti knygą
+skambinti telefonu
+miegoti
+dievinu
+nekenčiu
+labiau mėgstu
+man tai patinka
+man tai nepatinka
+visai ne
+daug
+šiek tiek
+gana
+tiek pat
+atidaryti
+uždaryti
+pradėti
+mokytis
+suprasti
+pamiršti
+rasti
+klausti
+padėti
+naudoti
+įeiti
+išeiti
+užlipti
+bėgti
+plaukti
+nukristi
+grįžti
+sugrįžti
+praeiti
+sekti
+sustabdyti
+vairuoti
+šokti (šuoliu)
+pasakoti
+paaiškinti
+šaukti, skambinti
+rašyti
+aptarti
+šaukti (rėkti)
+šnabždėti
+sveikinti
+dėkoti
+pakviesti
+pristatyti
+tikėti
+tikėtis
+įsivaizduoti
+svajoti
+abejoti
+nuspręsti
+prisiminti (atgaivinti)
+spėti
+palyginti
+skaičiuoti
+nežinoti
+atpažinti
+teisti
+domėtis
+senas, buvęs
+nelaimingas
+kartu
+tolimas
+minkštas, švelnus
+į, prie
+iš, nuo
+per
+pas (kieno nors namuose)
+ten toli
+viršuje
+apačioje
+aukštyn
+žemyn
+viduryje
+viduje (pastato)
+nes
+tas pats, net
+mano (vyriškoji giminė)
+mano (moteriškoji giminė)
+mano (daugiskaita)
+tavo (vyriškoji giminė)
+tavo (moteriškoji giminė)
+tavo (daugiskaita)
+jo, jos (vyriškoji giminė)
+jo, jos (moteriškoji giminė)
+jo, jos (daugiskaita)
+jūsų
+mano draugė
+tavo draugas
+ten, į tai
+iš to, šiek tiek
+einu ten
+noriu šiek tiek
+turiu du iš jų
+jis apie tai galvoja
+ji apie tai kalba
+mums to reikia
+drąsiai
+eik
+neik ten
+aš ten
+viskas paruošta
+išeinu
+pasidaryk pats
+vaizdo žaidimai
+prancūzų virtuvė
+regbis
+krepšinis
+bėgimas, lenktynės
+gimnastika
+petankė
+komiksas
+Kanų festivalis
+kompiuterio pelė
+socialinis tinklas
+atsisiųsti
+Naujieji metai
+valstybės šventė
+Vėlinės
+Kūčių vakarienė
+Kalėdų eglutė
+linkėjimai
+linksmų Kalėdų
+laimingų Naujųjų metų
+Grabnyčios
+Muzikos diena
+Trys karaliai
+karalių pyragas
+pakalnutė
+balandžio pirmosios pokštas
+Motinos diena
+Tėvo diena
+mugė
+pramogų parkas
+centas
+nemokamai
+taupyti
+leisti
+skolintis
+laiškas
+alio
+perskambinti
+palikti žinutę
+pašto dėžutė
+išsiųsti
+gauti
+Belgija
+Šveicarija
+Marokas
+Jungtinės Valstijos
+prancūzų kaip užsienio kalba
+bulgarų
+kalbėti laisvai
+vertimas
+daug
+mažai
+keli
+visi
+visos
+trupinėlis
+joks
+žemyninė Prancūzija
+Paryžius
+Marselis
+Lionas
+Bretanė
+Provansas
+Korsika
+Eifelio bokštas
+Sena
+Luara
+prancūzakalbis pasaulis
+Prancūzų akademija
+Prancūzijos himnas
+Laisvė, lygybė, brolybė

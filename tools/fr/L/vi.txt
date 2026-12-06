@@ -1,0 +1,661 @@
+chào buổi tối
+hẹn sớm gặp lại
+hẹn mai gặp lại
+không có gì
+rất vui được gặp bạn
+ông bà khỏe không
+tôi khỏe
+rất tốt
+không tệ
+tàm tạm
+cảm ơn rất nhiều
+chúc một ngày tốt lành
+chúc ngon miệng
+chúc thượng lộ bình an
+tôi tên là
+bạn tên là gì
+ông bà từ đâu đến
+tôi đến từ
+tôi sống ở
+tôi hai mươi tuổi
+ông bà bao nhiêu tuổi
+tên riêng
+bạn (thân mật)
+chúng ta, người ta (phiếm chỉ)
+ông bà, các bạn (lịch sự hoặc số nhiều)
+họ (giống đực)
+họ (giống cái)
+bạn (dạng nhấn mạnh)
+họ (dạng nhấn mạnh)
+đó là
+xưng hô «tu»
+xưng hô «vous»
+gọi bằng «tu»
+gọi bằng «vous»
+bà, quý bà
+ông, quý ông
+bạn (nam)
+bạn (nữ)
+đồng nghiệp
+hàng xóm
+người lạ
+sự lịch sự
+cách nói
+mạo từ xác định (giống đực)
+mạo từ xác định (giống cái)
+mạo từ xác định trước nguyên âm
+mạo từ xác định (số nhiều)
+cậu bé
+cô bé
+người đàn ông
+người bạn
+trường học
+những đứa trẻ
+quyển sách
+cái bàn
+cái bút
+chìa khóa
+mạo từ không xác định (giống đực)
+mạo từ không xác định (giống cái)
+mạo từ không xác định (số nhiều)
+một con mèo
+một cái ghế
+một cái túi
+một ngôi nhà
+một cây bút chì
+một cánh cửa
+một quyển vở
+một cửa sổ
+những quyển sách
+những người bạn
+một ít (giống đực)
+một ít (giống cái)
+một ít (trước nguyên âm)
+một ít bánh mì
+một ít thịt
+một ít nước
+một ít sữa
+một ít mứt
+một ít phô mai
+một ít dầu
+một ít súp
+một ít đường
+một ít muối
+một ít bơ
+sinh viên (nam)
+sinh viên (nữ)
+ca sĩ (nam)
+ca sĩ (nữ)
+diễn viên nam
+diễn viên nữ
+con chó
+con chó cái
+bà hàng xóm
+giám đốc (nam)
+giám đốc (nữ)
+nhà vua
+nữ hoàng
+con ngựa
+những con ngựa
+tờ báo
+những tờ báo
+con vật
+những con vật
+con chim
+những con chim
+cái bánh
+những cái bánh
+món trang sức
+những món trang sức
+con mắt
+đôi mắt
+này (giống đực)
+này (giống đực, trước nguyên âm)
+này (giống cái)
+những cái này, những cái kia
+quyển sách này
+người đàn ông này
+người phụ nữ này
+những đứa trẻ này
+đây là
+kia là
+cái đó, nó
+cái này
+tôi là
+bạn là
+anh ấy là
+cô ấy là
+chúng tôi là
+các bạn là
+họ là
+họ là (giống cái)
+là, thì
+tôi không phải là
+đó không phải là
+bạn có phải là
+anh ấy đã là
+sẽ là
+tôi có
+bạn có
+anh ấy có
+cô ấy có
+chúng tôi có
+họ có
+họ có (giống cái)
+có
+tôi không có
+đói
+khát
+sợ
+đúng
+nóng
+lạnh
+buồn ngủ
+sai
+cần
+muốn
+đau đầu
+may mắn
+trông có vẻ
+diễn ra
+có hẹn
+có thời gian
+bị sốt
+đau bụng
+tôi đi
+bạn đi
+anh ấy đi
+cô ấy đi
+chúng tôi đi
+họ đi
+họ đi (giống cái)
+đi
+đi đến
+đi bằng, đi đến
+tôi sẽ xem
+chúng ta đi thôi
+tôi làm
+bạn làm
+anh ấy làm
+cô ấy làm
+chúng tôi làm
+họ làm
+làm
+chơi thể thao
+nấu ăn
+đi mua sắm
+dọn dẹp nhà cửa
+chú ý
+xếp hàng
+gì (sau giới từ)
+nào (giống đực)
+nào (giống cái)
+từ nghi vấn
+có
+không có
+có … không
+đã có
+đây là (số nhiều)
+cần phải
+còn lại
+thiếu
+nói về
+có vẻ
+tốt hơn là
+không còn nữa
+chưa
+có (trả lời câu hỏi phủ định)
+tôi cũng không
+dấu sắc
+dấu huyền
+dấu mũ
+dấu tách âm
+dấu móc dưới chữ c
+dấu gạch nối
+dấu lược
+chữ hoa
+chữ thường
+đánh vần
+viết như thế nào
+xin hãy nhắc lại
+chậm hơn
+tôi không hiểu
+một trăm
+một nghìn
+hai mươi mốt
+ba mươi mốt
+bảy mươi mốt
+tám mươi mốt
+chín mươi mốt
+thứ tư
+thứ năm
+thứ sáu
+thứ bảy
+thứ tám
+thứ chín
+thứ mười
+lần đầu tiên
+ở tầng một
+thế kỷ hai mươi
+vào các ngày thứ Hai
+hôm nay là ngày mấy
+lễ, bữa tiệc
+mùng một tháng Năm
+vào mùa hè
+vào mùa xuân
+ngày mười bốn tháng Bảy
+ban ngày
+buổi tối
+đêm nay
+mấy giờ rồi
+một giờ
+hai giờ
+và mười lăm phút
+rưỡi
+kém mười lăm phút
+kém mười phút
+đồng hồ báo thức
+lúc mấy giờ
+thỉnh thoảng
+mỗi tuần
+mỗi tháng một lần
+mỗi năm hai lần
+suốt
+vẫn, lại
+cuối cùng
+trước hết
+lâu
+sáng (màu)
+bố mẹ
+anh em họ (nam)
+chị em họ (nữ)
+vợ, phụ nữ
+bố chồng, bố vợ
+mẹ chồng, mẹ vợ
+anh rể, em rể
+chị dâu, em dâu
+ông bà
+bạn, bạn trai
+bạn, bạn gái
+người trẻ
+ông già
+nhỏ, thấp
+to, béo
+tóc đỏ
+thông minh
+bụng
+sức khỏe
+khỏe mạnh
+khỏi bệnh
+nghỉ ngơi
+một mình
+đang yêu
+xúc động
+yên tâm
+quần áo
+quần soóc
+đồ lót
+bộ vest nữ
+thức ăn
+nho
+dưa hấu
+rau xà lách, salad
+đậu cô ve
+nước cam
+rượu táo
+cái cốc
+tách
+bữa ăn nhẹ buổi chiều
+lát bánh mì phết bơ
+bánh sừng bò
+đặt bàn
+tiệm bánh ngọt
+tôi muốn
+giá bao nhiêu
+bánh mì baguette
+phô mai camembert
+bánh quiche
+bánh crepe
+bánh crepe mặn
+bánh sô-cô-la
+món ratatouille
+món bò hầm
+gà nấu rượu vang
+bánh táo úp ngược
+món fondue
+món cá hầm
+mousse sô-cô-la
+khăn ăn
+bồn rửa
+máy pha cà phê
+phòng ăn
+bàn làm việc, văn phòng
+bóng đèn
+thành phố
+trung tâm thành phố
+ngoại ô
+bên trái
+bên phải
+đi thẳng
+ở góc đường
+xa
+rẽ
+băng qua
+tiếp tục
+tàu cao tốc
+khách du lịch nước ngoài
+rời đi
+đến nơi
+đi du lịch
+mua
+bán
+trả tiền
+tôi đang tìm
+các bạn có … không
+đắt quá
+tôi lấy cái này
+còn gì nữa không
+thế là đủ
+thử
+tiền mặt
+bằng thẻ
+một ký
+một chai
+một miếng
+một tá
+y tá (nam)
+y tá (nữ)
+thợ làm bánh mì
+làm việc
+trường trung học cơ sở
+trường trung học phổ thông
+giáo viên tiểu học
+đầu năm học
+kỳ nghỉ
+nghe
+lặp lại
+đọc
+toán
+tin học
+thể dục
+văn học
+thời tiết đẹp
+thời tiết xấu
+trời mưa
+trời có tuyết
+trời có gió
+trời nắng
+trời nhiều mây
+cá vàng
+hươu cao cổ
+nói
+ăn
+thích, yêu
+sống
+hát
+nhảy múa
+xem
+tìm
+cho
+mặc, mang
+chơi
+đi bộ
+ở lại
+nghĩ
+tôi nói
+bạn nói
+anh ấy nói
+chúng tôi nói
+các bạn nói
+họ nói
+tôi ăn
+chúng tôi ăn
+tôi thích
+tôi sống
+tôi xem
+chúng tôi bắt đầu
+anh ấy gọi
+anh ấy mua
+kết thúc
+chọn
+thành công
+lớn lên
+tăng cân
+giảm cân
+suy nghĩ kỹ
+vâng lời
+đỏ mặt
+làm đầy
+tôi kết thúc
+bạn chọn
+chúng tôi kết thúc
+họ chọn
+chờ
+trả lời
+nghe thấy
+mất
+đi xuống
+trả lại
+bảo vệ
+tôi chờ
+bạn trả lời
+anh ấy bán
+chúng tôi mất
+các bạn nghe thấy
+họ chờ
+có thể
+muốn
+phải
+biết (sự việc)
+biết (người)
+đến
+lấy
+thấy
+nói, bảo
+đặt
+tôi có thể
+tôi muốn
+tôi phải
+tôi biết
+thức dậy
+rửa
+mặc quần áo
+đi ngủ
+thức giấc
+chải
+đi dạo
+ngồi xuống
+vội vàng
+nhớ
+tôi thức dậy
+bạn rửa
+anh ấy đi ngủ
+chúng tôi mặc quần áo
+tắm vòi sen
+ăn sáng
+đi làm
+về nhà
+ngủ trưa
+chuẩn bị bữa tối
+xem tivi
+hút bụi
+rửa bát
+đổ rác
+thư giãn
+đọc sách
+gọi điện thoại
+ngủ
+tôi rất thích
+tôi ghét
+tôi thích hơn
+tôi thích cái đó
+tôi không thích cái đó
+hoàn toàn không
+nhiều
+một chút
+khá
+bằng như vậy
+mở
+đóng
+bắt đầu
+học
+hiểu
+quên
+tìm thấy
+hỏi
+giúp
+sử dụng
+đi vào
+đi ra
+đi lên
+chạy
+bơi
+ngã
+quay lại
+trở về
+đi qua
+theo
+dừng
+lái xe
+nhảy
+kể
+giải thích
+gọi
+viết
+thảo luận
+hét
+thì thầm
+chào
+cảm ơn
+mời
+giới thiệu
+tin
+hy vọng
+tưởng tượng
+mơ
+nghi ngờ
+quyết định
+nhớ lại
+cho rằng
+so sánh
+đếm
+không biết
+nhận ra
+đánh giá
+quan tâm đến
+cũ, trước đây
+bất hạnh
+cùng nhau
+xa
+mềm, dịu dàng
+đến, ở
+của, từ
+qua, bằng
+ở nhà (ai đó)
+đằng kia
+ở trên
+ở dưới
+trên lầu
+dưới lầu
+ở giữa
+bên trong tòa nhà
+bởi vì
+cùng, thậm chí
+của tôi (giống đực)
+của tôi (giống cái)
+của tôi (số nhiều)
+của bạn (giống đực)
+của bạn (giống cái)
+của bạn (số nhiều)
+của anh ấy, cô ấy (giống đực)
+của anh ấy, cô ấy (giống cái)
+của anh ấy, cô ấy (số nhiều)
+của các bạn
+bạn gái của tôi
+bạn của bạn
+ở đó, đến đó
+của nó, một ít
+tôi đi đến đó
+tôi muốn một ít
+tôi có hai cái
+anh ấy nghĩ về điều đó
+cô ấy nói về điều đó
+chúng tôi cần nó
+cứ đi đi
+đi đi
+đừng đến đó
+tôi ở đó
+xong rồi
+tôi đi đây
+tự làm lấy
+trò chơi điện tử
+ẩm thực Pháp
+bóng bầu dục
+bóng rổ
+chạy, cuộc đua
+thể dục dụng cụ
+môn pétanque
+truyện tranh
+liên hoan phim Cannes
+chuột máy tính
+mạng xã hội
+tải xuống
+ngày Tết Dương lịch
+quốc khánh
+lễ Các Thánh
+bữa tối đêm Giáng sinh
+cây thông Noel
+lời chúc
+Giáng sinh vui vẻ
+chúc mừng năm mới
+lễ Nến
+ngày hội âm nhạc
+lễ Hiển linh
+bánh của các vị vua
+hoa linh lan
+trò đùa ngày Cá tháng Tư
+ngày của Mẹ
+ngày của Cha
+hội chợ
+khu vui chơi
+xu
+miễn phí
+tiết kiệm
+tiêu
+vay
+thư
+alô
+gọi lại
+để lại tin nhắn
+hòm thư
+gửi
+nhận
+nước Bỉ
+Thụy Sĩ
+Ma-rốc
+Hoa Kỳ
+tiếng Pháp như ngoại ngữ
+tiếng Bun-ga-ri
+nói trôi chảy
+bản dịch
+nhiều
+ít
+vài
+tất cả (giống đực)
+tất cả (giống cái)
+một chút (của cái gì)
+không … nào
+nước Pháp lục địa
+Paris
+Marseille
+Lyon
+Bretagne
+Provence
+Corse
+tháp Eiffel
+sông Seine
+sông Loire
+thế giới nói tiếng Pháp
+Viện Hàn lâm Pháp
+quốc ca Pháp
+Tự do, Bình đẳng, Bác ái

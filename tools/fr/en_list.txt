@@ -1,0 +1,661 @@
+good evening
+see you soon
+see you tomorrow
+you're welcome
+pleased to meet you
+how are you (formal)
+I am fine
+very well
+not bad
+so-so
+thank you very much
+have a good day
+enjoy your meal
+have a good trip
+my name is
+what is your name
+where are you from
+I come from
+I live in
+I am twenty years old
+how old are you
+first name
+you (informal)
+we, one
+you (formal or plural)
+they (masculine)
+they (feminine)
+you (stressed)
+them (stressed)
+it is
+using tu
+using vous
+to say tu
+to say vous
+Mrs, madam
+Mr, sir
+a friend (male)
+a friend (female)
+a colleague
+a neighbour
+a stranger
+politeness
+phrase
+the (masculine)
+the (feminine)
+the (before a vowel)
+the (plural)
+the boy
+the girl
+the man
+the friend
+the school
+the children
+the book
+the table
+the pen
+the key
+a (masculine)
+a (feminine)
+some (plural)
+a cat
+a chair
+a bag
+a house
+a pencil
+a door
+a notebook
+a window
+books
+friends
+some (masculine)
+some (feminine)
+some (before a vowel)
+some bread
+some meat
+some water
+some milk
+some jam
+some cheese
+some oil
+some soup
+some sugar
+some salt
+some butter
+a student (male)
+a student (female)
+a singer (male)
+a singer (female)
+an actor
+an actress
+a dog
+a female dog
+a female neighbour
+a director (male)
+a director (female)
+a king
+a queen
+a horse
+horses
+a newspaper
+newspapers
+an animal
+animals
+a bird
+birds
+a cake
+cakes
+a jewel
+jewels
+an eye
+eyes
+this (masculine)
+this (masculine before a vowel)
+this (feminine)
+these, those
+this book
+this man
+this woman
+these children
+here is
+there is
+that, it
+this one
+I am
+you are
+he is
+she is
+we are
+you are (formal or plural)
+they are (masculine)
+they are (feminine)
+to be
+I am not
+it is not
+are you
+he was
+it will be
+I have
+you have
+he has
+she has
+we have
+they have
+they have (feminine)
+to have
+I do not have
+to be hungry
+to be thirsty
+to be afraid
+to be right
+to be hot
+to be cold
+to be sleepy
+to be wrong
+to need
+to feel like
+to have a headache
+to be lucky
+to look, to seem
+to take place
+to have an appointment
+to have time
+to have a fever
+to have a stomach ache
+I go
+you go
+he goes
+she goes
+we go
+they go
+they go (feminine)
+to go
+to go to
+to go by, to go to
+I am going to see
+let us go
+I do, I make
+you do
+he does
+she does
+we do
+they do
+to do, to make
+to do sport
+to cook
+to do the shopping
+to do the housework
+to pay attention
+to queue
+what (after a preposition)
+which (masculine)
+which (feminine)
+question marker
+there is, there are
+there is no
+is there
+there was
+they are
+it is necessary
+there remains
+is missing
+it is about
+it seems
+it is better
+no longer
+not yet
+yes (to a negative question)
+me neither
+acute accent
+grave accent
+circumflex
+diaeresis
+cedilla
+hyphen
+apostrophe
+capital letter
+small letter
+to spell
+how do you spell it
+please repeat
+more slowly
+I do not understand
+one hundred
+one thousand
+twenty-one
+thirty-one
+seventy-one
+eighty-one
+ninety-one
+fourth
+fifth
+sixth
+seventh
+eighth
+ninth
+tenth
+the first time
+on the first floor
+the twentieth century
+on Mondays
+what is the date
+holiday, party
+the first of May
+in summer
+in spring
+the fourteenth of July
+daytime
+the evening
+tonight, last night
+what time is it
+it is one o'clock
+it is two o'clock
+quarter past
+half past
+quarter to
+ten to
+alarm clock
+at what time
+sometimes, at times
+every week
+once a month
+twice a year
+all the time
+still, again
+finally
+first of all
+for a long time
+light
+parents
+male cousin
+female cousin
+wife, woman
+father-in-law
+mother-in-law
+brother-in-law
+sister-in-law
+grandparents
+friend, boyfriend
+friend, girlfriend
+young person
+old man
+small, short
+big, fat
+red-haired
+intelligent
+stomach, belly
+health
+in good shape
+to recover
+to rest
+alone
+in love
+moved
+reassured
+piece of clothing
+shorts
+underwear
+women's suit
+food
+grapes
+watermelon
+lettuce, salad
+green bean
+orange juice
+cider
+a glass
+a cup
+afternoon snack
+slice of bread with spread
+croissant
+to book a table
+pastry shop
+I would like
+how much is it
+baguette
+camembert
+quiche
+crepe
+savoury pancake
+chocolate pastry
+ratatouille
+beef stew
+chicken in wine
+upside-down apple tart
+fondue
+fish stew
+chocolate mousse
+napkin
+sink
+coffee maker
+dining room
+desk, office
+light bulb
+town, city
+town centre
+suburbs
+on the left
+on the right
+straight ahead
+at the corner
+far from
+to turn
+to cross
+to continue
+high-speed train
+foreign tourist
+to leave
+to arrive
+to travel
+to buy
+to sell
+to pay
+I am looking for
+do you have
+it is too expensive
+I will take it
+anything else
+that will be all
+to try on
+in cash
+by card
+a kilo of
+a bottle of
+a piece of
+a dozen
+nurse (male)
+nurse (female)
+baker
+to work
+lower secondary school
+upper secondary school
+primary teacher
+start of the school year
+holidays
+to listen
+to repeat
+to read
+mathematics
+computer science
+physical education
+literature
+the weather is nice
+the weather is bad
+it is raining
+it is snowing
+it is windy
+it is sunny
+it is cloudy
+goldfish
+giraffe
+to speak
+to eat
+to like, to love
+to live
+to sing
+to dance
+to watch
+to look for
+to give
+to wear, to carry
+to play
+to walk
+to stay
+to think
+I speak
+you speak
+he speaks
+we speak
+you speak (plural)
+they speak
+I eat
+we eat
+I like
+I live
+I watch
+we begin
+he calls
+he buys
+to finish
+to choose
+to succeed
+to grow
+to put on weight
+to lose weight
+to think over
+to obey
+to blush
+to fill
+I finish
+you choose
+we finish
+they choose
+to wait
+to answer
+to hear
+to lose
+to go down
+to give back
+to defend
+I wait
+you answer
+he sells
+we lose
+you hear
+they wait
+to be able to
+to want
+to have to
+to know (a fact)
+to know (a person)
+to come
+to take
+to see
+to say
+to put
+I can
+I want
+I must
+I know
+to get up
+to wash
+to get dressed
+to go to bed
+to wake up
+to brush
+to go for a walk
+to sit down
+to hurry
+to remember
+I get up
+you wash
+he goes to bed
+we get dressed
+to take a shower
+to have breakfast
+to go to work
+to go home
+to take a nap
+to prepare dinner
+to watch television
+to vacuum
+to wash the dishes
+to take out the rubbish
+to relax
+to read a book
+to phone
+to sleep
+I love
+I hate
+I prefer
+I like it
+I do not like it
+not at all
+a lot
+a little
+quite, enough
+as much
+to open
+to close
+to begin
+to learn
+to understand
+to forget
+to find
+to ask
+to help
+to use
+to enter
+to go out
+to go up
+to run
+to swim
+to fall
+to come back
+to return
+to pass
+to follow
+to stop
+to drive
+to jump
+to tell
+to explain
+to call
+to write
+to discuss
+to shout
+to whisper
+to greet
+to thank
+to invite
+to introduce
+to believe
+to hope
+to imagine
+to dream
+to doubt
+to decide
+to recall
+to suppose
+to compare
+to count
+to not know
+to recognise
+to judge
+to be interested in
+old, former
+unhappy
+together
+distant
+soft, gentle
+to, at
+of, from
+by, through
+at the home of
+over there
+above, on top
+below, underneath
+upstairs, at the top
+downstairs, at the bottom
+in the middle
+indoors
+for, because
+same, even
+my (masculine)
+my (feminine)
+my (plural)
+your (masculine)
+your (feminine)
+your (plural)
+his, her (masculine)
+his, her (feminine)
+his, her (plural)
+your (formal or plural)
+my friend (female)
+your friend
+there, to it
+of it, some
+I am going there
+I want some
+I have two of them
+he thinks about it
+she speaks about it
+we need it
+go ahead
+go on
+do not go there
+I am there
+that is it
+I am leaving
+DIY
+video games
+French cooking
+rugby
+basketball
+running, race
+gymnastics
+pétanque
+comic
+Cannes festival
+computer mouse
+social network
+to download
+New Year's Day
+national day
+All Saints' Day
+Christmas Eve dinner
+Christmas tree
+wishes
+merry Christmas
+happy new year
+Candlemas
+music day
+Epiphany
+kings' cake
+lily of the valley
+April fool
+Mother's Day
+Father's Day
+fair
+funfair
+cent
+free of charge
+to save
+to spend
+to borrow
+letter
+hello (phone)
+to call back
+to leave a message
+letterbox
+to send
+to receive
+Belgium
+Switzerland
+Morocco
+United States
+French as a foreign language
+Bulgarian
+to speak fluently
+translation
+a lot of
+little, few
+some, a few
+all (masculine)
+all (feminine)
+a bit of
+no, not any
+mainland France
+Paris
+Marseille
+Lyon
+Brittany
+Provence
+Corsica
+Eiffel Tower
+the Seine
+the Loire
+French-speaking world
+French Academy
+French anthem
+Liberty, Equality, Fraternity
