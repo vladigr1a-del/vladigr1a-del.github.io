@@ -1,0 +1,10 @@
+Health and the body: more||la cicatrice=scar; le bleu=bruise; la nausée=nausea; l'éternuement=sneeze
+Medical care||le dentiste=dentist; la carie=cavity; le plombage=filling; la pharmacienne=pharmacist; la béquille=crutch; le plâtre=cast; la kiné=physiotherapy; les analyses=tests
+Nature and weather: more||la brume=mist; le givre=frost; l'arc-en-ciel=rainbow; la marée=tide; le courant=current; la dune=dune; le récif=reef; le marais=marsh
+Cooking: more||la pâte=dough; le levain=yeast; l'ingrédient=ingredient; la sauce=sauce; le bouillon=broth; le feuilleté=puff pastry
+Cheese and wine||la fromagerie=cheese shop; le cépage=grape variety; le millésime=vintage; le sommelier=wine waiter; la cave à vin=wine cellar; la dégustation=tasting
+Fashion and style||le styliste=designer; le défilé de mode=fashion show; décontracté=casual; démodé=old-fashioned; l'essayage=fitting
+Money and economy: more||la dette=debt; l'investissement=investment; l'action=share; l'actionnaire=shareholder; la faillite=bankruptcy; le chiffre d'affaires=turnover
+Law and rights: more||le droit du travail=labour law; le contrat de bail=lease contract; la pension=allowance; le testament=will; l'accusé=defendant; l'appel=appeal; le dommage=damage
+Education: more||l'enseignant=teacher; le cursus=curriculum; la scolarité=schooling; l'orientation=guidance
+Technology: more||la connexion=connection; le cloud=cloud; le pirate=hacker; l'appli=application; le pixel=pixel

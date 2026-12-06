@@ -1,0 +1,51 @@
+Parts of the body in detail||la cheville=ankle; le poignet=wrist; la nuque=nape; le talon=heel; la hanche=hip; la paupière=eyelid
+Organs and bones||le cerveau=brain; le foie=liver; le rein=kidney; la colonne vertébrale=spine; la côte=rib; le crâne=skull; la veine=vein; le muscle=muscle
+Hospital and emergencies||le brancard=stretcher; les soins=care; la convalescence=convalescence; la civière=cot
+Sleep and rest||s'endormir=to fall asleep; la sieste=nap; le cauchemar=nightmare; l'insomnie=insomnia; bâiller=to yawn
+Jewellery||le collier=necklace; le bracelet=bracelet; la boucle d'oreille=earring; le bijou=jewel
+Hairdresser and beauty||la coiffure=hairstyle; le shampooing=shampoo; le parfum=perfume; le maquillage=make-up; le rasoir=razor; le peigne=comb
+Meat and fish||le bœuf=beef; le porc=pork; l'agneau=lamb; le saumon=salmon; la crevette=prawn; la moule=mussel
+Table manners||le couvert=place setting; la nappe=tablecloth; se servir=to help oneself; trinquer=to clink glasses
+Rooms and furniture||le couloir=corridor; le grenier=attic; la cave=cellar; le tiroir=drawer
+Garden||l'arrosoir=watering can; la clôture=fence; tondre=to mow; le potager=vegetable garden
+Household appliances||le lave-linge=washing machine; le micro-ondes=microwave; le fer à repasser=iron; le sèche-cheveux=hairdryer
+Car parts||le coffre=boot; le moteur=engine; les phares=headlights; le frein=brake; le pare-brise=windscreen; la ceinture de sécurité=seat belt
+Camping and outdoors||la tente=tent; le sac de couchage=sleeping bag; la boussole=compass; le feu de camp=campfire; la lampe de poche=torch
+Beach and sea||le sable=sand; la vague=wave; le coquillage=shell; le parasol=beach umbrella
+Mountain and skiing||le sommet=summit; la pente=slope; le glacier=glacier; le skieur=skier; le téléphérique=cable car; la luge=sledge; l'avalanche=avalanche
+Natural disasters||le séisme=earthquake; l'incendie=fire; le volcan=volcano; l'ouragan=hurricane; le glissement de terrain=landslide
+Birds and insects||l'oiseau=bird; le moineau=sparrow; l'hirondelle=swallow; le pigeon=pigeon
+Trees and flowers||le saule=willow; la tulipe=tulip; le tournesol=sunflower; la feuille=leaf
+Farm life||le blé=wheat; la grange=barn; le fermier=farmer; la basse-cour=farmyard
+Exams||le bac=baccalaureate; l'épreuve=test; l'oral=oral exam; l'écrit=written exam
+Office supplies||le crayon=pencil; les ciseaux=scissors; l'agrafeuse=stapler; le trombone=paper clip
+Insurance and taxes||l'impôt=tax; la cotisation=contribution; la déclaration=declaration; le revenu=income
+Police and law||le permis=licence; le témoin=witness; la plainte=complaint; le règlement=regulation; l'infraction=offence
+Courts and justice||le verdict=verdict; la peine=sentence; le jury=jury; coupable=guilty; innocent=innocent
+Crime||le cambriolage=burglary; le voleur=thief; l'agression=assault; la fraude=fraud; l'arnaque=scam; la prison=prison; l'enquête=investigation; le suspect=suspect
+Sounds||le bruit=noise; le silence=silence; le cri=shout; le murmure=whisper; le grincement=creak; le sifflement=whistle; l'écho=echo; le vacarme=din; résonner=to resound
+Senses: smells and tastes||l'odeur=smell; sucré=sweet; salé=salty; amer=bitter; acide=sour; épicé=spicy
+Birth and childhood||le berceau=cradle; la couche=nappy; la poussette=pushchair; l'enfance=childhood; le jouet=toy; la nounou=nanny; la crèche=nursery
+Old age||la maison de retraite=care home; la canne=walking stick; la ride=wrinkle; la tombe=grave
+Musical instruments||la flûte=flute; la trompette=trumpet; le chœur=choir; l'orchestre=orchestra
+Photography||l'appareil photo=camera; le flash=flash; l'album=album; le cadre=frame; la pellicule=film roll; le cliché=snapshot; flou=blurred
+Writing and poetry||le poème=poem; le vers=verse; la rime=rhyme; le conte=tale; le récit=story; le brouillon=draft; la rédaction=essay; le style=style
+Individual sports||l'athlétisme=athletics; l'escrime=fencing; le judo=judo; le marathon=marathon; le champion=champion
+Gym and fitness||la salle de sport=gym; l'échauffement=warm-up; les haltères=weights; la musculation=weight training; l'étirement=stretching; l'endurance=stamina; la forme=fitness
+Languages and learning||l'accent=accent; la prononciation=pronunciation; le vocabulaire=vocabulary; la grammaire=grammar; traduire=to translate; bilingue=bilingual; couramment=fluently
+Grammar terms||le verbe=verb; l'adjectif=adjective; l'adverbe=adverb; le pronom=pronoun; le sujet=subject; le complément=object; le pluriel=plural
+Mathematics||le nombre=number; le calcul=calculation; la soustraction=subtraction; la multiplication=multiplication; la division=division; le pourcentage=percentage; l'équation=equation
+Physics and chemistry||la force=force; la vitesse=speed; la chaleur=heat; la lumière=light; l'atome=atom; la molécule=molecule; le liquide=liquid
+Biology and nature||la cellule=cell; l'évolution=evolution; l'écosystème=ecosystem; la reproduction=reproduction
+Space||l'espace=space; la galaxie=galaxy; la fusée=rocket; l'astronaute=astronaut; le satellite=satellite
+Economy||l'économie=economy; l'inflation=inflation; la croissance=growth; la crise=crisis; le commerce=trade; l'exportation=export; l'importation=import
+Business||le fournisseur=supplier; le bénéfice=profit; la perte=loss; la concurrence=competition
+Advertising and marketing||l'affiche=poster; la marque=brand; le slogan=slogan; le prospectus=leaflet; le soldes=sales; la réduction=discount; le consommateur=consumer
+Industry and construction||l'usine=factory; l'ouvrier=worker; la machine=machine; le chantier=building site; le tunnel=tunnel
+Cycling||la piste cyclable=cycle path; le casque=helmet; la selle=saddle; la roue=wheel; pédaler=to pedal; crever=to puncture; le guidon=handlebars
+Safety and emergencies||le secours=help; les pompiers=firefighters; le danger=danger; la sortie de secours=emergency exit; l'alarme=alarm; la prudence=caution; sauver=to rescue; le blessé=injured person
+Accidents||l'accident=accident; la collision=collision; la fracture=fracture; le choc=shock; se casser=to break; se couper=to cut oneself
+Opinion adjectives||merveilleux=wonderful; horrible=horrible; fantastique=fantastic; ennuyeux=boring; passionnant=exciting; décevant=disappointing; étonnant=surprising; inquiétant=worrying; rassurant=reassuring
+Abstract nouns||la liberté=freedom; la vérité=truth; la paix=peace; le courage=courage
+Making plans||projeter=to plan; envisager=to consider; préférer=to prefer; renoncer=to give up; hésiter entre=to hesitate between; organiser=to organise
+Opinions and arguments||soutenir=to maintain; contester=to dispute; approuver=to approve; s'opposer=to oppose; la preuve=proof
