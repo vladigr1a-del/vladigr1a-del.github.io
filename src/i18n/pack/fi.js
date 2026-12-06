@@ -8,5 +8,5 @@ const P = withExtras(fi, []);
 Object.assign(P.path, enc_fi.path); Object.assign(P.words, enc_fi.words);
 Object.assign(P.path, bgc_fi.path); Object.assign(P.words, bgc_fi.words);
 Object.assign(P.path, jac_fi.path); Object.assign(P.words, jac_fi.words);
-Object.assign(P.path, esc_fi.path); Object.assign(P.words, esc_fi.words);
+Object.assign(P.path, esc_fi.path); Object.assign(P.words, esc_fi.words); Object.assign(P.tests, esc_fi.s || {});
 export default P;

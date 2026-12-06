@@ -38,6 +38,28 @@ for (const f of files) {
     (PATH[LV[lvl - 1]] ||= []).push({ id: gid, type: 'words', group: gid, sub: ent.slice(0, 3).map((e) => e[0]).join(', ') + '…' });
   }
 }
+// Тестове за напредък (подреждане на думи): tools/es/tests.txt = ниво|номер|изречение|21 превода (en,bg,ru,ur,ps,prs,hi,vi,lv,lt,pl,pt,ro,tr,ar,zh,fi,uk,fr,bn,ja)
+const TL = ['en','bg','ru','ur','ps','prs','hi','vi','lv','lt','pl','pt','ro','tr','ar','zh','fi','uk','fr','bn','ja'];
+function scramble(answer) {
+  const n = answer.length;
+  let out = answer.map((_, i) => answer[(i * 3 + 2) % n]);
+  if (new Set(out).size !== n) out = [...answer].reverse();
+  if (out.join(' ') === answer.join(' ')) out = [...answer].reverse();
+  if (out.join(' ') === answer.join(' ')) out = [...answer.slice(1), answer[0]];
+  return out;
+}
+const TESTS_ES = {}; const TSENT = {}; for (const l of TL) TSENT[l] = {};
+if (fs.existsSync(T + 'tests.txt')) for (const ln of fs.readFileSync(T + 'tests.txt', 'utf8').split('\n').filter(Boolean)) {
+  const p = ln.split('|');
+  if (p.length !== 3 + TL.length) { console.error('Тест: грешен брой полета', p.length, p[2]); errors++; continue; }
+  const [lv, n, text] = p; const id = 'es_test_' + lv + '_' + n;
+  const answer = text.split(' ');
+  if (new Set(answer).size !== answer.length) { console.error('Тест: повтаряща се дума', text); errors++; }
+  const arr = (TESTS_ES[lv] ||= []); let t = arr.find((x) => x.n === +n);
+  if (!t) { t = { id, level: lv, n: +n, sentences: [] }; arr.push(t); }
+  t.sentences.push({ answer, words: scramble(answer) });
+  TL.forEach((l, i) => { (TSENT[l][id] ||= []).push(p[3 + i]); });
+}
 let matched = 0, manual = 0, total = 0; const unmatched = new Set(); const noTitle = new Set();
 for (const l of LANGS) {
   const path = {}, words = {};
@@ -55,10 +77,10 @@ for (const l of LANGS) {
     });
   }
   fs.mkdirSync(SRC + 'i18n/esc', { recursive: true });
-  fs.writeFileSync(SRC + 'i18n/esc/' + l + '.js', `// Преводи на курса по испански (${l}, бета).\nexport const esc = ${JSON.stringify({ path, words })};\n`);
+  fs.writeFileSync(SRC + 'i18n/esc/' + l + '.js', `// Преводи на курса по испански (${l}, бета).\nexport const esc = ${JSON.stringify({ path, words, s: TSENT[l] || {} })};\n`);
 }
 for (const m of Object.values(META)) for (const g of m.gl) { total++; const k = key(g); if (TR.has(k)) manual++; else if (!/[()]/.test(g) && IDX.has(k)) matched++; else unmatched.add(g); }
-fs.writeFileSync(SRC + 'level-es.js', `// Курс по испански. Генерирано от tools/build-es.mjs\nexport const WORD_GROUPS_ES = ${JSON.stringify(WG)};\nexport const PATH_ES = ${JSON.stringify(PATH)};\n`);
+fs.writeFileSync(SRC + 'level-es.js', `// Курс по испански. Генерирано от tools/build-es.mjs\nexport const WORD_GROUPS_ES = ${JSON.stringify(WG)};\nexport const PATH_ES = ${JSON.stringify(PATH)};\nexport const TESTS_ES = ${JSON.stringify(TESTS_ES)};\n`);
 fs.writeFileSync(T + 'unmatched.txt', [...unmatched].join('\n') + '\n');
 fs.writeFileSync(T + 'notitle.txt', [...noTitle].join('\n') + '\n');
 console.log('групи', Object.keys(WG).length, 'думи', total, 'готови преводи', matched, 'ръчни', manual, 'без превод', unmatched.size, 'заглавия без превод', noTitle.size, 'грешки', errors);

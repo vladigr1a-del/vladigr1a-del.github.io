@@ -10,5 +10,5 @@ Object.assign(P.path, ext_ja.path); Object.assign(P.words, ext_ja.words);
 Object.assign(P.path, enc_ja.path); Object.assign(P.words, enc_ja.words);
 Object.assign(P.path, bgc_ja.path); Object.assign(P.words, bgc_ja.words);
 Object.assign(P.path, jac_ja.path); Object.assign(P.words, jac_ja.words);
-Object.assign(P.path, esc_ja.path); Object.assign(P.words, esc_ja.words);
+Object.assign(P.path, esc_ja.path); Object.assign(P.words, esc_ja.words); Object.assign(P.tests, esc_ja.s || {});
 export default P;
