@@ -27,6 +27,8 @@ const seen = new Map(); let errors = 0;
 const cnt = {};
 for (const f of files) {
   const lvl = +f.match(/(\d)/)[1];
+  // ниво по CEFR = буква + цифра (b1 = B1). Номерата на групите остават по цифрата, за да не се губи записаният напредък.
+  const level = LV[('abc'.indexOf(f[0])) * 2 + lvl - 1];
   for (const ln of fs.readFileSync(T + f, 'utf8').split('\n').filter(Boolean)) {
     cnt[lvl] = (cnt[lvl] || 0) + 1;
     const gid = 'fr' + lvl + '_' + String(cnt[lvl]).padStart(3, '0');
@@ -35,7 +37,7 @@ for (const f of files) {
     ent.forEach(([w]) => { if (seen.has(w)) { console.error('ПОВТОРЕНИЕ', JSON.stringify(w), seen.get(w), gid); errors++; } else seen.set(w, gid); });
     WG[gid] = { words: ent.map((e) => e[0]) };
     META[gid] = { title, reuse, gl: ent.map((e) => e[1]) };
-    (PATH[LV[lvl - 1]] ||= []).push({ id: gid, type: 'words', group: gid, sub: ent.slice(0, 3).map((e) => e[0]).join(', ') + '…' });
+    (PATH[level] ||= []).push({ id: gid, type: 'words', group: gid, sub: ent.slice(0, 3).map((e) => e[0]).join(', ') + '…' });
   }
 }
 // Тестове за напредък (подреждане на думи): tools/fr/tests.txt = ниво|номер|изречение|21 превода (en,bg,ru,ur,ps,prs,hi,vi,lv,lt,pl,pt,ro,tr,ar,zh,fi,uk,fr,bn,ja)

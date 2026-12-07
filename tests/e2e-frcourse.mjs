@@ -55,6 +55,8 @@ for (const locale of LOCALES) {
   ok(`${locale}: тестът минава с верни отговори и преводи`, allOk && done === String(sentences.length), String(done));
   ok(`${locale}: тестове в A2 (4 по 6 изречения)`, TESTS_FR.A2.length === 4 && TESTS_FR.A2.every((t) => t.sentences.length === 6 && t.sentences.every((x) => new Set(x.answer).size === x.answer.length)));
   ok(`${locale}: тестове в B1 (4 по 6 изречения)`, TESTS_FR.B1.length === 4 && TESTS_FR.B1.every((t) => t.sentences.length === 6 && t.sentences.every((x) => new Set(x.answer).size === x.answer.length)));
+  ok(`${locale}: тестове в B2 (4 по 6 изречения)`, TESTS_FR.B2.length === 4 && TESTS_FR.B2.every((t) => t.sentences.length === 6 && t.sentences.every((x) => new Set(x.answer).size === x.answer.length)));
+  ok(`${locale}: нивата са A1, A2, B1, B2`, Object.keys(PATH_FR).join() === 'A1,A2,B1,B2', Object.keys(PATH_FR).join());
   ok(`${locale}: няма грешки`, errors.length === 0, errors.join(' | '));
   await ctx.close();
 }
