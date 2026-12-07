@@ -377,6 +377,8 @@ export function mergeCloud(remote, userId) {
   return { a: state.age, l: state.lang, w: state.words, m: state.missions, t: state.tests || {}, r: state.resetAt };
 }
 
+export function forgetOwner() { delete state.owner; store(); }
+
 // Иска от браузъра да не изтрива данните при липса на място.
 export async function requestPersist() {
   try {

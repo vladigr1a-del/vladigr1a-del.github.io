@@ -6,6 +6,7 @@ const URL_ = process.env.APP_URL || 'http://127.0.0.1:8123/index.html';
 let failed = 0;
 const ok = (n, c) => { if (!c) failed++; console.log((c ? 'PASS ' : 'FAIL ') + n); };
 let cloud = null;
+let deleted = false;
 const session = { access_token: 'a', refresh_token: 'r', expires_in: 3600, user: { id: 'u1', email: 'x@example.com' } };
 const browser = await chromium.launch();
 async function phone() {
@@ -16,6 +17,7 @@ async function phone() {
     if (req.method() === 'OPTIONS') return json({});
     if (u.includes('/auth/v1/settings')) return json({ external: { google: false } });
     if (u.includes('/auth/v1/')) return json(session);
+    if (u.includes('/rpc/delete_my_account')) { cloud = null; deleted = true; return json(null); }
     if (req.method() === 'POST') { cloud = req.postDataJSON().data; return json({}); }
     return json(cloud ? [{ data: cloud }] : []);
   });
@@ -48,6 +50,16 @@ await b.waitForTimeout(5000);
 ok('изтриването стига до акаунта', Object.keys(cloud.m).length === 0);
 await a.reload(); await a.evaluate(() => window.__app.ready); await a.waitForTimeout(500);
 ok('изтритото не се връща от другия телефон', await a.evaluate(() => !window.__app.E.missionDone('m_test')) && Object.keys(cloud.m).length === 0);
+await b.evaluate(() => window.__app.E.setMissionDone('m_keep'));
+await b.evaluate(() => window.__app.home());
+await b.locator('[aria-label="Настройки"]').first().click();
+const del = b.locator('[data-account] button', { hasText: 'Изтрий акаунта' });
+await del.click();
+ok('първото натискане не изтрива', !deleted);
+await b.locator('[data-account] button', { hasText: 'Натисни пак' }).click();
+await b.waitForSelector('[data-account] input[type=email]');
+ok('второто изтрива акаунта', deleted && cloud === null);
+ok('напредъкът на телефона остава', await b.evaluate(() => window.__app.E.missionDone('m_keep') && !window.__app.E.getState().owner));
 ok('няма грешки', a.errors.length + b.errors.length === 0);
 await browser.close();
 process.exit(failed ? 1 : 0);

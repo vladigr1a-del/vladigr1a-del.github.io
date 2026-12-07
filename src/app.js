@@ -822,7 +822,7 @@ function restoreBlock() {
 }
 
 function accountBlock() {
-  const [head, desc, mailL, passL, inL, upL, googleL, outL, asL, savedL, netL, badL, shortL, confirmL] = ACCOUNT[I.getLang()] || ACCOUNT.en;
+  const [head, desc, mailL, passL, inL, upL, googleL, outL, asL, savedL, netL, badL, shortL, confirmL, delL, sureL, privacyL] = ACCOUNT[I.getLang()] || ACCOUNT.en;
   const box = el('div', { 'data-account': true, style: 'margin-bottom:18px' });
   const note = el('div');
   const input = (type, label, auto) => el('input', { type, placeholder: label, 'aria-label': label, autocomplete: auto, dir: 'ltr', style: 'width:100%; box-sizing:border-box; margin-bottom:8px; padding:12px; font:inherit' });
@@ -843,20 +843,26 @@ function accountBlock() {
     }
     busy = false;
   };
+  const privacy = el('p', { class: 'small', style: 'margin-top:10px' }, el('a', { href: 'privacy.html' }, privacyL));
   const u = A.user();
   if (u) {
+    let armed = false;
+    const del = el('button', { class: 'ghost', style: 'margin-top:8px', onclick: async () => {
+      if (!armed) { armed = true; del.textContent = sureL; return; }
+      try { await A.deleteAccount(); settings(); } catch (e) { note.replaceChildren(msg('no', netL)); }
+    } }, delL);
     const state = el('div');
     const paint = () => state.replaceChildren(...(A.syncStatus() === 'idle' ? [] : [A.syncStatus() === 'ok' ? msg('ok', savedL) : msg('no', netL)]));
     paint();
     const off = A.onChange(() => { if (state.isConnected) paint(); else off(); });
     box.append(el('h2', { text: head }), el('p', { class: 'muted small', style: 'margin-bottom:8px', text: asL + ' ' + u.email }), state,
-      el('button', { style: 'margin-top:8px', onclick: async () => { await A.signOut(); settings(); } }, outL));
+      el('button', { style: 'margin-top:8px', onclick: async () => { await A.signOut(); settings(); } }, outL), del, note, privacy);
   } else {
     const google = el('div');
     A.googleEnabled().then((on) => { if (on) google.append(el('button', { style: 'margin-bottom:8px', onclick: () => A.google() }, googleL)); });
     box.append(el('h2', { text: head }), el('p', { class: 'muted small', style: 'margin-bottom:8px', text: desc }), google, mail, pass,
       el('button', { class: 'primary', style: 'margin-bottom:8px', onclick: run(false) }, inL),
-      el('button', { onclick: run(true) }, upL), note);
+      el('button', { onclick: run(true) }, upL), note, privacy);
   }
   return box;
 }

@@ -67,6 +67,14 @@ export async function signOut() {
   session = null; status = 'idle'; write(SESSION, null); changed();
 }
 
+export async function deleteAccount() {
+  clearTimeout(timer);
+  if (running) await running;
+  await api('/rest/v1/rpc/delete_my_account', { method: 'POST', body: {}, token: await token() });
+  E.forgetOwner(); // напредъкът на телефона остава и не се губи при нова регистрация
+  session = null; status = 'idle'; write(SESSION, null); changed();
+}
+
 // Бутонът за Google се показва само ако Google е включен в Supabase.
 export async function googleEnabled() {
   try { const s = await api('/auth/v1/settings'); return !!(s.external && s.external.google); } catch (e) { return false; }
@@ -92,6 +100,7 @@ async function finishGoogle() {
 }
 
 let running = null;
+let timer = null;
 export function sync() {
   if (!session) return Promise.resolve(false);
   if (!running) running = doSync().finally(() => { running = null; });
@@ -117,7 +126,6 @@ async function doSync() {
   }
 }
 
-let timer = null;
 export async function start() {
   E.onSave(() => { if (!session) return; clearTimeout(timer); timer = setTimeout(sync, 4000); });
   addEventListener('online', () => sync());
