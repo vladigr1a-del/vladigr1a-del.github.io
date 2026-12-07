@@ -843,7 +843,7 @@ function accountBlock() {
     }
     busy = false;
   };
-  const privacy = el('p', { class: 'muted small', style: 'margin-top:10px' }, el('a', { href: 'privacy.html', style: 'color:inherit' }, privacyL));
+  const privacy = el('p', { class: 'muted small', style: 'margin-top:10px' }, el('a', { href: 'privacy.html', style: 'color:var(--ok);font-weight:600' }, privacyL));
   const u = A.user();
   if (u) {
     let armed = false;
