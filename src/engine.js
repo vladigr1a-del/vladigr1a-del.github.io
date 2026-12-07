@@ -37,12 +37,20 @@ function load() {
   }
 }
 
-export function save() {
+const saveHooks = [];
+export function onSave(f) { saveHooks.push(f); }
+
+function store() {
   try {
     localStorage.setItem(KEY, JSON.stringify(state));
   } catch (e) {
     /* хранилището може да не е налично */
   }
+}
+
+export function save() {
+  store();
+  saveHooks.forEach((f) => f());
 }
 
 export function getState() { return state; }
@@ -53,6 +61,7 @@ export function resetAll() {
   state = defaults();
   state.lang = keepLang;
   Object.assign(state, keepTrial);
+  state.resetAt = Date.now(); // за да не се върне изтритото от акаунта
   save();
 }
 
@@ -334,6 +343,38 @@ export async function importCode(code) {
   } catch (e) {
     return false;
   }
+}
+
+// ---------- сливане с напредъка в акаунта ----------
+// Взима по-напредналото от телефона и от акаунта. Пробният период и покупката не участват.
+export function mergeCloud(remote, userId) {
+  const r = remote && typeof remote === 'object' ? remote : {};
+  const mine = state.resetAt || 0;
+  const theirs = r.r || 0;
+  // Друг акаунт на същия телефон или по-ново изтриване в акаунта: местният напредък се заменя.
+  const dropLocal = (state.owner && state.owner !== userId) || theirs > mine;
+  const dropRemote = !dropLocal && mine > theirs;
+  if (dropLocal) { state.words = {}; state.missions = {}; state.tests = {}; }
+  if (!dropRemote) {
+    for (const [id, w] of Object.entries(r.w || {})) {
+      if (!w || typeof w.box !== 'number' || typeof w.due !== 'number') continue;
+      const l = state.words[id];
+      if (!l || w.box > l.box || (w.box === l.box && w.due > l.due)) state.words[id] = { box: w.box, due: w.due };
+    }
+    for (const [id, done] of Object.entries(r.m || {})) if (done) state.missions[id] = true;
+    if (!state.tests) state.tests = {};
+    for (const [id, x] of Object.entries(r.t || {})) {
+      const l = state.tests[id];
+      if (!l || x.runs > l.runs) state.tests[id] = { ...x, k: l ? Math.max(l.k, x.k) : x.k };
+      else l.k = Math.max(l.k, x.k);
+    }
+    if (!state.age && AGE[r.a]) state.age = r.a;
+    if (!state.lang && typeof r.l === 'string') state.lang = r.l;
+  }
+  state.resetAt = Math.max(mine, theirs);
+  state.owner = userId;
+  store(); // без save(), за да не тръгне ново качване
+  return { a: state.age, l: state.lang, w: state.words, m: state.missions, t: state.tests || {}, r: state.resetAt };
 }
 
 // Иска от браузъра да не изтрива данните при липса на място.

@@ -5,6 +5,8 @@ import { CONFIG, paywallOn, setTestPaywall } from './config.js';
 let curLevel = null;
 import * as E from './engine.js';
 import * as I from './i18n.js';
+import * as A from './account.js';
+import { ACCOUNT } from './i18n/account.js';
 import { EMOJI } from './emoji.js';
 
 const { t } = I;
@@ -819,6 +821,46 @@ function restoreBlock() {
     note);
 }
 
+function accountBlock() {
+  const [head, desc, mailL, passL, inL, upL, googleL, outL, asL, savedL, netL, badL, shortL, confirmL] = ACCOUNT[I.getLang()] || ACCOUNT.en;
+  const box = el('div', { 'data-account': true, style: 'margin-bottom:18px' });
+  const note = el('div');
+  const input = (type, label, auto) => el('input', { type, placeholder: label, 'aria-label': label, autocomplete: auto, dir: 'ltr', style: 'width:100%; box-sizing:border-box; margin-bottom:8px; padding:12px; font:inherit' });
+  const mail = input('email', mailL, 'email');
+  const pass = input('password', passL, 'current-password');
+  let busy = false;
+  const run = (isNew) => async () => {
+    if (busy) return;
+    if (!mail.value.includes('@')) { mail.focus(); return; }
+    if (pass.value.length < 8) { note.replaceChildren(msg('no', shortL)); return; }
+    busy = true;
+    try {
+      if (isNew) { if (await A.signUp(mail.value.trim(), pass.value) === 'confirm') note.replaceChildren(msg('ok', confirmL)); }
+      else await A.signIn(mail.value.trim(), pass.value);
+      if (A.user()) { await applyLang(); applyScale(); settings(); }
+    } catch (e) {
+      note.replaceChildren(msg('no', e.status >= 400 && e.status < 500 && e.status !== 429 ? badL : netL));
+    }
+    busy = false;
+  };
+  const u = A.user();
+  if (u) {
+    const state = el('div');
+    const paint = () => state.replaceChildren(...(A.syncStatus() === 'idle' ? [] : [A.syncStatus() === 'ok' ? msg('ok', savedL) : msg('no', netL)]));
+    paint();
+    const off = A.onChange(() => { if (state.isConnected) paint(); else off(); });
+    box.append(el('h2', { text: head }), el('p', { class: 'muted small', style: 'margin-bottom:8px', text: asL + ' ' + u.email }), state,
+      el('button', { style: 'margin-top:8px', onclick: async () => { await A.signOut(); settings(); } }, outL));
+  } else {
+    const google = el('div');
+    A.googleEnabled().then((on) => { if (on) google.append(el('button', { style: 'margin-bottom:8px', onclick: () => A.google() }, googleL)); });
+    box.append(el('h2', { text: head }), el('p', { class: 'muted small', style: 'margin-bottom:8px', text: desc }), google, mail, pass,
+      el('button', { class: 'primary', style: 'margin-bottom:8px', onclick: run(false) }, inL),
+      el('button', { onclick: run(true) }, upL), note);
+  }
+  return box;
+}
+
 function settings() {
   let armed = false;
   const resetBtn = el('button', { onclick: () => {
@@ -835,6 +877,7 @@ function settings() {
   }, label);
   show(
     backBar(t('settingsTitle'), home),
+    accountBlock(),
     el('h2', { text: t('whoLearnsH') }),
     ...['kid', 'adult', 'senior'].map((k) => el('button', {
       class: E.getState().age === k ? 'selected' : '',
@@ -864,7 +907,8 @@ function settings() {
 E.requestPersist();
 const afterIntro = () => { if (E.getState().age) { applyScale(); home(); } else onboarding(); };
 // за тестване (ready – когато езикът е зареден)
-const ready = applyLang();
+// първо се изтегля напредъкът от акаунта (чакаме най-много 3 секунди), после се зарежда езикът
+const ready = Promise.race([A.start(), new Promise((r) => setTimeout(r, 3000))]).then(applyLang);
 window.__app = { intro, home, onboarding, E, I, MISSIONS, PATH, CONFIG, paywall, sessionRun, ready };
 await ready;
 if (/[?&]nointro/.test(location.search)) afterIntro(); else intro(afterIntro); // ?nointro – само за автоматичните проверки

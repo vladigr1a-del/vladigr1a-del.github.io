@@ -1,0 +1,53 @@
+// Проверка на акаунта с имитиран сървър: регистрация, качване, нов телефон, изтриване.
+import { createRequire } from 'node:module';
+const require = createRequire(import.meta.url);
+const { chromium } = require('playwright');
+const URL_ = process.env.APP_URL || 'http://127.0.0.1:8123/index.html';
+let failed = 0;
+const ok = (n, c) => { if (!c) failed++; console.log((c ? 'PASS ' : 'FAIL ') + n); };
+let cloud = null;
+const session = { access_token: 'a', refresh_token: 'r', expires_in: 3600, user: { id: 'u1', email: 'x@example.com' } };
+const browser = await chromium.launch();
+async function phone() {
+  const ctx = await browser.newContext({ viewport: { width: 390, height: 800 }, locale: 'bg-BG', serviceWorkers: 'block' });
+  await ctx.route('**/*.supabase.co/**', (route) => {
+    const req = route.request(); const u = req.url();
+    const json = (body) => route.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*' }, body: JSON.stringify(body) });
+    if (req.method() === 'OPTIONS') return json({});
+    if (u.includes('/auth/v1/settings')) return json({ external: { google: false } });
+    if (u.includes('/auth/v1/')) return json(session);
+    if (req.method() === 'POST') { cloud = req.postDataJSON().data; return json({}); }
+    return json(cloud ? [{ data: cloud }] : []);
+  });
+  const page = await ctx.newPage();
+  page.errors = [];
+  page.on('pageerror', (e) => page.errors.push(String(e)));
+  await page.goto(URL_ + '?nointro'); await page.evaluate(() => window.__app.ready);
+  return page;
+}
+async function login(page, button) {
+  await page.evaluate(() => { window.__app.E.setAge('adult'); window.__app.home(); });
+  await page.locator('[aria-label="Настройки"]').first().click();
+  await page.fill('[data-account] input[type=email]', 'x@example.com');
+  await page.fill('[data-account] input[type=password]', 'password123');
+  await page.locator('[data-account] button', { hasText: button }).click();
+  await page.waitForSelector('[data-account] >> text=x@example.com');
+}
+const a = await phone();
+await a.evaluate(() => window.__app.E.setMissionDone('m_test'));
+await login(a, 'Регистрация');
+ok('напредъкът се качва след регистрация', cloud && cloud.m.m_test);
+const b = await phone();
+await login(b, 'Вход');
+ok('новият телефон получава напредъка', await b.evaluate(() => window.__app.E.missionDone('m_test')));
+await b.evaluate(async () => { window.__app.E.setMissionDone('m_two'); });
+await b.waitForTimeout(5000);
+ok('промените се качват сами', cloud.m.m_two);
+await b.evaluate(() => window.__app.E.resetAll());
+await b.waitForTimeout(5000);
+ok('изтриването стига до акаунта', Object.keys(cloud.m).length === 0);
+await a.reload(); await a.evaluate(() => window.__app.ready); await a.waitForTimeout(500);
+ok('изтритото не се връща от другия телефон', await a.evaluate(() => !window.__app.E.missionDone('m_test')) && Object.keys(cloud.m).length === 0);
+ok('няма грешки', a.errors.length + b.errors.length === 0);
+await browser.close();
+process.exit(failed ? 1 : 0);
