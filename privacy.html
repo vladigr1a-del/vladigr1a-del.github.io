@@ -3,39 +3,41 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bliso Speak – Privacy / Поверителност</title>
+<title>Bliso Speak – Privacy</title>
 <style>body{font:17px/1.55 system-ui,sans-serif;max-width:680px;margin:0 auto;padding:20px}h1{font-size:24px}h2{font-size:19px;margin-top:24px}</style>
 </head>
 <body>
-<p><a href="./">← Bliso Speak</a> · <a href="#bg">Български</a></p>
-<h1>Bliso Speak – Privacy Policy</h1>
-<p>Last updated: 7 December 2026. Controller: Vladimir Georgiev, Turku, Finland. Contact: <a href="mailto:vladi.georgiev.fi@gmail.com">vladi.georgiev.fi@gmail.com</a></p>
-<h2>Without an account</h2>
-<p>Your progress and settings stay on your device. We do not use ads or analytics.</p>
-<h2>With an account</h2>
-<p>We store your email address, a protected (hashed) form of your password if you set one, and your lesson progress, test results, chosen age profile and language. If you sign in with Google we also receive your name and profile picture address from Google. We use this only to sign you in and to restore your progress (legal basis: providing the service you asked for).</p>
-<h2>Service providers</h2>
-<p>Account data is stored by Supabase in the EU (Stockholm). The app is hosted on GitHub Pages, and GitHub may log technical data such as your IP address. Google processes data if you use Google sign-in. If an exercise uses speech recognition, your browser may send audio to its own provider; we do not receive or store it. These providers may process some data outside the EU under their own safeguards. We do not sell your data.</p>
-<h2>Deleting your data</h2>
-<p>In the app open Settings → Account → “Delete my account”. This removes the account and the progress stored online. Progress on your device stays until you reset it or clear the app data. You can also email us. We keep account data until you delete it.</p>
-<h2>Children</h2>
-<p>Children under 13 need a parent’s permission to create an account.</p>
-<h2>Your rights</h2>
-<p>You may ask to see, correct, export or delete your data, or to restrict or object to its use. You may complain to the Finnish Data Protection Ombudsman (tietosuoja.fi).</p>
-<hr>
-<h1 id="bg">Политика за поверителност</h1>
-<p>Последна промяна: 7 декември 2026 г. Администратор: Vladimir Georgiev, Турку, Финландия. Контакт: vladi.georgiev.fi@gmail.com</p>
-<h2>Без акаунт</h2>
-<p>Напредъкът и настройките остават на твоето устройство. Няма реклами и проследяваща статистика.</p>
-<h2>С акаунт</h2>
-<p>Пазим имейла ти, защитена (хеширана) форма на паролата, ако имаш такава, напредъка в уроците, резултатите от тестовете, избрания възрастов профил и езика. При вход с Google получаваме и името ти и адреса на снимката ти. Използваме ги само за вход и възстановяване на напредъка (основание: предоставяне на услугата, която си поискал).</p>
-<h2>Доставчици</h2>
-<p>Данните от акаунта се пазят от Supabase в ЕС (Стокхолм). Приложението е на GitHub Pages и GitHub може да записва технически данни, например IP адрес. Google обработва данни, ако влизаш с Google. Ако упражнение разпознава говор, браузърът може да изпрати звука към своя доставчик; ние не го получаваме и не го пазим. Тези доставчици може да обработват част от данните извън ЕС със свои защити. Не продаваме данни.</p>
-<h2>Изтриване</h2>
-<p>В приложението: Настройки → Акаунт → „Изтрий акаунта ми“. Това изтрива акаунта и напредъка онлайн. Напредъкът на устройството остава, докато не го нулираш или изчистиш данните. Можеш и да ни пишеш. Пазим данните, докато не ги изтриеш.</p>
-<h2>Деца</h2>
-<p>Деца под 13 години имат нужда от разрешение от родител, за да създадат акаунт.</p>
-<h2>Твоите права</h2>
-<p>Можеш да поискаш достъп, поправка, копие, изтриване, ограничаване или да възразиш. Можеш да подадеш жалба до финландския омбудсман за защита на данните (tietosuoja.fi).</p>
+<p><a href="./">← Bliso Speak</a></p>
+<main></main>
+<noscript><p>Please enable JavaScript to read the privacy policy, or write to vladi.georgiev.fi@gmail.com</p></noscript>
+<script type="module">
+import { PRIVACY } from './src/i18n/privacy.js';
+import { ACCOUNT } from './src/i18n/account.js';
+
+// езикът: ?lang=, после избраният в приложението, накрая езикът на телефона
+let lang = new URLSearchParams(location.search).get('lang');
+if (!PRIVACY[lang]) { try { lang = JSON.parse(localStorage.getItem('finapp.v1')).lang; } catch (e) { lang = null; } }
+if (!PRIVACY[lang]) lang = [...navigator.languages].map((l) => (/^fa-AF/i.test(l) ? 'prs' : l.slice(0, 2).toLowerCase())).find((l) => PRIVACY[l]) || 'en';
+
+const main = document.querySelector('main');
+const add = (tag, text) => { const n = document.createElement(tag); n.textContent = text; main.append(n); return n; };
+const [title, meta, ...rest] = PRIVACY[lang];
+const note = rest.pop();
+document.documentElement.lang = { prs: 'fa-AF' }[lang] || lang;
+document.documentElement.dir = ['ar', 'ur', 'ps', 'prs'].includes(lang) ? 'rtl' : 'ltr';
+document.title = 'Bliso Speak – ' + title;
+add('h1', title);
+const mail = document.createElement('a');
+mail.href = 'mailto:vladi.georgiev.fi@gmail.com';
+mail.textContent = 'vladi.georgiev.fi@gmail.com';
+add('p', meta + ' ').append(mail);
+rest.forEach((text, i) => add(i % 2 ? 'p' : 'h2', text.replace('{acc}', ACCOUNT[lang][0]).replace('{del}', ACCOUNT[lang][14])));
+if (lang !== 'en') {
+  const a = document.createElement('a');
+  a.href = '?lang=en';
+  a.textContent = 'English';
+  add('p', note + ' ').append(a);
+}
+</script>
 </body>
 </html>
