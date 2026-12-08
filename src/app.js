@@ -6,7 +6,7 @@ let curLevel = null;
 import * as E from './engine.js';
 import * as I from './i18n.js';
 import * as A from './account.js';
-import { ACCOUNT } from './i18n/account.js';
+import { ACCOUNT, ASK } from './i18n/account.js';
 import { EMOJI } from './emoji.js';
 
 const { t } = I;
@@ -390,7 +390,7 @@ function testRun(test) {
     const ratio = clean / total;
     const note = ratio >= 0.8 ? t('testHigh') : ratio >= 0.5 ? t('testMid') : t('testLow');
     show(
-      backBar(name, back),
+      backBar(name, () => offerAccount(back)),
       segs(true),
       el('h1', { text: t('testDoneTitle') }),
       el('div', { class: 'card', style: 'margin-top:12px; background:var(--ok-bg); color:var(--ok)' },
@@ -398,7 +398,7 @@ function testRun(test) {
         el('p', { style: 'margin-top:8px', text: note }),
         el('p', { class: 'small', style: 'margin-top:8px', text: t('testBest', { k: res.k, n: res.n }) })),
       el('button', { class: 'primary', style: 'margin-top:12px', onclick: () => testRun(test) }, t('testRetry')),
-      el('button', { style: 'margin-top:8px', onclick: back }, t('continue')));
+      el('button', { style: 'margin-top:8px', onclick: () => offerAccount(back) }, t('continue')));
   }
 
   step();
@@ -548,7 +548,7 @@ function missionRun(item) {
         el('b', { text: t('todayYouCan') }),
         el('div', { class: 'stack', style: 'margin-top:8px' }, ...mt.can.map((c) => el('p', { text: '• ' + c })))),
       el('button', { class: 'primary', onclick: () => sessionRun(item.group, () => itemScreen(item)) }, t('learnMissionWords')),
-      el('button', { style: 'margin-top:8px', onclick: home }, t('continue')));
+      el('button', { style: 'margin-top:8px', onclick: () => offerAccount(home) }, t('continue')));
   }
 
   step();
@@ -736,7 +736,7 @@ function sessionRun(group, back, surprise, kind, lvGroups) {
   function summary() {
     if (surprise) {
       if (kind === 'surprise') E.setSurpriseDone();
-      show(el('h1', { text: '🎉 ' + (kind === 'surprise' ? t('surprise') : t('sessionDone')) }), msg('ok', t('sessionDone')), el('button', { class: 'primary', onclick: back }, t('continue')));
+      show(el('h1', { text: '🎉 ' + (kind === 'surprise' ? t('surprise') : t('sessionDone')) }), msg('ok', t('sessionDone')), el('button', { class: 'primary', onclick: () => offerAccount(back) }, t('continue')));
       return;
     }
     const newly = E.applyResults(sess.list, fails);
@@ -749,7 +749,7 @@ function sessionRun(group, back, surprise, kind, lvGroups) {
       el('div', { class: 'card' },
         el('b', { text: t('whenReturn') }),
         el('div', { class: 'stack', style: 'margin-top:8px' }, ...lines.map((l) => el('p', { text: t('wordsCount', { label: l[0], n: l[1] }) })))),
-      el('button', { class: 'primary', onclick: back }, t('continue')));
+      el('button', { class: 'primary', onclick: () => offerAccount(back) }, t('continue')));
   }
 
   sess.fresh.length ? learnCard() : task();
@@ -821,7 +821,20 @@ function restoreBlock() {
     note);
 }
 
-function accountBlock() {
+// Покана за регистрация след първото завършено упражнение и още веднъж след 3 дни. На деца не се показва.
+function offerAccount(next) {
+  const st = E.getState();
+  const ask = st.ask || { n: 0, day: 0 };
+  const test = /[?&]nointro/.test(location.search) && !/[?&]ask/.test(location.search); // автоматичните проверки
+  if (test || A.user() || st.age === 'kid' || !navigator.onLine || ask.n >= 2 || (ask.n === 1 && E.today() - ask.day < 3)) return next();
+  st.ask = { n: ask.n + 1, day: E.today() };
+  E.save();
+  const [title, later] = ASK[I.getLang()] || ASK.en;
+  show(el('h1', { style: 'margin-bottom:12px', text: title }), accountBlock(next),
+    el('button', { class: 'ghost', 'data-later': true, onclick: next }, later));
+}
+
+function accountBlock(onIn) {
   const [head, desc, mailL, passL, inL, upL, googleL, outL, asL, savedL, netL, badL, shortL, confirmL, delL, sureL, privacyL] = ACCOUNT[I.getLang()] || ACCOUNT.en;
   const box = el('div', { 'data-account': true, style: 'margin-bottom:18px' });
   const note = el('div');
@@ -837,7 +850,7 @@ function accountBlock() {
     try {
       if (isNew) { if (await A.signUp(mail.value.trim(), pass.value) === 'confirm') note.replaceChildren(msg('ok', confirmL)); }
       else await A.signIn(mail.value.trim(), pass.value);
-      if (A.user()) { await applyLang(); applyScale(); settings(); }
+      if (A.user()) { await applyLang(); applyScale(); (onIn || settings)(); }
     } catch (e) {
       note.replaceChildren(msg('no', e.status >= 400 && e.status < 500 && e.status !== 429 ? badL : netL));
     }
@@ -915,7 +928,7 @@ const afterIntro = () => { if (E.getState().age) { applyScale(); home(); } else 
 // за тестване (ready – когато езикът е зареден)
 // първо се изтегля напредъкът от акаунта (чакаме най-много 3 секунди), после се зарежда езикът
 const ready = Promise.race([A.start(), new Promise((r) => setTimeout(r, 3000))]).then(applyLang);
-window.__app = { intro, home, onboarding, E, I, MISSIONS, PATH, CONFIG, paywall, sessionRun, ready };
+window.__app = { intro, home, onboarding, E, I, MISSIONS, PATH, CONFIG, paywall, sessionRun, offerAccount, ready };
 await ready;
 if (/[?&]nointro/.test(location.search)) afterIntro(); else intro(afterIntro); // ?nointro – само за автоматичните проверки
 

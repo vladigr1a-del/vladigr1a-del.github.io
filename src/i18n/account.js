@@ -23,3 +23,29 @@ export const ACCOUNT = {
   zh: ["账号", "登录后进度会自动保存，换新手机也能找回。", "电子邮箱", "密码（至少8个字符）", "登录", "注册", "使用 Google 继续", "退出登录", "当前账号：", "进度已保存。", "无法连接，稍后重试。", "邮箱或密码错误。", "密码至少需要8个字符。", "请打开邮箱确认地址，然后登录。", "删除我的账号", "再点一次将永久删除", "隐私政策"],
   ja: ["アカウント", "ログインすると進み具合が自動で保存され、新しいスマホでも使えます。", "メールアドレス", "パスワード（8文字以上）", "ログイン", "新規登録", "Googleで続ける", "ログアウト", "ログイン中：", "保存しました。", "接続できません。あとで再試行します。", "メールかパスワードが違います。", "パスワードは8文字以上にしてください。", "メールを開いてアドレスを確認してから、ログインしてください。", "アカウントを削除", "もう一度押すと完全に削除します", "プライバシー"],
 };
+
+// Покана след упражнение: [въпрос, не сега]
+export const ASK = {
+  bg: ["Браво! Искаш ли да запазиш напредъка си?", "Не сега"],
+  en: ["Well done! Want to save your progress?", "Not now"],
+  ru: ["Отлично! Хотите сохранить свой прогресс?", "Не сейчас"],
+  uk: ["Чудово! Хочете зберегти свій прогрес?", "Не зараз"],
+  fi: ["Hienoa! Haluatko tallentaa edistymisesi?", "Ei nyt"],
+  fr: ["Bravo ! Veux-tu enregistrer ta progression ?", "Pas maintenant"],
+  es: ["¡Muy bien! ¿Quieres guardar tu progreso?", "Ahora no"],
+  pt: ["Muito bem! Queres guardar o teu progresso?", "Agora não"],
+  ro: ["Bravo! Vrei să îți salvezi progresul?", "Nu acum"],
+  pl: ["Brawo! Chcesz zapisać swoje postępy?", "Nie teraz"],
+  lt: ["Puiku! Ar nori išsaugoti savo pažangą?", "Ne dabar"],
+  lv: ["Lieliski! Vai vēlies saglabāt savu progresu?", "Ne tagad"],
+  tr: ["Aferin! İlerlemeni kaydetmek ister misin?", "Şimdi değil"],
+  vi: ["Giỏi lắm! Bạn có muốn lưu tiến độ không?", "Để sau"],
+  ar: ["أحسنت! هل تريد حفظ تقدمك؟", "ليس الآن"],
+  ur: ["شاباش! کیا آپ اپنی پیش رفت محفوظ کرنا چاہتے ہیں؟", "ابھی نہیں"],
+  ps: ["شاباس! ایا غواړئ خپل پرمختګ خوندي کړئ؟", "اوس نه"],
+  prs: ["آفرین! می‌خواهید پیشرفت خود را ذخیره کنید؟", "حالا نه"],
+  hi: ["शाबाश! क्या आप अपनी प्रगति सहेजना चाहते हैं?", "अभी नहीं"],
+  bn: ["চমৎকার! আপনার অগ্রগতি সংরক্ষণ করতে চান?", "এখন নয়"],
+  zh: ["太棒了！要保存你的学习进度吗？", "暂时不要"],
+  ja: ["よくできました！進み具合を保存しますか？", "今はしない"],
+};
