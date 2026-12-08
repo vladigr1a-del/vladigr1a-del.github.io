@@ -19,7 +19,8 @@ const browser = await chromium.launch();
 const ctx = await browser.newContext({ viewport: { width: 390, height: 800 }, locale: 'bg-BG', deviceScaleFactor: 2, isMobile: true, hasTouch: true, serviceWorkers: 'block' });
 const page = await ctx.newPage();
 page.on('pageerror', (e) => errors.push('pageerror: ' + e.message));
-page.on('console', (m) => { if (m.type() === 'error') errors.push('console: ' + m.text()); });
+// грешки от блокирана мрежа в пробната среда не са грешки на приложението
+page.on('console', (m) => { if (m.type() === 'error' && !m.text().includes('ERR_TUNNEL_CONNECTION_FAILED')) errors.push('console: ' + m.text()); });
 
 const text = async () => (await page.locator('#app').innerText());
 const clickText = async (t, opts = {}) => {
@@ -123,6 +124,9 @@ await shot('10-summary');
 const c1 = await page.evaluate(() => window.__app.E.groupCounts('m1'));
 ok('Шест думи са в процес след първата сесия', c1.learning === 6 && c1.fresh === 6, JSON.stringify(c1));
 await clickText('Продължи');
+// след първата сесия приложението предлага акаунт — отказваме и се връщаме в урока
+ok('Предложение за акаунт', (await text()).includes('Не сега'));
+await clickText('Не сега');
 ok('Връщане към урока', (await text()).includes('Думите на урока'));
 
 // 4. Следващ ден => повторение
