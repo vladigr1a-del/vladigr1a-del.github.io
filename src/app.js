@@ -906,6 +906,8 @@ function settings() {
     el('h2', { style: 'margin-top:18px', text: t('langH') }),
     el('p', { class: 'muted small', style: 'margin-bottom:8px', text: t('langNote') }),
     langBtn(null, t('langAuto')),
+    // помага да се разбере защо „Автоматично“ избира даден език
+    el('p', { class: 'muted small', dir: 'ltr', 'data-phone-langs': true, style: 'margin:4px 0 10px', text: '📱 ' + (navigator.languages || [navigator.language]).join(', ') + ' → ' + I.detect() + ' · ' + (E.getState().lang || 'auto') }),
     ...I.SUPPORTED.map((c) => langBtn(c, I.LANG_NAMES[c] + (I.LANG_LATIN[c] ? ' (' + I.LANG_LATIN[c] + ')' : '') + (I.isBeta(c) ? ' · ' + t('betaTag') : ''))),
     el('h2', { style: 'margin-top:18px', text: t('forTest') }),
     el('p', { class: 'muted small', style: 'margin-bottom:8px', text: t('nextDayDesc') }),
