@@ -369,7 +369,8 @@ export function mergeCloud(remote, userId) {
       else l.k = Math.max(l.k, x.k);
     }
     if (!state.age && AGE[r.a]) state.age = r.a;
-    if (!state.lang && typeof r.l === 'string') state.lang = r.l;
+    // езикът от акаунта се взема само при първо свързване на телефона, иначе „Автоматично“ не може да се задържи
+    if (state.owner !== userId && !state.lang && typeof r.l === 'string') state.lang = r.l;
   }
   state.resetAt = Math.max(mine, theirs);
   state.owner = userId;

@@ -73,6 +73,13 @@ await c.evaluate(() => { for (let i = 0; i < 3; i++) window.__app.E.advanceDay()
 await finishSession();
 ok('излиза още веднъж след 3 дни', await c.locator('[data-later]').count() === 1);
 ok('няма грешки в поканата', c.errors.length === 0);
+cloud = { w: {}, m: {}, t: {}, l: 'ru', r: 0 };
+const d = await phone();
+await login(d, 'Вход').catch(() => {});
+ok('нов телефон взема езика от акаунта', await d.evaluate(() => window.__app.E.getState().lang === 'ru'));
+await d.evaluate(() => window.__app.E.setLangPref(null));
+await d.waitForTimeout(5000);
+ok('„Автоматично“ остава след синхронизация', await d.evaluate(() => !window.__app.E.getState().lang) && !cloud.l);
 ok('няма грешки', a.errors.length + b.errors.length === 0);
 await browser.close();
 process.exit(failed ? 1 : 0);
