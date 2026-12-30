@@ -76,7 +76,7 @@ const go=h=>{location.hash=h};
 const sigOf=s=>JSON.stringify([s.lat,s.lon,s.radius,s.from,s.to,s.adults,s.children,s.type,s.max]);
 const stale=(s,r)=>!!r?.checkedAt&&r.sig!==sigOf(s);
 const busy=s=>S.busy[s.id]||S.results[s.id]?.busy;
-const fail=()=>{S.err='Не се записа. Проверете връзката с интернет и опитайте пак.';render()};
+const fail=()=>{S.err='Не се записа. Проверете връзката с интернет и опитайте пак.';render();scrollTo(0,0)};
 
 const dist=(a,b,c,d)=>{const r=Math.PI/180,x=Math.sin((c-a)*r/2)**2+Math.cos(a*r)*Math.cos(c*r)*Math.sin((d-b)*r/2)**2;return Math.round(12742*Math.asin(Math.sqrt(x)))};
 const pin=()=>{const s=document.createElement('span');s.style.display='flex';s.innerHTML='<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>';return s};
@@ -140,9 +140,12 @@ function detail(s){
   const shown=S.more?list:list.slice(0,12),hist=(!old&&r?.hist)||[],top=Math.max(...hist.map(h=>h[1]),1);
   const near=[50,100,200].filter(n=>n<s.radius);
   const save=async p=>{try{await api('saveSearch',{id:s.id,data:{...s,...p}});await load()}catch{fail()}};
-  const ask=$('div',{class:'note row',hidden:true},$('span',{},'Да се изтрие ли търсенето с историята на цените?'),
-    $('button',{type:'button',onclick:async()=>{try{await api('deleteSearch',{id:s.id});await load();go('')}catch{fail()}}},'Изтрийте'),
-    $('button',{class:'b2',type:'button',onclick:()=>ask.hidden=true},'Отказ'));
+  // потвърждението застава на мястото на бутоните, за да се вижда на телефон
+  const show=v=>{S.ask=v;S.err='';render();const e=id('acts');e.scrollIntoView({block:'center'});e.querySelector('button').focus({preventScroll:true})};
+  const del=async e=>{const b=e.currentTarget;b.disabled=true;b.textContent='Изтрива се…';try{await api('deleteSearch',{id:s.id})}catch{S.ask='err';render();id('acts').scrollIntoView({block:'center'});return}
+    S.ask='';S.searches=S.searches.filter(x=>x.id!==s.id);go('');load().catch(()=>{})};
+  const ask=$('div',{class:'note row',id:'acts',role:'alert'},$('span',{style:'flex:1 1 100%'},S.ask==='err'?'Не се изтри. Проверете връзката с интернет и опитайте пак.':'Да се изтрие ли търсенето с историята на цените?'),
+    $('button',{class:'b2',type:'button',onclick:()=>show('')},'Отказ'),$('button',{type:'button',onclick:del},'Да, изтрийте'));
   return [
     $('section',{class:'card'},
       r?.min&&!old?[$('p',{class:'big'},'от '+eur(r.min)),change(r.min,r.prevMin)]:$('p',{class:'big'},busy(s)?'Проверяват се цените…':old||!r?.checkedAt?'Чака проверка':'Няма цени'),
@@ -167,8 +170,7 @@ function detail(s){
     list.length>shown.length&&$('button',{class:'b2',type:'button',onclick:()=>{S.more=true;render()}},'Покажи още '+(list.length-shown.length)),
     all.length>0&&$('p',{class:'mute s'},'Цените са от Google Hotels. Крайната цена се вижда в сайта. „Без цена“ не значи, че мястото е заето.'),
     $('section',{class:'card'},$('h2',{},'Проверете и сами'),$('p',{},'Тези сайтове не дават цени на приложението.'),$('div',{class:'row'},[['Nettimökki','https://www.nettimokki.com/'],['Eräluvat.fi','https://www.eraluvat.fi/'],['Airbnb','https://www.airbnb.com/']].map(([n,u])=>$('a',{class:'btn b2',href:u,target:'_blank',rel:'noopener'},n)))),
-    $('div',{class:'row'},$('button',{class:'b2',type:'button',onclick:()=>{draft={...s};go('new')}},'Променете'),$('button',{class:'b2',type:'button',onclick:()=>save({active:!s.active})},s.active?'Спрете проверката':'Пуснете проверката'),$('button',{class:'b2',type:'button',onclick:()=>ask.hidden=false},'Изтрийте')),
-    ask
+    S.ask?ask:$('div',{class:'row',id:'acts'},$('button',{class:'b2',type:'button',onclick:()=>{draft={...s};go('new')}},'Променете'),$('button',{class:'b2',type:'button',onclick:()=>save({active:!s.active})},s.active?'Спрете проверката':'Пуснете проверката'),$('button',{class:'b2',type:'button',onclick:()=>show('1')},'Изтрийте'))
   ];
 }
 const field=(i,label,el)=>{el.id=i;return $('div',{},$('label',{for:i},label),el)};
@@ -259,7 +261,7 @@ function render(live){
   // нови данни не бива да изтриват попълвана форма
   if(live&&view===key&&(key==='new'||key==='people')&&app.contains(document.activeElement)&&/INPUT|SELECT/.test(document.activeElement.tagName))return;
   if(live&&view===key&&key==='new')return;
-  if(view!==key){S.more=false;S.near=0;S.err='';if(key!=='people')editP=null;scrollTo(0,0)}
+  if(view!==key){S.more=false;S.near=0;S.err='';S.ask='';if(key!=='people')editP=null;scrollTo(0,0)}
   view=key;let t='Резервации',sub='Нощувки за семейството',body;
   if(S.err==='gate'&&!code)body=gate();
   else if(!S.searches)body=[$('p',{},S.err||'Зареждане…')];
