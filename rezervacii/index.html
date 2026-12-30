@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>Резервации</title>
+<meta name="theme-color" content="#1F6F5C">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#EEF4F1,#0F1D19);--card:light-dark(#fff,#182B25);--ink:light-dark(#16302A,#E8F2EE);--mute:light-dark(#45605A,#A9C2B9);--line:light-dark(#CFDDD7,#2C463D);--g:#1F6F5C;--gt:light-dark(#1F6F5C,#7FD1BA);--up:light-dark(#9A4300,#FFB37A);--note:light-dark(#FFE9B8,#4A3A12);--noteink:light-dark(#4A3200,#FFE9B8)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 'Comic Relief','Comic Sans MS',system-ui,sans-serif;overflow-x:clip}
+header{background:var(--g);color:#fff}
+.in{max-width:1080px;margin:0 auto;padding:20px}
+header .in{padding:18px 20px 20px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between}
+h1{font-size:30px;line-height:1.15;margin:0}h2{font-size:21px;margin:0}h3{font-size:18px;line-height:1.25;margin:0;overflow-wrap:anywhere}
+p{margin:0}.mute{color:var(--mute)}.s{font-size:15px}
+main{display:flex;flex-direction:column;gap:18px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.big{font-size:29px;font-weight:700;line-height:1.1}
+button,.btn{font:inherit;font-weight:700;min-height:46px;padding:0 16px;border-radius:12px;border:2px solid var(--g);background:var(--g);color:#fff;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
+button.b2,.btn.b2{background:transparent;color:var(--gt);border-color:var(--gt)}
+header button.b2{color:#fff;border-color:#fff}
+button.chip{border-radius:23px;font-weight:400;background:transparent;color:var(--gt);border-color:var(--gt)}
+button.chip[aria-pressed=true]{background:var(--g);color:#fff;border-color:var(--g)}
+button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid #E9A23B;outline-offset:2px}
+a{color:var(--gt);font-weight:700}
+.down{color:var(--gt);font-weight:700}.up{color:var(--up);font-weight:700}
+.note{background:var(--note);color:var(--noteink);border-radius:12px;padding:12px 14px}
+.two{display:flex;justify-content:space-between;gap:12px}.r{text-align:right;flex:none}
+form{display:grid;gap:16px;max-width:640px}
+label,legend{font-weight:700;display:block;margin-bottom:6px;padding:0}
+fieldset{border:0;margin:0;padding:0}
+input,select,textarea{font:inherit;color:inherit;background:var(--card);border:2px solid var(--line);border-radius:12px;min-height:48px;padding:8px 12px;width:100%}
+input:focus,select:focus,textarea:focus{border-color:var(--gt)}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.say{display:flex;gap:10px}.say button{flex:none;width:52px;padding:0}.say button.on{background:#9A4300;border-color:#9A4300}
+.spark{display:flex;align-items:flex-end;gap:4px;height:54px}.spark i{flex:0 1 26px;background:var(--gt);border-radius:4px 4px 0 0;min-height:4px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header><div class="in"><div><h1 id="h">Резервации</h1><p id="sub">Нощувки за семейството</p></div><button class="b2" id="back" hidden>Всички търсения</button></div></header>
+<main class="in" id="app" aria-live="polite"><p>Зареждане…</p></main>
+<script>
+{
+const $=(t,a={},...k)=>{const e=document.createElement(t);for(const[n,v]of Object.entries(a)){if(v==null||v===false)continue;if(n.startsWith('on'))e.addEventListener(n.slice(2),v);else if(n==='class')e.className=v;else e.setAttribute(n,v===true?'':v)}for(const c of k.flat())if(c!=null&&c!==false)e.append(c.nodeType?c:String(c));return e};
+const id=i=>document.getElementById(i),app=id('app');
+const PLACES={'Турку':[60.45,22.27],'Хелзинки':[60.17,24.94],'Тампере':[61.5,23.76],'Хямеенлина':[60.99,24.46],'Пори':[61.49,21.8],'Раума':[61.13,21.51],'Сало':[60.38,23.13],'Ханко':[59.82,22.97],'Мариехамн':[60.1,19.94],'Порвоо':[60.39,25.66],'Лахти':[60.98,25.66],'Котка':[60.47,26.95],'Лапеенранта':[61.06,28.19],'Ювяскюля':[62.24,25.75],'Миккели':[61.69,27.27],'Савонлина':[61.87,28.88],'Куопио':[62.89,27.68],'Йоенсуу':[62.6,29.76],'Васа':[63.1,21.62],'Оулу':[65.01,25.47],'Рованиеми':[66.5,25.73],'Леви':[67.8,24.81],'Куусамо':[65.97,29.19]};
+const TYPES={house:'Къща',hotel:'Хотел',any:'Къща или хотел'};
+const S={searches:null,people:[],results:{},type:'all',who:'',sort:'price',near:0,more:false,err:'',busy:{}};
+const API='https://atotaczihbufftaqgwju.supabase.co/functions/v1/rezervacii';
+let draft=null,view='';
+const store={get(k){try{return localStorage.getItem('rez.'+k)}catch{return null}},set(k,v){try{localStorage.setItem('rez.'+k,v)}catch{}}};
+let code=store.get('code');
+async function api(action,b={},n=0){const r=await fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action,code,...b})});const d=await r.json().catch(()=>({}));if(r.status===503&&n<6){if(!S.searches){S.err='Базата се събужда. Това отнема до минута…';render()}await new Promise(f=>setTimeout(f,6000));return api(action,b,n+1)}if(!r.ok)throw Object.assign(new Error(d.error||'server'),{status:r.status});return d}
+const newId=p=>p+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const eur=n=>new Intl.NumberFormat('bg-BG',{maximumFractionDigits:0,useGrouping:'always'}).format(n)+' €';
+const day=(s,y=true)=>new Date(s+'T12:00').toLocaleDateString('bg-BG',{day:'numeric',month:'long',...(y?{year:'numeric'}:{})});
+const nights=s=>Math.round((Date.parse(s.to)-Date.parse(s.from))/864e5);
+const pl=(n,a,b)=>n+' '+(n===1?a:b);
+const local=(add=0)=>{const d=new Date();d.setDate(d.getDate()+add);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const guests=s=>pl(s.adults,'възрастен','възрастни')+(s.children?.length?' и '+pl(s.children.length,'дете','деца')+' ('+s.children.join(', ')+' г.)':'');
+const when=t=>new Date(t).toLocaleString('bg-BG',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'});
+const title=s=>TYPES[s.type]+' около '+s.place;
+const person=i=>S.people.find(p=>p.id===i)?.name;
+const go=h=>{location.hash=h};
+const sigOf=s=>JSON.stringify([s.lat,s.lon,s.radius,s.from,s.to,s.adults,s.children,s.type,s.max]);
+const stale=(s,r)=>!!r?.checkedAt&&r.sig!==sigOf(s);
+const busy=s=>S.busy[s.id]||S.results[s.id]?.busy;
+const fail=()=>{S.err='Не се записа. Проверете връзката с интернет и опитайте пак.';render()};
+
+const dist=(a,b,c,d)=>{const r=Math.PI/180,x=Math.sin((c-a)*r/2)**2+Math.cos(a*r)*Math.cos(c*r)*Math.sin((d-b)*r/2)**2;return Math.round(12742*Math.asin(Math.sqrt(x)))};
+const pin=()=>{const s=document.createElement('span');s.style.display='flex';s.innerHTML='<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>';return s};
+// Разчита кратко изречение като „къща за 4 души до Тампере от 9 до 16 юли до 800 евро“.
+const MONTHS=['януари','февруари','март','април','май','юни','юли','август','септември','октомври','ноември','декември'];
+const WORDS={един:1,една:1,едно:1,двама:2,две:2,два:2,трима:3,три:3,четирима:4,четири:4,петима:5,пет:5,шестима:6,шест:6,седем:7,осем:8};
+function parse(t){
+  t=' '+t.toLowerCase().replace(/[а-я]+/g,w=>WORDS[w]??w).replace(/\s+/g,' ')+' ';const o={};let m;
+  const house=/къщ|вил[аи]|хиж/.test(t),hotel=/хотел/.test(t);if(house||hotel)o.type=house&&hotel?'any':house?'house':'hotel';
+  const p=Object.keys(PLACES).find(p=>t.includes(p.toLowerCase().slice(0,Math.max(4,p.length-2))));if(p)o.place=p;
+  if(m=t.match(/(\d+) ?(?:км|километ)/))o.radius=+m[1];
+  if(m=t.match(/(\d[\d ]*) ?(?:€|евро|eur)/))o.max=+m[1].replace(/ /g,'');
+  if(m=t.match(/(\d+) (?:души|човек|възрастн|гост)/))o.adults=+m[1];
+  if(m=t.match(/(\d+) дец?[ае]/)){const ages=[...(t.slice(m.index+m[0].length).match(/^(?: на)?((?:[ ,]|и|\d)+)(?:г|год)/)?.[1]||'').matchAll(/\d+/g)].map(x=>+x[0]);if(ages.length)o.children=ages;else o.kidsCount=+m[1]}
+  const mon=MONTHS.join('|');
+  if(m=t.match(new RegExp('(\\d{1,2})(?:-?[а-я]{2})?(?: ('+mon+'))?(?: ?[–-] ?| до | и )(\\d{1,2})(?:-?[а-я]{2})? ('+mon+')(?: (20\\d\\d))?'))){
+    const b=MONTHS.indexOf(m[4]),a=m[2]?MONTHS.indexOf(m[2]):b,iso=(y,k,d)=>y+'-'+String(k+1).padStart(2,'0')+'-'+String(d).padStart(2,'0');
+    let y=+(m[5]||local().slice(0,4)),f=iso(a>b?y-1:y,a,m[1]);if(m[5]){}else{f=iso(y,a,m[1]);if(f<local()){y++;f=iso(y,a,m[1])}if(a>b)y++}
+    const to=iso(y,b,m[3]);if(to>f){o.from=f;o.to=to}}
+  return o;
+}
+function change(now,old){
+  if(!now||!old)return null;const d=now-old;
+  return d===0?$('p',{class:'mute'},'Без промяна от предишната проверка'):$('p',{class:d<0?'down':'up'},(d<0?'С '+eur(-d)+' по-евтино':'С '+eur(d)+' по-скъпо')+' от предишната проверка');
+}
+function chips(label,list,cur,set){return $('div',{class:'row',role:'group','aria-label':label},list.map(([v,t])=>$('button',{class:'chip',type:'button','aria-pressed':String(v===cur),onclick:()=>{set(v);render()}},t)))}
+async function load(){
+  const d=await api('load');S.searches=d.searches;S.people=d.people;S.results=d.results;S.err='';store.set('data',JSON.stringify(d));render(true);
+  if(Object.values(d.results).some(r=>r.busy)){clearTimeout(load.t);load.t=setTimeout(()=>load().catch(()=>{}),6000)}
+}
+const SAY={budget:'Заявките за този месец свършиха. Проверката ще продължи следващия месец.',failed:'Проверката не успя. Опитайте пак след малко.',fresh:'Цените са проверени преди по-малко от 10 минути.'};
+async function checkNow(i){
+  if(S.busy[i])return;S.busy[i]=true;render(true);let m='';
+  try{m=SAY[(await api('check',{id:i})).status]||''}catch{m=SAY.failed}
+  delete S.busy[i];await load().catch(()=>{});S.err=m;render(true);
+}
+function home(){
+  const list=S.searches.filter(s=>(S.type==='all'||s.type===S.type||s.type==='any')&&(!S.who||s.who===S.who)).sort((a,b)=>a.from<b.from?-1:1);
+  const used=[...new Set(S.searches.map(s=>s.who).filter(w=>person(w)))];
+  return [
+    $('div',{class:'row'},$('button',{type:'button',onclick:()=>{draft=null;go('new')}},'Ново търсене'),$('button',{class:'b2',type:'button',onclick:()=>go('people')},'Близки')),
+    S.searches.length>0&&chips('Вид',[['all','Всички'],['house','Къщи'],['hotel','Хотели']],S.type,v=>S.type=v),
+    used.length>0&&chips('За кого',[['','За всички'],...used.map(w=>[w,person(w)])],S.who,v=>S.who=v),
+    !S.searches.length&&$('p',{},'Още няма търсения. Добавете място, дати и гости. Цените се проверяват веднага и после всеки четвъртък.'),
+    S.searches.length>0&&!list.length&&$('p',{},'Няма търсения с този избор.'),
+    $('section',{class:'grid'},list.map(s=>{
+      const r=S.results[s.id],past=s.from<local(),old=stale(s,r);
+      return $('article',{class:'card'},$('div',{},$('h3',{},title(s)),$('p',{class:'mute'},day(s.from)+' – '+day(s.to)),$('p',{class:'mute'},pl(nights(s),'нощ','нощи')+', '+guests(s)+(person(s.who)?', за '+person(s.who):''))),
+        past?$('p',{class:'mute'},'Датите минаха'):!s.active?$('p',{class:'mute'},'Проверката е спряна'):null,
+        r?.min&&!old?[$('p',{class:'big'},'от '+eur(r.min)),change(r.min,r.prevMin)]:$('p',{},r?.checkedAt&&!old?'Няма намерени места с цена':busy(s)?'Проверяват се цените…':'Чака проверка'),
+        $('button',{type:'button',style:'margin-top:auto','aria-label':'Отвори '+title(s),onclick:()=>go('s-'+s.id)},r?.items?.length&&!old?'Виж '+pl(r.items.length,'място','места'):'Отвори'));
+    })),
+    S.searches.length>0&&$('p',{class:'mute'},'Цените се проверяват сами всеки четвъртък преди обяд.')
+  ];
+}
+function detail(s){
+  const r=S.results[s.id],old=stale(s,r),all=old?[]:(r?.items||[]);
+  let list=all.filter(x=>!S.near||(x.km!=null&&x.km<=S.near));
+  if(s.type==='any'&&S.type!=='all')list=list.filter(x=>x.t===S.type);
+  list=[...list].sort((a,b)=>S.sort==='price'?(a.total||1e9)-(b.total||1e9):(a.km??1e9)-(b.km??1e9));
+  const shown=S.more?list:list.slice(0,12),hist=(!old&&r?.hist)||[],top=Math.max(...hist.map(h=>h[1]),1);
+  const near=[50,100,200].filter(n=>n<s.radius);
+  const save=async p=>{try{await api('saveSearch',{id:s.id,data:{...s,...p}});await load()}catch{fail()}};
+  const ask=$('div',{class:'note row',hidden:true},$('span',{},'Да се изтрие ли търсенето с историята на цените?'),
+    $('button',{type:'button',onclick:async()=>{try{await api('deleteSearch',{id:s.id});await load();go('')}catch{fail()}}},'Изтрийте'),
+    $('button',{class:'b2',type:'button',onclick:()=>ask.hidden=true},'Отказ'));
+  return [
+    $('section',{class:'card'},
+      r?.min&&!old?[$('p',{class:'big'},'от '+eur(r.min)),change(r.min,r.prevMin)]:$('p',{class:'big'},busy(s)?'Проверяват се цените…':old||!r?.checkedAt?'Чака проверка':'Няма цени'),
+      r?.checkedAt&&!old&&$('p',{class:'mute'},'Проверено на '+when(r.checkedAt)),
+      r?.error&&$('p',{class:'up'},r.error+(r.checkedAt&&!old?' Показани са предишните цени.':'')),
+      r?.partial&&!old&&$('p',{class:'up'},'Част от районите не се заредиха този път.'),
+      hist.length>1&&$('div',{},$('div',{class:'spark',role:'img','aria-label':'Най-ниска цена по проверки: '+hist.map(h=>day(h[0],false)+' '+eur(h[1])).join(', ')},hist.slice(-20).map(h=>$('i',{style:'height:'+Math.round(h[1]/top*100)+'%',title:day(h[0],false)+': '+eur(h[1])}))),$('p',{class:'mute s'},'Най-ниска цена от '+day(hist.slice(-20)[0][0],false)+' досега')),
+      s.active&&s.from>=local()&&$('div',{},$('button',{type:'button',disabled:busy(s),onclick:()=>checkNow(s.id)},busy(s)?'Проверка…':'Провери сега'))),
+    all.length>0&&chips('Подредба',[['price','По цена'],['far','По разстояние']],S.sort,v=>S.sort=v),
+    s.type==='any'&&all.length>0&&chips('Вид',[['all','Всички'],['house','Къщи'],['hotel','Хотели']],S.type,v=>S.type=v),
+    all.length>0&&near.length>0&&chips('Разстояние от '+s.place,[...near.map(n=>[n,'до '+n+' км']),[0,'до '+s.radius+' км']],S.near,v=>S.near=v),
+    all.length>0&&!list.length&&$('p',{},'Няма места с този избор.'),
+    $('section',{class:'grid'},shown.map(x=>{
+      const url=/^https:\/\//.test(x.url||'')?x.url:'https://www.google.com/travel/search?q='+encodeURIComponent(x.n+' Finland');
+      return $('article',{class:'card'},
+        $('div',{class:'two'},$('div',{},$('h3',{},x.n),$('p',{class:'mute s'},x.km!=null?x.km+' км от '+s.place.replace(/^моето място.*/,'Вас'):'Разстоянието не е известно')),
+          $('div',{class:'r'},$('p',{style:'font-size:21px;font-weight:700'},x.total?eur(x.total):'Без цена'),x.night&&$('p',{class:'mute s'},eur(x.night)+' на нощ'))),
+        x.total&&x.old&&x.total!==x.old&&change(x.total,x.old),
+        $('div',{class:'two',style:'margin-top:auto;align-items:center'},$('span',{class:'mute s'},[x.rate&&'Оценка '+(Math.round(x.rate*10)/10).toString().replace('.',','),x.sleeps&&'до '+x.sleeps+' души'].filter(Boolean).join(' · ')),
+          $('a',{style:'flex:none;max-width:60%;overflow-wrap:anywhere;text-align:right',href:url,target:'_blank',rel:'noopener','aria-label':x.n+': отвори в сайта'},x.src||(x.url?'Към сайта':'Google Hotels'))));
+    })),
+    list.length>shown.length&&$('button',{class:'b2',type:'button',onclick:()=>{S.more=true;render()}},'Покажи още '+(list.length-shown.length)),
+    all.length>0&&$('p',{class:'mute s'},'Цените са от Google Hotels. Крайната цена се вижда в сайта. „Без цена“ не значи, че мястото е заето.'),
+    $('section',{class:'card'},$('h2',{},'Проверете и сами'),$('p',{},'Тези сайтове не дават цени на приложението.'),$('div',{class:'row'},[['Nettimökki','https://www.nettimokki.com/'],['Eräluvat.fi','https://www.eraluvat.fi/'],['Airbnb','https://www.airbnb.com/']].map(([n,u])=>$('a',{class:'btn b2',href:u,target:'_blank',rel:'noopener'},n)))),
+    $('div',{class:'row'},$('button',{class:'b2',type:'button',onclick:()=>{draft={...s};go('new')}},'Променете'),$('button',{class:'b2',type:'button',onclick:()=>save({active:!s.active})},s.active?'Спрете проверката':'Пуснете проверката'),$('button',{class:'b2',type:'button',onclick:()=>ask.hidden=false},'Изтрийте')),
+    ask
+  ];
+}
+const field=(i,label,el)=>{el.id=i;return $('div',{},$('label',{for:i},label),el)};
+const kidsOf=v=>{const m=v.match(/\d+/g)||[];return m.map(Number).filter(n=>n<18).slice(0,8)};
+function form(){
+  const d=draft||{place:'Турку',radius:200,type:'house',adults:2,children:[],who:''};
+  const opt=(list,cur)=>list.map(([v,t])=>$('option',{value:v,selected:String(v)===String(cur??'')},t));
+  const msg=$('p',{style:'font-weight:700',role:'alert'});
+  const known=PLACES[d.place];let me=known?null:{place:d.place,lat:d.lat,lon:d.lon};
+  const F={
+    place:$('select',{},!known&&$('option',{value:'@',selected:true},d.place),opt(Object.keys(PLACES).map(p=>[p,p]),d.place)),
+    radius:$('select',{},opt([[25,'25 км'],[50,'50 км'],[100,'100 км'],[150,'150 км'],[200,'200 км']],d.radius)),
+    from:$('input',{type:'date',required:true,min:local(),value:d.from}),to:$('input',{type:'date',required:true,min:local(1),value:d.to}),
+    type:$('select',{},opt(Object.entries(TYPES),d.type)),
+    adults:$('input',{type:'number',min:1,max:12,required:true,inputmode:'numeric',value:d.adults}),
+    kids:$('input',{type:'text',inputmode:'text',placeholder:'например 5, 9',value:(d.children||[]).join(', ')}),
+    who:$('select',{},opt([['','Не е избрано'],...S.people.map(p=>[p.id,p.name])],d.who)),
+    max:$('input',{type:'number',min:1,inputmode:'numeric',placeholder:'без ограничение',value:d.max||null})
+  };
+  F.who.addEventListener('change',()=>{const p=S.people.find(p=>p.id===F.who.value);if(p){F.adults.value=p.adults;F.kids.value=(p.children||[]).join(', ');if(p.type)F.type.value=p.type}});
+  F.from.addEventListener('change',()=>{if(F.from.value&&(!F.to.value||F.to.value<=F.from.value)){const t=new Date(F.from.value+'T12:00');t.setDate(t.getDate()+1);F.to.value=t.toISOString().slice(0,10)}});
+  const locMsg=$('p',{class:'mute s',role:'status'});
+  const setMe=(lat,lon)=>{
+    const [n,near]=Object.entries(PLACES).map(([p,c])=>[p,dist(lat,lon,...c)]).sort((a,b)=>a[1]-b[1])[0];
+    me={place:'моето място ('+(near<4?n:near+' км от '+n)+')',lat,lon};
+    F.place.querySelector('[value="@"]')?.remove();F.place.prepend($('option',{value:'@'},me.place));F.place.value='@';
+  };
+  const loc=$('button',{type:'button',class:'b2',onclick:()=>{
+    const no=t=>{loc.disabled=false;if(!me){F.place.value='Турку';locMsg.textContent=t+' Избран е Турку.'}else locMsg.textContent=t};
+    if(!navigator.geolocation)return no('Този браузър не дава местоположение.');
+    loc.disabled=true;locMsg.textContent='Търси се местоположението…';
+    navigator.geolocation.getCurrentPosition(p=>{loc.disabled=false;
+      // около 1 км точност стига за радиуса и не издава адреса
+      const lat=Math.round(p.coords.latitude*100)/100,lon=Math.round(p.coords.longitude*100)/100;
+      if(lat<59.3||lat>70.2||lon<19||lon>31.7)return no('Вие сте извън Финландия.');
+      setMe(lat,lon);locMsg.textContent='Готово: '+me.place+'.'},
+      e=>no(e.code===1?'Няма разрешение за местоположение. Разрешете го от настройките на браузъра.':'Местоположението не се намери.'),
+      {enableHighAccuracy:false,timeout:15000,maximumAge:300000})}},pin(),'Моето местоположение');
+  const say=$('input',{type:'text',id:'say',placeholder:'Къща за 4 души, Тампере, 9–16 юли'});
+  const use=()=>{const j=parse(say.value);if(!Object.keys(j).length){msg.textContent='Не разпознах нищо. Кажете например: къща за 4 души от 9 до 16 юли.';return}
+    if(j.place)F.place.value=j.place;for(const k of['type','from','to','adults','max'])if(j[k]!=null)F[k].value=j[k];
+    if(j.radius)F.radius.value=[25,50,100,150,200].find(x=>x>=j.radius)||200;if(j.children)F.kids.value=j.children.join(', ');
+    msg.textContent='Попълнено. Проверете полетата и запазете.'+(j.kidsCount?' Добавете възрастта на децата.':'')};
+  const fill=$('button',{class:'b2',type:'button',onclick:use},'Попълнете полетата');
+  const SR=window.SpeechRecognition||window.webkitSpeechRecognition;let rec=null;
+  const mic=SR&&$('button',{type:'button','aria-label':'Говорете',onclick:()=>{
+    if(rec){rec.stop();return}rec=new SR();rec.lang='bg-BG';rec.interimResults=true;mic.classList.add('on');
+    rec.onresult=e=>{say.value=[...e.results].map(r=>r[0].transcript).join(' ')};
+    rec.onerror=e=>{if(e.error!=='aborted'&&e.error!=='no-speech')msg.textContent='Микрофонът не е достъпен тук. Ползвайте микрофона на клавиатурата.'};
+    rec.onend=()=>{rec=null;mic.classList.remove('on');if(say.value)use()};try{rec.start()}catch{rec=null;mic.classList.remove('on')}}});
+  if(mic)mic.innerHTML='<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>';
+  const go2=$('button',{type:'submit'},d.id?'Запазете промените':'Запазете търсенето');
+  return [$('form',{novalidate:true,onsubmit:async e=>{e.preventDefault();msg.textContent='';
+      const a=+F.adults.value,from=F.from.value,to=F.to.value;
+      if(!from||!to)return msg.textContent='Изберете дати.';if(from<local())return msg.textContent='Началната дата е минала.';if(to<=from)return msg.textContent='Крайната дата трябва да е след началната.';
+      if((Date.parse(to)-Date.parse(from))/864e5>30)return msg.textContent='Изберете най-много 30 нощи.';if(!(a>=1&&a<=12))return msg.textContent='Възрастните трябва да са от 1 до 12.';
+      const at=F.place.value==='@'?me:{place:F.place.value,lat:PLACES[F.place.value][0],lon:PLACES[F.place.value][1]};
+      const o={...at,radius:+F.radius.value,from,to,type:F.type.value,adults:a,children:kidsOf(F.kids.value),who:F.who.value,max:+F.max.value||null,active:d.active??true};
+      go2.disabled=true;
+      const i=d.id||newId('s'),fresh=!d.id||sigOf(o)!==sigOf(d);
+      try{await api('saveSearch',{id:i,data:o});draft=null;await load();go('s-'+i);if(fresh&&o.active)checkNow(i)}
+      catch{go2.disabled=false;msg.textContent='Не се записа. Проверете връзката с интернет и опитайте пак.'}}},
+    $('div',{},$('label',{for:'say'},'Кажете или напишете'),$('div',{class:'say'},say,mic),$('div',{class:'row',style:'margin-top:10px'},fill)),
+    $('div',{class:'pair'},field('f-place','Около',F.place),field('f-radius','Разстояние',F.radius)),
+    $('div',{},loc,locMsg),
+    $('div',{class:'pair'},field('f-from','От',F.from),field('f-to','До',F.to)),
+    field('f-type','Вид',F.type),
+    field('f-who','За кого',F.who),
+    $('div',{class:'pair'},field('f-adults','Възрастни',F.adults),field('f-kids','Възраст на децата',F.kids)),
+    field('f-max','Най-висока цена за целия престой, €',F.max),
+    msg,$('div',{class:'row'},go2,$('button',{class:'b2',type:'button',onclick:()=>{const i=d.id;draft=null;go(i?'s-'+i:'')}},'Отказ')))];
+}
+let editP=null;
+function people(){
+  const p=editP||{adults:2,children:[],type:''};
+  const F={name:$('input',{type:'text',maxlength:40,value:p.name}),adults:$('input',{type:'number',min:1,max:12,inputmode:'numeric',value:p.adults}),kids:$('input',{type:'text',placeholder:'например 5, 9',value:(p.children||[]).join(', ')}),
+    type:$('select',{},[['','Без предпочитание'],...Object.entries(TYPES)].map(([v,t])=>$('option',{value:v,selected:v===(p.type||'')},t)))};
+  const msg=$('p',{class:'up',role:'alert'});
+  return [$('p',{},'Всеки близък или група има свои гости и предпочитан вид. Те се попълват сами в новото търсене.'),
+    $('section',{class:'grid'},S.people.map(q=>$('article',{class:'card'},$('h3',{},q.name),$('p',{class:'mute'},guests(q)+(q.type?', '+TYPES[q.type].toLowerCase():'')),
+      $('div',{class:'row'},$('button',{class:'b2',type:'button','aria-label':'Променете '+q.name,onclick:()=>{editP=q;render()}},'Променете'),$('button',{class:'b2',type:'button','aria-label':'Изтрийте '+q.name,onclick:async()=>{try{await api('deletePerson',{id:q.id});await load()}catch{fail()}}},'Изтрийте'))))),
+    $('form',{novalidate:true,onsubmit:async e=>{e.preventDefault();const n=F.name.value.trim(),a=+F.adults.value;if(!n)return msg.textContent='Напишете име.';if(!(a>=1&&a<=12))return msg.textContent='Възрастните трябва да са от 1 до 12.';
+        try{await api('savePerson',{id:p.id||newId('p'),data:{name:n,adults:a,children:kidsOf(F.kids.value),type:F.type.value}});editP=null;document.activeElement?.blur();await load()}catch{msg.textContent='Не се записа. Опитайте пак.'}}},
+      $('h2',{},p.id?'Промяна':'Нов близък или група'),field('p-name','Име',F.name),$('div',{class:'pair'},field('p-adults','Възрастни',F.adults),field('p-kids','Възраст на децата',F.kids)),field('p-type','Предпочитан вид',F.type),msg,$('div',{class:'row'},$('button',{type:'submit'},'Запазете'),p.id&&$('button',{class:'b2',type:'button',onclick:()=>{editP=null;render()}},'Отказ')))];
+}
+function render(live){
+  const h=location.hash.slice(1),key=h||'home';
+  // нови данни не бива да изтриват попълвана форма
+  if(live&&view===key&&(key==='new'||key==='people')&&app.contains(document.activeElement)&&/INPUT|SELECT/.test(document.activeElement.tagName))return;
+  if(live&&view===key&&key==='new')return;
+  if(view!==key){S.more=false;S.near=0;S.err='';if(key!=='people')editP=null;scrollTo(0,0)}
+  view=key;let t='Резервации',sub='Нощувки за семейството',body;
+  if(S.err==='gate'&&!code)body=gate();
+  else if(!S.searches)body=[$('p',{},S.err||'Зареждане…')];
+  else if(key==='new'){t=draft?.id?'Промяна на търсене':'Ново търсене';sub='Финландия';body=form()}
+  else if(key==='people'){t='Близки';sub='За кого се търси';body=people()}
+  else if(key.startsWith('s-')){const s=S.searches.find(x=>x.id===key.slice(2));if(s){t=title(s);sub=day(s.from)+' – '+day(s.to)+', '+guests(s);body=detail(s)}else body=[$('p',{},'Това търсене вече го няма.')]}
+  else body=home();
+  id('h').textContent=t;id('sub').textContent=sub;id('back').hidden=key==='home';
+  app.replaceChildren(...[S.searches&&S.err&&$('p',{class:'note',role:'alert'},S.err),...body].flat(3).filter(Boolean));
+}
+id('back').addEventListener('click',()=>{draft=null;go('')});
+addEventListener('hashchange',()=>{if(join())return start();render()});
+function join(){const m=location.hash.match(/^#k-([\w-]{20,100})$/);if(!m)return false;code=m[1];store.set('code',code);history.replaceState(null,'',location.pathname);return true}
+join();render();
+async function start(){
+  if(!code){S.err='gate';return render()}
+  try{const d=JSON.parse(store.get('data'));if(d?.searches){S.searches=d.searches;S.people=d.people;S.results=d.results;render()}}catch{}
+  try{await load()}catch(e){
+    if(e.status===401){code=null;store.set('code','');store.set('data','null');S.searches=null;S.err='gate';return render()}
+    S.err=S.searches?'Няма връзка. Показани са последно заредените данни.':'Данните не се зареждат. Проверете връзката с интернет и отворете отново.';return render()}
+  api('due').then(d=>{if(d.due)load()}).catch(()=>{});
+}
+function gate(){
+  const f=$('input',{type:'text',id:'code',autocomplete:'off',autocapitalize:'none'});
+  return [$('form',{onsubmit:e=>{e.preventDefault();const v=f.value.trim().split('#k-').pop();if(v){code=v;store.set('code',v);S.err='';render();start()}}},
+    $('p',{},'Отворете връзката за семейството или поставете кода от нея.'),$('div',{},$('label',{for:'code'},'Код'),f),$('div',{},$('button',{type:'submit'},'Вход')))];
+}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&S.searches&&view!=='new')load().catch(()=>{})});
+start();
+}
+</script>
+</body>
+</html>
