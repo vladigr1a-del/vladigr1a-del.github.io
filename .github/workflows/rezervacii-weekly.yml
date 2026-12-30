@@ -1,0 +1,21 @@
+name: Резервации - седмична проверка
+on:
+  schedule:
+    - cron: "13 8 * * 4"   # четвъртък, 10:13 зимно и 11:13 лятно време във Финландия
+  workflow_dispatch:
+permissions: {}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Проверка на цените
+        run: |
+          # Без ключ и без код: функцията пуска само пропусната седмична проверка.
+          for i in $(seq 1 12); do
+            r=$(curl -sS -m 170 -X POST -H 'Content-Type: application/json' -d '{"action":"due"}' https://atotaczihbufftaqgwju.supabase.co/functions/v1/rezervacii || true)
+            echo "$r"
+            echo "$r" | grep -q '"remaining":0' && exit 0
+            sleep 30
+          done
+          exit 1
